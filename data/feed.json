@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T11:37:44Z",
-  "last_full_refresh_at": "2026-11-28T14:33:01Z",
+  "generated_at": "2026-11-29T19:33:42Z",
+  "last_full_refresh_at": "2026-11-29T19:33:42Z",
   "channels": {
     "music": {
       "id": "UC4WZoFBNn6s-_mnMblVjuVg",
@@ -118,6 +118,132 @@
     }
   },
   "videos": [
+    {
+      "id": "gct9gvLfHyM",
+      "title": "Phần 4: Trấn Áp Chư Thiên, Khởi Đầu Với Hệ Thống Phản Diện",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-11-29T15:48:17Z",
+      "duration_seconds": 10474,
+      "thumbnail_url": "https://i.ytimg.com/vi/gct9gvLfHyM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "4o568s_lW2w",
+      "title": "Phần 1-4 | 8,5 GIỜ | Gấp 1 Tỷ Lần Sát Thương, Thiên Phú Phế Vật Nhưng Mình Ta Chấp Cả Server",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-29T15:28:21Z",
+      "duration_seconds": 30786,
+      "thumbnail_url": "https://i.ytimg.com/vi/4o568s_lW2w/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "9cZK3NxmUf0",
+      "title": "Phần 8: Lão Ăn Mày Tự Chôn Trong Chum, Thức Tỉnh Kỳ Năng Nghịch Thiên Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-11-29T14:15:25Z",
+      "duration_seconds": 9257,
+      "thumbnail_url": "https://i.ytimg.com/vi/9cZK3NxmUf0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "hmPlXlwpopA",
+      "title": "7 GIỜ | Phế Vật Không Linh Căn - Nhưng Ta Có Thể Sửa Đổi Mọi Loại Công Pháp Tu Thành Bất Tử",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-29T13:26:41Z",
+      "duration_seconds": 25603,
+      "thumbnail_url": "https://i.ytimg.com/vi/hmPlXlwpopA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "dz0nwtLyJ38",
+      "title": "Trôi Dạt Đảo Hoang: Tôi Thức Tỉnh Sức Mạnh Bá Chủ | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-11-29T13:00:20Z",
+      "duration_seconds": 8930,
+      "thumbnail_url": "https://i.ytimg.com/vi/dz0nwtLyJ38/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "94UIbbepGms",
+      "title": "Tạp Dịch Ngũ Hành Phế Linh Căn - Hệ Thống Thành Thạo Mọi Kỹ Năng Chỉ Sau 1 Lần Luyện Tập",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-29T12:48:58Z",
+      "duration_seconds": 8055,
+      "thumbnail_url": "https://i.ytimg.com/vi/94UIbbepGms/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qjGnyXXHkRg",
+      "title": "Ayah Tunggal Jualan Keliling Demi Anak, Diganggu Preman! Ternyata Dewa Perang Rahasia, Hajar Semua!",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-11-29T12:30:38Z",
+      "duration_seconds": 4716,
+      "thumbnail_url": "https://i.ytimg.com/vi/qjGnyXXHkRg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "f8k9mxLrZEA",
+      "title": "5 GIỜ | Thiếu Gia Lưu Đày - Ta Tu Thành Tiên Nhân Bất Tử Nhờ Một Miếng Ngọc Vỡ",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-29T12:09:57Z",
+      "duration_seconds": 17270,
+      "thumbnail_url": "https://i.ytimg.com/vi/f8k9mxLrZEA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7WzWnqFhozQ",
+      "title": "Quy Tắc Quái Đàm Tôi Dùng Tiếng Lòng Vạn Vật Đánh Bại Mọi Phó Bản Quỷ Dị! | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-11-29T12:00:06Z",
+      "duration_seconds": 9079,
+      "thumbnail_url": "https://i.ytimg.com/vi/7WzWnqFhozQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "nkAJzu2Zdhw",
       "title": "Phần 7-P3: Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh",
@@ -1404,20 +1530,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "xdu56jw1u_M",
-      "title": "Nữ Giám Đốc Lương 100K Trọng Sinh Giả Nghèo, Nào Ngờ Anh Trai Phải Trông Mộ, Chị Dâu Đi Làm Lao Công",
-      "channel": "drama3",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-27T12:00:10Z",
-      "duration_seconds": 5188,
-      "thumbnail_url": "https://i.ytimg.com/vi/xdu56jw1u_M/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -5579,20 +5691,6 @@
       ]
     },
     {
-      "id": "d1NrJBPaOfA",
-      "title": "7 GIỜ | Thiếu Gia Phủ Tướng Quân Bị Lưu Đày - Hệ Thống Không Gian Dẫn Vạn Quân Phục Hưng Gia Tộc",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-20T12:23:09Z",
-      "duration_seconds": 24111,
-      "thumbnail_url": "https://i.ytimg.com/vi/d1NrJBPaOfA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "0T3aQbXU0qI",
       "title": "[FULL 11H] BỊ HÔN THÊ PHẢN BỘI, THẾ TỬ QUAY SANG CƯỚI LUÔN ĐỆ NHẤT CÔNG CHÚA | LY VIETSUB 3880",
       "channel": "movies4",
@@ -6426,20 +6524,6 @@
       "published_at": "2026-11-19T07:04:46Z",
       "duration_seconds": 32189,
       "thumbnail_url": "https://i.ytimg.com/vi/ZjkgXYCTW80/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "88KPO5sOXEo",
-      "title": "Phần 29: Không Có Chút Tu Vi, Ta Tưởng Mình Là Phế Vật Cho Đến Khi Lão Tổ Gọi Ta Tiền Bối",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-19T06:34:10Z",
-      "duration_seconds": 10150,
-      "thumbnail_url": "https://i.ytimg.com/vi/88KPO5sOXEo/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -7805,20 +7889,6 @@
       ]
     },
     {
-      "id": "ptBHVYzVz8g",
-      "title": "8 GIỜ THỎA MÃN | Lính Quèn Nơi Biên Ải - Nào Ngờ Là Thiên Tài Võ Học Âm Thầm Trở Thành Đại Tướng",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-16T08:43:30Z",
-      "duration_seconds": 27713,
-      "thumbnail_url": "https://i.ytimg.com/vi/ptBHVYzVz8g/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "N87nlwqtRiY",
       "title": "P1-2 | 6,5 GIỜ | Cậu Bé Nghèo Nào Ngờ Là Đại Đế Tái Sinh - Thức Tỉnh Thần Lực Nghiền Ép Cả Giáo Phái",
       "channel": "movies",
@@ -8936,20 +9006,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "m_LNY05GFy4",
-      "title": "Phần 27: Không Có Chút Tu Vi, Ta Tưởng Mình Là Phế Vật Cho Đến Khi Lão Tổ Gọi Ta Tiền Bối",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-14T03:59:24Z",
-      "duration_seconds": 9788,
-      "thumbnail_url": "https://i.ytimg.com/vi/m_LNY05GFy4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -37178,7 +37234,7 @@
       "channel": "music",
       "channel_title": "TC Music Global",
       "published_at": "2026-09-19T11:06:16Z",
-      "duration_seconds": 170,
+      "duration_seconds": 171,
       "thumbnail_url": "https://i.ytimg.com/vi/EmMgv5RVvbo/maxresdefault.jpg",
       "embeddable": true,
       "kind": "short",
@@ -41182,20 +41238,6 @@
       "published_at": "2026-09-11T10:27:39Z",
       "duration_seconds": 6628,
       "thumbnail_url": "https://i.ytimg.com/vi/7_x9JwHGxx8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "Q3ba9DU9a7s",
-      "title": "CEO Dipaksa Nikahi Pria Kaya, Kekasih Pincang Hilang 10 Tahun Ternyata Dewa Perang Pulang Dendam",
-      "channel": "drama5",
-      "channel_title": "Gado-Gado Clips",
-      "published_at": "2026-09-11T10:15:31Z",
-      "duration_seconds": 4372,
-      "thumbnail_url": "https://i.ytimg.com/vi/Q3ba9DU9a7s/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -50960,20 +51002,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "QY7tfuAG1PI",
-      "title": "Tukang Bangunan Dilamar CEO Cantik Tanpa Malu, Tak Disangka Dia Miliarder Yang Pura-Pura Miskin",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-08-15T11:00:22Z",
-      "duration_seconds": 5728,
-      "thumbnail_url": "https://i.ytimg.com/vi/QY7tfuAG1PI/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {

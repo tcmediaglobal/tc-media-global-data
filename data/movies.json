@@ -1,6 +1,286 @@
 {
-  "generated_at": "2026-12-03T13:52:00Z",
+  "generated_at": "2026-12-04T08:28:37Z",
   "videos": [
+    {
+      "id": "vo-58cSrGMs",
+      "title": "Phần 2: Phàm Nhân Tiên Lộ: Ta Sở Hữu Không Gian Thần Bí",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-04T08:18:16Z",
+      "duration_seconds": 6134,
+      "thumbnail_url": "https://i.ytimg.com/vi/vo-58cSrGMs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "sriTOXQd9lo",
+      "title": "P1-2 | 9 GIỜ THỎA MÃN | Từ Thợ Rèn Thành Thần - Thợ Rèn Phế Vật Đập Tan Cả Thần Thánh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T07:32:19Z",
+      "duration_seconds": 32010,
+      "thumbnail_url": "https://i.ytimg.com/vi/sriTOXQd9lo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7o4TgwAgNCg",
+      "title": "Phần 37: Không Có Chút Tu Vi, Ta Tưởng Mình Là Phế Vật Cho Đến Khi Lão Tổ Gọi Ta Tiền Bối",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-04T07:06:21Z",
+      "duration_seconds": 9341,
+      "thumbnail_url": "https://i.ytimg.com/vi/7o4TgwAgNCg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qgA-wWKxi68",
+      "title": "P1-2 | 7,5 GIỜ THỎA MÃN | Thái Tử Phế Truất - Hệ Thống Điểm Danh Âm Thầm Trở Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T06:30:32Z",
+      "duration_seconds": 25939,
+      "thumbnail_url": "https://i.ytimg.com/vi/qgA-wWKxi68/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "OeFHI30wIZ4",
+      "title": "Kẻ Giữ Ngọc Trong Đêm Đại Họa | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-04T05:00:14Z",
+      "duration_seconds": 9185,
+      "thumbnail_url": "https://i.ytimg.com/vi/OeFHI30wIZ4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "hbzIF3TdopI",
+      "title": "16,5 GIỜ THỎA MÃN | Quận Chúa Phế Vật Bị Coi Thường - Dùng Tài Năng Trở Thành Thiên Cổ Đệ Nhất Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T04:05:33Z",
+      "duration_seconds": 58488,
+      "thumbnail_url": "https://i.ytimg.com/vi/hbzIF3TdopI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7v4-hJ8jU5s",
+      "title": "Tưởng Vô Dụng Ở Mạt Thế Hóa Ra Cô Là Vật Thí Nghiệm Khắc Chế Virus | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-04T04:00:11Z",
+      "duration_seconds": 8735,
+      "thumbnail_url": "https://i.ytimg.com/vi/7v4-hJ8jU5s/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "A51lFRzPWvI",
+      "title": "P1-2 | 7 GIỜ  THỎA MÃN | Tạp Dịch Ngũ Linh Căn - Huyết Mạch Thần Cấp - Phế Vật Vả Mặt Mọi Thiên Kiêu",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T03:37:57Z",
+      "duration_seconds": 24253,
+      "thumbnail_url": "https://i.ytimg.com/vi/A51lFRzPWvI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "gmUNxVQDCI4",
+      "title": "3 GIỜ | Tạp Dịch Bến Tàu - Hệ Thống Tích Lũy Cường Hóa Võ Thuật - Âm Thầm Trở Thành Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T03:06:33Z",
+      "duration_seconds": 10660,
+      "thumbnail_url": "https://i.ytimg.com/vi/gmUNxVQDCI4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "dV6pYLWByHI",
+      "title": "Full | Thức Tỉnh Thiên Phú Thôn Phệ Ở Dị Giới: Săn Quái Hấp Thụ Tinh Hạch Sinh Tồn Trên Đảo Hoang",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-04T03:00:37Z",
+      "duration_seconds": 12963,
+      "thumbnail_url": "https://i.ytimg.com/vi/dV6pYLWByHI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "i9xsDKN_Afk",
+      "title": "Phần 3: Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-04T02:37:53Z",
+      "duration_seconds": 6855,
+      "thumbnail_url": "https://i.ytimg.com/vi/i9xsDKN_Afk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "bOe7pBs3ixc",
+      "title": "22 GIỜ THỎA MÃN | Thái Cổ Cửu Long Quyết - 3 Năm Làm Phế Vật - Sau 1 Đêm Thành Tuyệt Thế Thiên Tài.",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T01:57:31Z",
+      "duration_seconds": 77678,
+      "thumbnail_url": "https://i.ytimg.com/vi/bOe7pBs3ixc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "JqKoflYoSFs",
+      "title": "PHẦN 6 - TẬP 7 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T01:26:09Z",
+      "duration_seconds": 6647,
+      "thumbnail_url": "https://i.ytimg.com/vi/JqKoflYoSFs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "9Xp9D4_dUcg",
+      "title": "PHẦN 2 - TẬP 6 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T00:25:36Z",
+      "duration_seconds": 4314,
+      "thumbnail_url": "https://i.ytimg.com/vi/9Xp9D4_dUcg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5aAn1hX2uXU",
+      "title": "Phần 1:  Kẻ Bị Ruồng Bỏ Vấn Thiên, Viết Nên Đời Ma Thần",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T18:28:51Z",
+      "duration_seconds": 23972,
+      "thumbnail_url": "https://i.ytimg.com/vi/5aAn1hX2uXU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "kjfvEsWSR80",
+      "title": "Phần 2: Kẻ Bị Ruồng Bỏ Vấn Thiên, Viết Nên Đời Ma Thần",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T18:27:38Z",
+      "duration_seconds": 26009,
+      "thumbnail_url": "https://i.ytimg.com/vi/kjfvEsWSR80/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "dkkXXq66RMk",
+      "title": "Phần 3-P2: Trảm Thần Quan Thân Thể Mang Thần Tai",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T18:05:54Z",
+      "duration_seconds": 10278,
+      "thumbnail_url": "https://i.ytimg.com/vi/dkkXXq66RMk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "36kHuLjNbvg",
+      "title": "Phần 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T17:58:05Z",
+      "duration_seconds": 12343,
+      "thumbnail_url": "https://i.ytimg.com/vi/36kHuLjNbvg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "aynJpaKmxiI",
+      "title": "Phần 2- 2:  Trảm Thần Quan Thân Thể Mang Thần Tai",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T17:56:53Z",
+      "duration_seconds": 10185,
+      "thumbnail_url": "https://i.ytimg.com/vi/aynJpaKmxiI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ddzOLZwMBJ4",
+      "title": "Phần 2- 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T17:52:57Z",
+      "duration_seconds": 9696,
+      "thumbnail_url": "https://i.ytimg.com/vi/ddzOLZwMBJ4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "5YyU2eaaGNc",
       "title": "Full | Xuyên Không Thành Vợ Chồng Ở Mạt Thế Cặp Bài Trùng Cà Khịa Sinh Tồn Giữa Bão Phóng Xạ",
@@ -21,7 +301,7 @@
       "channel": "movies",
       "channel_title": "Thảo Lác ",
       "published_at": "2026-12-03T12:30:43Z",
-      "duration_seconds": 10798,
+      "duration_seconds": 10791,
       "thumbnail_url": "https://i.ytimg.com/vi/1ORvhLutlUI/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
@@ -385,7 +665,7 @@
       "channel": "movies",
       "channel_title": "Thảo Lác ",
       "published_at": "2026-12-02T11:03:20Z",
-      "duration_seconds": 11323,
+      "duration_seconds": 11317,
       "thumbnail_url": "https://i.ytimg.com/vi/QCMJP_X19RY/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
@@ -455,7 +735,7 @@
       "channel": "movies",
       "channel_title": "Thảo Lác ",
       "published_at": "2026-12-02T08:31:55Z",
-      "duration_seconds": 25472,
+      "duration_seconds": 25467,
       "thumbnail_url": "https://i.ytimg.com/vi/rRscTi_dWo8/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
@@ -1318,20 +1598,6 @@
       ]
     },
     {
-      "id": "drYiypO7q3I",
-      "title": "12 GIỜ THỎA MÃN | Đệ Tử Tạp Dịch Phế Linh Căn - Hệ Thống Khí Vận Thần Cấp - Ta Luôn Luôn Gặp May",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-30T04:31:40Z",
-      "duration_seconds": 42783,
-      "thumbnail_url": "https://i.ytimg.com/vi/drYiypO7q3I/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "sItZFEAO03Y",
       "title": "Full Mùa 3 | Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -1794,20 +2060,6 @@
       ]
     },
     {
-      "id": "p2l7NyYfSSw",
-      "title": "9 GIỜ THỎA MÃN | Thần Trộm Vô Địch - Kỹ Năng Ẩn SSS+ Trộm 100% Thành Công - Ta Trở Thành Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-28T12:44:34Z",
-      "duration_seconds": 32654,
-      "thumbnail_url": "https://i.ytimg.com/vi/p2l7NyYfSSw/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "8KLcR_zm_lU",
       "title": "Trôi Dạt Đảo Dị Thế: Tôi Mang Hệ Thống Thống Trị Đảo Hoang | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -1829,20 +2081,6 @@
       "published_at": "2026-11-28T11:32:50Z",
       "duration_seconds": 12473,
       "thumbnail_url": "https://i.ytimg.com/vi/aQaxFMpg-PQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "l-XeB5mK4_w",
-      "title": "Phần 7-P2: Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-28T11:05:22Z",
-      "duration_seconds": 1472,
-      "thumbnail_url": "https://i.ytimg.com/vi/l-XeB5mK4_w/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -2354,20 +2592,6 @@
       ]
     },
     {
-      "id": "qea0dwnMBfY",
-      "title": "Phần 7-P1: Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-27T03:14:41Z",
-      "duration_seconds": 14274,
-      "thumbnail_url": "https://i.ytimg.com/vi/qea0dwnMBfY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "xh9Gr-wsjfg",
       "title": "Phần 6-P5: Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh",
       "channel": "movies3",
@@ -2704,20 +2928,6 @@
       ]
     },
     {
-      "id": "gK6QtnlZJZI",
-      "title": "Phần 49: Phàm Nhân Tu Tiên: Không Có Linh Căn Vẫn Có Thể Tu Tiên",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-25T09:19:59Z",
-      "duration_seconds": 7260,
-      "thumbnail_url": "https://i.ytimg.com/vi/gK6QtnlZJZI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "PnYeIonrWls",
       "title": "Phần 5-P4(601-1000): Sinh Ra Mang Lời Nguyền Chết Yểu, Ta Tu Luyện Để Đoạt Lại Trường Sinh",
       "channel": "movies3",
@@ -2935,20 +3145,6 @@
       "published_at": "2026-11-24T11:41:32Z",
       "duration_seconds": 13113,
       "thumbnail_url": "https://i.ytimg.com/vi/EA-jZK-ya_g/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "0BxOCuZMAHk",
-      "title": "Phần 32: Không Có Chút Tu Vi, Ta Tưởng Mình Là Phế Vật Cho Đến Khi Lão Tổ Gọi Ta Tiền Bối",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-24T11:23:54Z",
-      "duration_seconds": 9357,
-      "thumbnail_url": "https://i.ytimg.com/vi/0BxOCuZMAHk/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [

@@ -1,32 +1,32 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-07T03:03:30Z",
+  "last_success_at": "2026-12-07T14:15:14Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 2510,
-    "drama": 2330,
+    "cartoon": 2525,
+    "drama": 2344,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 2510
+    "movies": 2525
   },
   "source_counts": {
     "music": 575,
-    "movies": 408,
+    "movies": 416,
     "movies2": 173,
-    "movies3": 299,
+    "movies3": 300,
     "movies4": 57,
     "movies5": 159,
-    "movies6": 777,
+    "movies6": 783,
     "movies7": 641,
-    "drama": 135,
+    "drama": 136,
     "drama2": 319,
-    "drama3": 111,
-    "drama4": 330,
-    "drama5": 855,
-    "drama6": 764
+    "drama3": 114,
+    "drama4": 331,
+    "drama5": 859,
+    "drama6": 769
   },
   "sources": {
     "music": {
@@ -37,7 +37,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 408,
+      "video_count": 416,
       "sync_status": "ok",
       "error": ""
     },
@@ -49,7 +49,7 @@
     },
     "movies3": {
       "handle": "@nao-phang",
-      "video_count": 299,
+      "video_count": 300,
       "sync_status": "ok",
       "error": ""
     },
@@ -67,7 +67,7 @@
     },
     "movies6": {
       "handle": "@daudau.vietsub",
-      "video_count": 777,
+      "video_count": 783,
       "sync_status": "ok",
       "error": ""
     },
@@ -79,7 +79,7 @@
     },
     "drama": {
       "handle": "@nangngotdrama",
-      "video_count": 135,
+      "video_count": 136,
       "sync_status": "ok",
       "error": ""
     },
@@ -91,25 +91,25 @@
     },
     "drama3": {
       "handle": "@trieuvyreview",
-      "video_count": 111,
+      "video_count": 114,
       "sync_status": "ok",
       "error": ""
     },
     "drama4": {
       "handle": "@CiCix-drama",
-      "video_count": 330,
+      "video_count": 331,
       "sync_status": "ok",
       "error": ""
     },
     "drama5": {
       "handle": "@Gado-GadoClips-o1b",
-      "video_count": 855,
+      "video_count": 859,
       "sync_status": "ok",
       "error": ""
     },
     "drama6": {
       "handle": "@sambalclips",
-      "video_count": 764,
+      "video_count": 769,
       "sync_status": "ok",
       "error": ""
     }

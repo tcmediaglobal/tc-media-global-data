@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T14:15:14Z",
+  "generated_at": "2026-12-08T03:49:26Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -119,6 +119,146 @@
   },
   "videos": [
     {
+      "id": "ZZEAMyS4kO8",
+      "title": "Bé Gái Đào Sâm Trên Núi Bất Ngờ Nhặt Được Tổng Tài, Quyết Mang Về Làm Chồng Cho Mẹ",
+      "channel": "drama3",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-08T03:39:43Z",
+      "duration_seconds": 8343,
+      "thumbnail_url": "https://i.ytimg.com/vi/ZZEAMyS4kO8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "glPA08o8sOc",
+      "title": "Gadis Miskin Penjual Ikan Ditindas Preman, 2 Ular yang Pernah Ia Tolong Bawa CEO untuk Balas Budi",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-08T03:22:34Z",
+      "duration_seconds": 3835,
+      "thumbnail_url": "https://i.ytimg.com/vi/glPA08o8sOc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "8Vd_hvmYatk",
+      "title": "7 GIỜ | Thiên Nhãn - Phàm Nhân Vô Tình Sở Hữu Mắt Thần Âm Thầm Tu Thành Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T03:00:38Z",
+      "duration_seconds": 25783,
+      "thumbnail_url": "https://i.ytimg.com/vi/8Vd_hvmYatk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "mfu9_8aHuUs",
+      "title": "Miliarder wanita diselamatkan satpam dari preman; ternyata ia dewa perang, lalu diminta menikah",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-08T03:00:16Z",
+      "duration_seconds": 5201,
+      "thumbnail_url": "https://i.ytimg.com/vi/mfu9_8aHuUs/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "mOJA5vzx244",
+      "title": "Sinh Tồn Trên Đường Cao Tốc: Lách Luật Để Sống Sót | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-08T03:00:10Z",
+      "duration_seconds": 10222,
+      "thumbnail_url": "https://i.ytimg.com/vi/mOJA5vzx244/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "fv-DM_5X11Q",
+      "title": "Gadis Hamil Melamar Kerja dan Dihina, Tak Disangka Ayah Bayinya Adalah CEO, Bos Mereka Sendiri!",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-08T02:30:16Z",
+      "duration_seconds": 4042,
+      "thumbnail_url": "https://i.ytimg.com/vi/fv-DM_5X11Q/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Lv5bve9nxIo",
+      "title": "4 GIỜ | Thần Tàng Tháp - Đệ Tử Ngoại Môn Phế Hết Tu Vi - Sở Hữu Tháp Thần Nghịch Thiên Cải Mệnh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T02:00:27Z",
+      "duration_seconds": 13690,
+      "thumbnail_url": "https://i.ytimg.com/vi/Lv5bve9nxIo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "P7eGMtzQB04",
+      "title": "P1-2 | 6 GIỜ | Triệu Hồi Ma Vương - Cứ Ngỡ Phế Vật Nào Ngờ Là Ma Vương 1 Đấm 10 Triệu Máu",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T01:00:05Z",
+      "duration_seconds": 20981,
+      "thumbnail_url": "https://i.ytimg.com/vi/P7eGMtzQB04/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "C30DAWEF6Zg",
+      "title": "Phần 9: Sơn Hải Hiển Thánh - Con Đường Từ Kẻ Hái Thuốc Đến Thành Chí Tôn",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-07T16:59:35Z",
+      "duration_seconds": 9105,
+      "thumbnail_url": "https://i.ytimg.com/vi/C30DAWEF6Zg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "hsDEsCvezqM",
+      "title": "P1-4 | 16 GIỜ THỎA MÃN | Sinh Tồn Tận Thế Trên Cao Tốc - Hệ Thống Nâng Cấp Vũ Trang Thần Cấp",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-07T14:22:08Z",
+      "duration_seconds": 58152,
+      "thumbnail_url": "https://i.ytimg.com/vi/hsDEsCvezqM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
       "id": "3zfyhVJuoCY",
       "title": "Sinh Tồn  Trên Hoang Đảo Cùng Hoa Khôi | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -232,7 +372,7 @@
     },
     {
       "id": "JF4X53tExEQ",
-      "title": "Anh trai quỳ gối bảo vệ vợ bầu,bị sỉ nhục; giây sau, nữ tổng tài xuất hiện,đuổi cả nhà tài phiệt đi!",
+      "title": "Anh trai quỳ gối vì vợ bầu, nào ngờ em gái là nữ tổng tài quyền lực, khiến kẻ ác trả giá đắt!",
       "channel": "drama4",
       "channel_title": "Câu Chuyện Tình Yêu",
       "published_at": "2026-12-07T11:27:00Z",
@@ -3171,20 +3311,6 @@
       ]
     },
     {
-      "id": "V9l5gX--f1g",
-      "title": "PHẦN 6 - TẬP 6 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-03T01:23:28Z",
-      "duration_seconds": 6639,
-      "thumbnail_url": "https://i.ytimg.com/vi/V9l5gX--f1g/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "fBqDEL-x4N8",
       "title": "Phần 10 | Hồng Mông Không Gian Luyện Hóa Vạn Vật, Đệ Tử Linh Căn Phàm Phẩm Trở Thành Cường Giả",
       "channel": "movies",
@@ -3479,20 +3605,6 @@
       ]
     },
     {
-      "id": "zYlwdf4B1D4",
-      "title": "7 GIỜ THỎA MÃN | Bậc Thầy Thuần Thú - Phế Vật Nhưng Ta Có Khả Năng Chia Sẻ Dị Năng Với Linh Thú",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-02T06:30:38Z",
-      "duration_seconds": 24748,
-      "thumbnail_url": "https://i.ytimg.com/vi/zYlwdf4B1D4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "eER9EyoBdmY",
       "title": "Phần 6-P3: Sinh Ra Mang Lời Nguyền Chết Yểu, Ta Tu Luyện Để Đoạt Lại Trường Sinh",
       "channel": "movies3",
@@ -3717,20 +3829,6 @@
       ]
     },
     {
-      "id": "gGHon32oG3g",
-      "title": "PHẦN 6 - TẬP 5 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-02T02:01:29Z",
-      "duration_seconds": 6712,
-      "thumbnail_url": "https://i.ytimg.com/vi/gGHon32oG3g/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "h0T9NN-Pjf0",
       "title": "PHẦN 8 |  Vạn Cổ Sư Tôn: Ta Chỉ Muốn Nằm Ngang, Hệ Thống Thu Đồ Hoàn Trả Vạn Lần",
       "channel": "movies",
@@ -3840,20 +3938,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "Y1TfvOYT8tk",
-      "title": "PHẦN 6 - TẬP 4 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-01T11:05:46Z",
-      "duration_seconds": 6713,
-      "thumbnail_url": "https://i.ytimg.com/vi/Y1TfvOYT8tk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -3990,20 +4074,6 @@
       "published_at": "2026-12-01T08:24:20Z",
       "duration_seconds": 15197,
       "thumbnail_url": "https://i.ytimg.com/vi/CksJtS-t9_I/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "dt5eK57IfEw",
-      "title": "PHẦN 2 - TẬP 3 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-01T07:25:16Z",
-      "duration_seconds": 13652,
-      "thumbnail_url": "https://i.ytimg.com/vi/dt5eK57IfEw/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -4424,20 +4494,6 @@
       "published_at": "2026-11-30T12:00:29Z",
       "duration_seconds": 13341,
       "thumbnail_url": "https://i.ytimg.com/vi/wM-Q6tCZU8Y/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "Optf9oyAP8U",
-      "title": "PHẦN 6 - TẬP 3 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-30T11:43:17Z",
-      "duration_seconds": 6815,
-      "thumbnail_url": "https://i.ytimg.com/vi/Optf9oyAP8U/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -5159,20 +5215,6 @@
       ]
     },
     {
-      "id": "rCPrr-2DaSA",
-      "title": "PHẦN 2 - TẬP 2 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-29T08:37:40Z",
-      "duration_seconds": 15935,
-      "thumbnail_url": "https://i.ytimg.com/vi/rCPrr-2DaSA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "y0V7y8-iYrU",
       "title": "11,5 GIỜ THỎA MÃN | 1 TỶ MÁU - Đệ Tử Phế Vật - Hệ Thống Càng Mất Máu Càng Mạnh",
       "channel": "movies",
@@ -5418,34 +5460,6 @@
       "published_at": "2026-11-29T02:54:25Z",
       "duration_seconds": 20237,
       "thumbnail_url": "https://i.ytimg.com/vi/vTwfMI_HsO8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "ysod2AfiAc4",
-      "title": "PHẦN 6 - TẬP 2 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-29T00:53:41Z",
-      "duration_seconds": 6921,
-      "thumbnail_url": "https://i.ytimg.com/vi/ysod2AfiAc4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "0C9oBXXnQAk",
-      "title": "Hệ Thống 1 Xu Đổi Lấy 1 Năm Tu Vi - Phế Vật Bất Bại Có Tu Vi Sánh Ngang Thiên Đạo",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-28T13:18:33Z",
-      "duration_seconds": 10958,
-      "thumbnail_url": "https://i.ytimg.com/vi/0C9oBXXnQAk/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -5887,20 +5901,6 @@
       ]
     },
     {
-      "id": "346QYtHAwQc",
-      "title": "PHẦN 6 - TẬP 1 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-28T00:41:10Z",
-      "duration_seconds": 6909,
-      "thumbnail_url": "https://i.ytimg.com/vi/346QYtHAwQc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "fzmuDVtCgc8",
       "title": "3 Pemulung Ayah Anak Dihina di Toko Emas! Gadis Baik Bantu, Mereka Miliarder Borong Emas untuknya!",
       "channel": "drama5",
@@ -6318,20 +6318,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "7KqH4BGEHs8",
-      "title": "PHẦN 2 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-26T12:14:17Z",
-      "duration_seconds": 11038,
-      "thumbnail_url": "https://i.ytimg.com/vi/7KqH4BGEHs8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -17155,20 +17141,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "9-foD_gmdvc",
-      "title": "Xu Cát Tị Hung Châu, Ta Cẩu Thành Tiên Đạo Chí Tôn (FULL TẬP 1-138) Tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-11-03T23:00:00Z",
-      "duration_seconds": 9681,
-      "thumbnail_url": "https://i.ytimg.com/vi/9-foD_gmdvc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -36963,20 +36935,6 @@
       ]
     },
     {
-      "id": "Gg_EJKONqJE",
-      "title": "MÙA 2 | Ta Có Vô Hạn Lần Hồi Sinh | Tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-09-25T23:00:25Z",
-      "duration_seconds": 9347,
-      "thumbnail_url": "https://i.ytimg.com/vi/Gg_EJKONqJE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "W9FuLG-JyuM",
       "title": "Phần 12: Tụ Bảo Tiên Bồn - Nhặt Được Chậu Mẻ Có Thể Nâng Cấp Bảo Vật, Ta Nghịch Thiên Cải Mệnh",
       "channel": "movies3",
@@ -44616,20 +44574,6 @@
       "kind": "short",
       "categories": [
         "shorts"
-      ]
-    },
-    {
-      "id": "4XAyLEaXqM4",
-      "title": "CEO Wanita Angkat Gaun Pengantin Bantu Satpam Kabur Dari Preman, Lalu Memaksanya Menikahinya",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-09-09T11:00:36Z",
-      "duration_seconds": 7728,
-      "thumbnail_url": "https://i.ytimg.com/vi/4XAyLEaXqM4/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T03:49:26Z",
+  "generated_at": "2026-12-08T15:14:22Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,510 @@
     }
   },
   "videos": [
+    {
+      "id": "_m-CpQNysKk",
+      "title": "Phần 19: Phù Tiên Nhân Phù Đạo Tổ Sư",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-08T15:08:18Z",
+      "duration_seconds": 15545,
+      "thumbnail_url": "https://i.ytimg.com/vi/_m-CpQNysKk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "y6iomRt7O5M",
+      "title": "5 GIỜ | Nhất Kiếm Phá Thiên - Thiếu Gia Phế Vật Giam Cầm 3 Năm - Vô Địch Trở Về Với Chí Tôn Huyết",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T13:45:54Z",
+      "duration_seconds": 17827,
+      "thumbnail_url": "https://i.ytimg.com/vi/y6iomRt7O5M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "CBOPwrSx0v4",
+      "title": "Thiếu Gia Không Linh Căn - Nào Ngờ Là Đại Đế Trọng Sinh - Âm Thầm Trở Lại Đỉnh Cao Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T13:32:45Z",
+      "duration_seconds": 8447,
+      "thumbnail_url": "https://i.ytimg.com/vi/CBOPwrSx0v4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Snoe4i7ZvVI",
+      "title": "Tận Thế Cực Hàn Tích Trữ Sinh Tồn & Tiến Hóa Không Gian Để Đại Chiến Dị Chủng | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-08T13:00:16Z",
+      "duration_seconds": 9822,
+      "thumbnail_url": "https://i.ytimg.com/vi/Snoe4i7ZvVI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "l3w9kqYKWoU",
+      "title": "Phần 11: Từ Tạp Dịch Vô Danh, Ta Khổ Tu Phù Đạo Nghịch Thiên Thành Tiên Nhân",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-08T12:48:01Z",
+      "duration_seconds": 10610,
+      "thumbnail_url": "https://i.ytimg.com/vi/l3w9kqYKWoU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Lp2C44plAlA",
+      "title": "P1-2 | 6,5 GIỜ | Thiếu Gia Phế Vật  Tu Tiên - Nhiệm Vụ Thần Cấp Thưởng Vô Hạn Tu Vi Công Pháp",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T12:31:19Z",
+      "duration_seconds": 23544,
+      "thumbnail_url": "https://i.ytimg.com/vi/Lp2C44plAlA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "1SVuiGxms2A",
+      "title": "Gadis Bodoh Ternyata Dewi Pedang, Adik Dibully, Sekali Perintah Panggil Dewa Pedang Kalahkan Semua",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-08T12:30:09Z",
+      "duration_seconds": 4252,
+      "thumbnail_url": "https://i.ytimg.com/vi/1SVuiGxms2A/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "WxBIa4DY23g",
+      "title": "Từ Kẻ Thợ Rèn Vô Danh Đến Tân Sinh Viên Bị Cả Thế Giới Dòm Ngó! | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-08T12:00:38Z",
+      "duration_seconds": 9249,
+      "thumbnail_url": "https://i.ytimg.com/vi/WxBIa4DY23g/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "6b1VtwM_ajY",
+      "title": "Perawat Selamatkan Nenek Sekarat di Trotoar, Ternyata Nenek CEO yang Ingin Dia Jadi Cucu Menantunya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-08T11:42:19Z",
+      "duration_seconds": 4036,
+      "thumbnail_url": "https://i.ytimg.com/vi/6b1VtwM_ajY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "6IgNRlfAsj0",
+      "title": "Thái Tử Điểm Danh - Nhận Ngay Tu Vi Tiên Thiên Cảnh Đỉnh Phong - Không Hề Che Giấu Việc Mình Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T11:28:08Z",
+      "duration_seconds": 8491,
+      "thumbnail_url": "https://i.ytimg.com/vi/6IgNRlfAsj0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "TSoVsqj0sws",
+      "title": "Đầu Bếp SSS Giữa Bầy Yêu Thú Dùng Đồ Ăn Gánh Cả Quốc Gia! | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-08T11:00:38Z",
+      "duration_seconds": 9163,
+      "thumbnail_url": "https://i.ytimg.com/vi/TSoVsqj0sws/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7W-R6ymVI9g",
+      "title": "Tuan Muda Disabilitas Benci Disentuh Wanita, Namun Istri Desa Barunya Membuatnya Pulih",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-08T11:00:15Z",
+      "duration_seconds": 4165,
+      "thumbnail_url": "https://i.ytimg.com/vi/7W-R6ymVI9g/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "HkMlVRNIZZo",
+      "title": "4 GIỜ | Đệ Tử Tạp Dịch - Hệ Thống Thiên Đạo Vô Thượng Muốn Diệt Ta - Nào Ngờ Ta Càng Mạnh Lên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T10:31:19Z",
+      "duration_seconds": 13081,
+      "thumbnail_url": "https://i.ytimg.com/vi/HkMlVRNIZZo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "AVyYkAY1eW4",
+      "title": "Pengemis Tidur 1000 Tahun di Peti Mati, Bangun Dihina CEO Wanita, Ternyata Dewa Perang, Semua Sujud",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-08T10:15:24Z",
+      "duration_seconds": 5555,
+      "thumbnail_url": "https://i.ytimg.com/vi/AVyYkAY1eW4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "waPgrv_6Tcs",
+      "title": "Dewi perang turun gunung, menyelamatkan CEO di kursi roda—tak disangka ia ingin menikahinya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-08T10:00:40Z",
+      "duration_seconds": 6825,
+      "thumbnail_url": "https://i.ytimg.com/vi/waPgrv_6Tcs/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "HtGpp9n3LxA",
+      "title": "Full Mùa 4 | Tận Thế Trăng Máu Ta Nâng Cấp Xe Bán Tải Thành Di Vật | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-08T10:00:09Z",
+      "duration_seconds": 10699,
+      "thumbnail_url": "https://i.ytimg.com/vi/HtGpp9n3LxA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Trm2JRVZIxs",
+      "title": "Phần 4: Một Giây Tu Luyện Vạn Năm, Phế Vật Nghịch Thiên Thành Võ Đế",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-08T09:43:13Z",
+      "duration_seconds": 8384,
+      "thumbnail_url": "https://i.ytimg.com/vi/Trm2JRVZIxs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5zaXx_6fu-E",
+      "title": "P1-3 | 14,5 GIỜ THỎA MÃN | Ngày Tận Thế - Sống Sót Đến Cùng - Hệ Thống Không Gian Thần Cấp",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T09:30:29Z",
+      "duration_seconds": 51945,
+      "thumbnail_url": "https://i.ytimg.com/vi/5zaXx_6fu-E/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "1UQMfPEpsqI",
+      "title": "Biên quan thiếu lương thực, bé gái mở cánh cổng thời không đổi rau rừng lấy hàng nghìn bao gạo",
+      "channel": "drama3",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-08T09:00:11Z",
+      "duration_seconds": 12546,
+      "thumbnail_url": "https://i.ytimg.com/vi/1UQMfPEpsqI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "tNdMimpASLM",
+      "title": "Vô Thượng Gia Tộc - Lão Tổ Triệu Năm Trở Về Với Tu Vi  Thiên Đế - Dùng Sức Mạnh Phục Hưng Gia Tộc",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T08:30:16Z",
+      "duration_seconds": 8759,
+      "thumbnail_url": "https://i.ytimg.com/vi/tNdMimpASLM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "cx1UdI1RNdQ",
+      "title": "Phần 8: Trảm Thần Quan: Thân Thể Mang Thần Tai",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-08T08:18:00Z",
+      "duration_seconds": 8838,
+      "thumbnail_url": "https://i.ytimg.com/vi/cx1UdI1RNdQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5Emxfas6_fI",
+      "title": "Pemuda Miskin Merawat Gadis Bisu, Tak Sengaja Temukan Cincin Rusak, Ternyata Pusaka Membuatnya Kaya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-08T08:00:14Z",
+      "duration_seconds": 4491,
+      "thumbnail_url": "https://i.ytimg.com/vi/5Emxfas6_fI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Rv7oU-W-H7w",
+      "title": "P1-2 | 5 GIỜ | Mạt Thế Dị Năng - Xây Đội Hình Tối Thượng Thông Qua Cướp Đoạt Vô Tận Dị Năng SSS+",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T07:31:27Z",
+      "duration_seconds": 17697,
+      "thumbnail_url": "https://i.ytimg.com/vi/Rv7oU-W-H7w/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "D55FKF0kYPc",
+      "title": "Ta Chỉ Là Tạp Dịch Quét Tàng Kinh Các, Ai Ngờ Võ Học Nào Nhìn Qua Cũng Biết | FULL MÙA 1 | lephidung",
+      "channel": "movies7",
+      "channel_title": "tại hạ Lệ Phi Dũng",
+      "published_at": "2026-12-08T07:18:33Z",
+      "duration_seconds": 13064,
+      "thumbnail_url": "https://i.ytimg.com/vi/D55FKF0kYPc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "aMraemFXvTE",
+      "title": "Phần 6: Bị Cướp Về Làm Lô Đỉnh, Ta Còn Chưa Ra Tay Sư Tôn Đã Tự Ngã Vào Lòng",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-08T07:01:53Z",
+      "duration_seconds": 7935,
+      "thumbnail_url": "https://i.ytimg.com/vi/aMraemFXvTE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "jaPeDA0kBAs",
+      "title": "Bé Tuệ Được Nhận Nuôi Nào Ngờ Nói Chuyện Với Cây Cỏ, Trồng Nấm Đưa Gia Đình Nghèo Vươn Lên",
+      "channel": "drama3",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-08T07:00:12Z",
+      "duration_seconds": 7583,
+      "thumbnail_url": "https://i.ytimg.com/vi/jaPeDA0kBAs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "oKZLIBEZ2FQ",
+      "title": "3 GIỜ | Bị Cướp Chí Tôn Cốt - Thánh Tử Nhờ Viên Đá Vỡ Kích Hoạt Hỗn Độn Thần Thể Trở Về Tông Môn",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T06:31:37Z",
+      "duration_seconds": 10262,
+      "thumbnail_url": "https://i.ytimg.com/vi/oKZLIBEZ2FQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qpEFEcHMFCg",
+      "title": "Phần 14: Từ Đống Xác Trở Lại, Cầm Đao Khuấy Động Giang Hồ, Lật Tung Bàn Cờ",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-08T05:59:33Z",
+      "duration_seconds": 8183,
+      "thumbnail_url": "https://i.ytimg.com/vi/qpEFEcHMFCg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "pUW9qqdh4kY",
+      "title": "Trọng Sinh Mạt Thế: Có Hệ Thống Hoàn Trả Trăm Lần Ta Sống Sót Như Thần | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-08T05:31:22Z",
+      "duration_seconds": 9042,
+      "thumbnail_url": "https://i.ytimg.com/vi/pUW9qqdh4kY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "CBbf-sLYTso",
+      "title": "CEO Dipaksa Menikahi Gadis Desa yang Tak Menarik Baginya, Ternyata Ia Membuatnya Jatuh Hati",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-08T05:00:08Z",
+      "duration_seconds": 4667,
+      "thumbnail_url": "https://i.ytimg.com/vi/CBbf-sLYTso/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "wBu0zGMX65k",
+      "title": "Noãn Noãn Được Tổng Tài Nhận Về, Không Ngờ 6 Anh Trai Tranh Nhau Cưng Đến Mức Bỏ Cả Công Việc",
+      "channel": "drama3",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-08T05:00:02Z",
+      "duration_seconds": 8328,
+      "thumbnail_url": "https://i.ytimg.com/vi/wBu0zGMX65k/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "th3fDhCMdXI",
+      "title": "Sư Phụ Nào Ngờ Là Đạo Tổ Bất Bại - Đại Đế Đã Đến Cửa Tông Môn - Người Đừng Giả Vờ Nữa",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T04:30:11Z",
+      "duration_seconds": 8438,
+      "thumbnail_url": "https://i.ytimg.com/vi/th3fDhCMdXI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "GeOlv2HtmNE",
+      "title": "Adik Berbaju Lusuh Cari Kakak, Diremehkan Ipar, Ternyata Miliarder Wanita Pura Miskin demi Uji Hati",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-08T04:26:15Z",
+      "duration_seconds": 4073,
+      "thumbnail_url": "https://i.ytimg.com/vi/GeOlv2HtmNE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "QFopb_MS714",
+      "title": "Được Tiểu Long Nữ Ban Mắt Thần Chàng Trai Nghèo Săn Hải Sản Đổi Đời | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-08T04:00:16Z",
+      "duration_seconds": 8527,
+      "thumbnail_url": "https://i.ytimg.com/vi/QFopb_MS714/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "vN7jhD-u8vg",
+      "title": "5,5 GIỜ | Thiên Tài Xuyên Làm Chàng Rể Phủ Đại Tướng - Hắn Không Thể Che Giấu Tài Năng Được Nữa",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-08T04:00:13Z",
+      "duration_seconds": 18882,
+      "thumbnail_url": "https://i.ytimg.com/vi/vN7jhD-u8vg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "YBKrvGPRrl8",
+      "title": "Pengemis keracunan diselamatkan gadis desa semalaman; ternyata punya sistem, ia minta dinikahi",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-08T04:00:02Z",
+      "duration_seconds": 4148,
+      "thumbnail_url": "https://i.ytimg.com/vi/YBKrvGPRrl8/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "ZZEAMyS4kO8",
       "title": "Bé Gái Đào Sâm Trên Núi Bất Ngờ Nhặt Được Tổng Tài, Quyết Mang Về Làm Chồng Cho Mẹ",
@@ -2667,20 +3171,6 @@
       ]
     },
     {
-      "id": "9Xp9D4_dUcg",
-      "title": "PHẦN 2 - TẬP 6 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-04T00:25:36Z",
-      "duration_seconds": 4314,
-      "thumbnail_url": "https://i.ytimg.com/vi/9Xp9D4_dUcg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "l7H9v78m6pA",
       "title": "Chàng Trai Xuyên Không Vào Bộ Lạc Miêu Linh, Dạy Họ Săn Bắn Và Làm Muối Rồi Trở Thành Thầy Phù Thủy",
       "channel": "drama3",
@@ -3224,20 +3714,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "vO0LL68Qlc4",
-      "title": "PHẦN 2 - TẬP 5 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-03T03:31:37Z",
-      "duration_seconds": 6006,
-      "thumbnail_url": "https://i.ytimg.com/vi/vO0LL68Qlc4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -3815,20 +4291,6 @@
       ]
     },
     {
-      "id": "YnXIUGxbG6A",
-      "title": "PHẦN 2 - TẬP 4 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-02T02:59:13Z",
-      "duration_seconds": 6828,
-      "thumbnail_url": "https://i.ytimg.com/vi/YnXIUGxbG6A/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "h0T9NN-Pjf0",
       "title": "PHẦN 8 |  Vạn Cổ Sư Tôn: Ta Chỉ Muốn Nằm Ngang, Hệ Thống Thu Đồ Hoàn Trả Vạn Lần",
       "channel": "movies",
@@ -4179,20 +4641,6 @@
       ]
     },
     {
-      "id": "NKCvZavSmX4",
-      "title": "20 GIỜ THỎA MÃN BẢN ĐẸP | Thiếu Chủ Phế Linh Căn - Ta Có 3 Thiên Phú Thần Cấp Nghịch Thiên Tu Đạo",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-01T04:09:11Z",
-      "duration_seconds": 70253,
-      "thumbnail_url": "https://i.ytimg.com/vi/NKCvZavSmX4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "71GJAf0x5Dg",
       "title": "Ayah dan Putri Kecil Beternak Babi di Gunung, Diincar Preman! Ternyata Dewa Perang, Bantai Mereka!",
       "channel": "drama5",
@@ -4344,20 +4792,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "CY3xL1H34jM",
-      "title": "8 GIỜ THỎA MÃN | Lật Thẻ Nâng Cấp Xe Nát Thành Pháo Đài Bất Khả Xâm Phạm Vào Ngày Tận Thế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-01T01:57:34Z",
-      "duration_seconds": 29356,
-      "thumbnail_url": "https://i.ytimg.com/vi/CY3xL1H34jM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -5124,20 +5558,6 @@
       "published_at": "2026-11-29T11:00:14Z",
       "duration_seconds": 6296,
       "thumbnail_url": "https://i.ytimg.com/vi/QpL-Tt_xg5E/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "F4GsO8peb28",
-      "title": "10 GIỜ THỎA MÃN | Chàng Rể Không Linh Căn Bị Coi Thường - Nào Ngờ Hắn Đã Vô Địch Từ Rất Lâu",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-29T10:42:29Z",
-      "duration_seconds": 35574,
-      "thumbnail_url": "https://i.ytimg.com/vi/F4GsO8peb28/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -6832,20 +7252,6 @@
       "published_at": "2026-11-25T07:19:35Z",
       "duration_seconds": 23429,
       "thumbnail_url": "https://i.ytimg.com/vi/PnYeIonrWls/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "lmmDfhf9HYk",
-      "title": "PHẦN 3 | Thiếu Tông Chủ Phế Vật - Hệ Thống Triệu Hồi Tiên Tộc Tối Thượng - Siêu Cấp Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-25T06:30:13Z",
-      "duration_seconds": 9582,
-      "thumbnail_url": "https://i.ytimg.com/vi/lmmDfhf9HYk/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -34926,20 +35332,6 @@
       "kind": "regular",
       "categories": [
         "music"
-      ]
-    },
-    {
-      "id": "FRtyQm0T1lE",
-      "title": "MÙA 4 | Thức Tỉnh Hệ Thống Càng Chớt Càng Mạnh,Ta Đi Khắp Nơi Cầu Xin Nữ Đế Giớt Mình",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-09-30T13:32:14Z",
-      "duration_seconds": 11866,
-      "thumbnail_url": "https://i.ytimg.com/vi/FRtyQm0T1lE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {

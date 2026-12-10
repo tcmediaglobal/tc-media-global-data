@@ -1,32 +1,32 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-09T13:40:48Z",
+  "last_success_at": "2026-12-10T04:38:57Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 2491,
-    "drama": 2378,
+    "cartoon": 2482,
+    "drama": 2384,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 2491
+    "movies": 2482
   },
   "source_counts": {
     "music": 575,
-    "movies": 376,
+    "movies": 380,
     "movies2": 173,
-    "movies3": 303,
+    "movies3": 302,
     "movies4": 57,
     "movies5": 159,
-    "movies6": 798,
-    "movies7": 629,
+    "movies6": 800,
+    "movies7": 615,
     "drama": 137,
     "drama2": 319,
-    "drama3": 123,
+    "drama3": 125,
     "drama4": 332,
-    "drama5": 874,
-    "drama6": 777
+    "drama5": 877,
+    "drama6": 778
   },
   "sources": {
     "music": {
@@ -37,7 +37,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 376,
+      "video_count": 380,
       "sync_status": "ok",
       "error": ""
     },
@@ -49,7 +49,7 @@
     },
     "movies3": {
       "handle": "@nao-phang",
-      "video_count": 303,
+      "video_count": 302,
       "sync_status": "ok",
       "error": ""
     },
@@ -67,13 +67,13 @@
     },
     "movies6": {
       "handle": "@daudau.vietsub",
-      "video_count": 798,
+      "video_count": 800,
       "sync_status": "ok",
       "error": ""
     },
     "movies7": {
       "handle": "@taihalephidung",
-      "video_count": 629,
+      "video_count": 615,
       "sync_status": "ok",
       "error": ""
     },
@@ -91,7 +91,7 @@
     },
     "drama3": {
       "handle": "@trieuvyreview",
-      "video_count": 123,
+      "video_count": 125,
       "sync_status": "ok",
       "error": ""
     },
@@ -103,13 +103,13 @@
     },
     "drama5": {
       "handle": "@Gado-GadoClips-o1b",
-      "video_count": 874,
+      "video_count": 877,
       "sync_status": "ok",
       "error": ""
     },
     "drama6": {
       "handle": "@sambalclips",
-      "video_count": 777,
+      "video_count": 778,
       "sync_status": "ok",
       "error": ""
     }

@@ -1,32 +1,32 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-13T08:12:01Z",
+  "last_success_at": "2026-12-14T00:09:34Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 2150,
-    "drama": 2368,
+    "cartoon": 2158,
+    "drama": 2354,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 2150
+    "movies": 2158
   },
   "source_counts": {
     "music": 575,
-    "movies": 327,
+    "movies": 332,
     "movies2": 173,
     "movies3": 26,
     "movies4": 57,
     "movies5": 159,
     "movies6": 811,
-    "movies7": 601,
+    "movies7": 604,
     "drama": 138,
     "drama2": 319,
-    "drama3": 80,
+    "drama3": 58,
     "drama4": 334,
-    "drama5": 897,
-    "drama6": 784
+    "drama5": 903,
+    "drama6": 786
   },
   "sources": {
     "music": {
@@ -37,7 +37,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 327,
+      "video_count": 332,
       "sync_status": "ok",
       "error": ""
     },
@@ -73,7 +73,7 @@
     },
     "movies7": {
       "handle": "@taihalephidung",
-      "video_count": 601,
+      "video_count": 604,
       "sync_status": "ok",
       "error": ""
     },
@@ -91,7 +91,7 @@
     },
     "drama3": {
       "handle": "@trieuvyreview",
-      "video_count": 80,
+      "video_count": 58,
       "sync_status": "ok",
       "error": ""
     },
@@ -103,13 +103,13 @@
     },
     "drama5": {
       "handle": "@Gado-GadoClips-o1b",
-      "video_count": 897,
+      "video_count": 903,
       "sync_status": "ok",
       "error": ""
     },
     "drama6": {
       "handle": "@sambalclips",
-      "video_count": 784,
+      "video_count": 786,
       "sync_status": "ok",
       "error": ""
     }

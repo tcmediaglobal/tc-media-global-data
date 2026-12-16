@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T11:53:47Z",
+  "generated_at": "2026-12-16T05:39:41Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,244 @@
     }
   },
   "videos": [
+    {
+      "id": "ZLW_wuhu5Mw",
+      "title": "CEO Wanita Dicegat Dan Diancam Preman, Minta Tolong Pengemis, Ternyata Raja Naga Yang Menolongnya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-16T05:00:34Z",
+      "duration_seconds": 4347,
+      "thumbnail_url": "https://i.ytimg.com/vi/ZLW_wuhu5Mw/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "1spd3mWMRnE",
+      "title": "Pemuda Jual Ikan di Pasar, Dirusak dan Diusir Preman, Ternyata Dewa Silat, 1 Jurus Taklukkan Semua",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-16T04:25:06Z",
+      "duration_seconds": 4709,
+      "thumbnail_url": "https://i.ytimg.com/vi/1spd3mWMRnE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "2Y_q_k2UL9Y",
+      "title": "Hỗn Độn Thần Đỉnh Luyện Hóa Phế Đan - Đệ Tử Tạp Dịch Phế Vật Âm Thầm Tu Thành Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-16T04:04:19Z",
+      "duration_seconds": 9092,
+      "thumbnail_url": "https://i.ytimg.com/vi/2Y_q_k2UL9Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "A6auewwJkFk",
+      "title": "Cô gái quê cứu CEO trúng xuân dược, cùng anh thức trắng đêm giải độc, liền được cưới làm vợ!",
+      "channel": "drama",
+      "channel_title": "Nắng Ngọt Drama",
+      "published_at": "2026-12-16T04:00:21Z",
+      "duration_seconds": 6668,
+      "thumbnail_url": "https://i.ytimg.com/vi/A6auewwJkFk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "1KTIn8lPjpw",
+      "title": "6 GIỜ | Phong Chủ Phế Vật Nhận Nữ Đại Đế Làm Đệ Tử - Hệ Thống Thu Đồ Nằm Im Cũng Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-16T03:20:30Z",
+      "duration_seconds": 20297,
+      "thumbnail_url": "https://i.ytimg.com/vi/1KTIn8lPjpw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "wvB_anS_s9M",
+      "title": "Pengemis Menyepi di Desa, Dilamar 9 Miliarder Wanita Terkaya, Ternyata Dewa Perang Pura Miskin",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-16T03:10:34Z",
+      "duration_seconds": 5759,
+      "thumbnail_url": "https://i.ytimg.com/vi/wvB_anS_s9M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "FkC4eifReOw",
+      "title": "Raja Naga Menyamar Jual Ikan Di Pasar, Preman Rusak Lapak Minta Uang, Ia Murka Hajar Mereka Semua",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-16T03:00:06Z",
+      "duration_seconds": 7261,
+      "thumbnail_url": "https://i.ytimg.com/vi/FkC4eifReOw/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "q-0c6p-H1aU",
+      "title": "Tuyệt Thế Kiếm Thể - Tạp Dịch Không Linh Căn Tối Ngày Quét Rác Nào Ngờ Là Cường Giả Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-16T02:05:20Z",
+      "duration_seconds": 8516,
+      "thumbnail_url": "https://i.ytimg.com/vi/q-0c6p-H1aU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "_BfMA2uapKo",
+      "title": "4,5 GIỜ | Thuần Dương Thần Tôn - Thiếu Gia Phế Vật Thành Đệ Nhất Đan Sư - Từng Bước Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-16T01:01:20Z",
+      "duration_seconds": 16259,
+      "thumbnail_url": "https://i.ytimg.com/vi/_BfMA2uapKo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "LeevpjjB0-I",
+      "title": "A Poor Old Man Uses His Divine Eyes to Discover Hidden Antiques and Sell Gold for 500 Million Yuan",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-15T22:00:10Z",
+      "duration_seconds": 7798,
+      "thumbnail_url": "https://i.ytimg.com/vi/LeevpjjB0-I/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "U0MZpqogpts",
+      "title": "A Poor Student Uses His Divine Eyes to Turn 100 Yuan into a Fortune in a Live Antique Treasure Hunt",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-15T20:00:37Z",
+      "duration_seconds": 7469,
+      "thumbnail_url": "https://i.ytimg.com/vi/U0MZpqogpts/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "M4ZGuljuUqA",
+      "title": "A Scrap Collector Uses His X-Ray Vision to Find Rare Antiques and Earns 400 Million Yuan at Auction",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-15T18:00:24Z",
+      "duration_seconds": 4481,
+      "thumbnail_url": "https://i.ytimg.com/vi/M4ZGuljuUqA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "O5FkAOQqPWE",
+      "title": "A Poor Scrap Collector Uses His Divine Eyes to Find a Hidden Jade Treasure Worth 480 Million Yuan",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-15T17:00:34Z",
+      "duration_seconds": 6323,
+      "thumbnail_url": "https://i.ytimg.com/vi/O5FkAOQqPWE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "pu3doRjwpRU",
+      "title": "Bocah Ajak Ayah ke Hutan, Selamatkan 2 Hewan Terluka, Ternyata Penjaga Harta Karun, Sekeluarga Kaya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-15T17:00:00Z",
+      "duration_seconds": 4539,
+      "thumbnail_url": "https://i.ytimg.com/vi/pu3doRjwpRU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "fyr1QI5pHko",
+      "title": "Dewa Perang Pulang Kampung Cari Istri, Selamatkan 2 Gadis Korban Culik Preman, Mereka Minta Dinikahi",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-15T12:30:15Z",
+      "duration_seconds": 5955,
+      "thumbnail_url": "https://i.ytimg.com/vi/fyr1QI5pHko/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "aFvEnp4Q-KE",
+      "title": "PHẦN 6 - TẬP 4 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-15T12:24:21Z",
+      "duration_seconds": 1974,
+      "thumbnail_url": "https://i.ytimg.com/vi/aFvEnp4Q-KE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Cjn_gfb3Tdc",
+      "title": "A Man Uses His Divine Eyes to Discover 102 Ancient Gold Coins Hidden Inside a Sunken Ship at Sea!",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-15T12:00:09Z",
+      "duration_seconds": 8067,
+      "thumbnail_url": "https://i.ytimg.com/vi/Cjn_gfb3Tdc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "ya_C4iQD4o8",
       "title": "Gadis Miskin Traktir Pria Kelaparan, Ternyata Punya Sistem, Makin Banyak Uang untuknya Makin Kaya",
@@ -15800,20 +16038,6 @@
       ]
     },
     {
-      "id": "R-r0br0-CrI",
-      "title": "Tiểu Thư Giả Quẹt Thẻ Thất Bại Sau Bữa Tiệc 300 Nghìn Tệ, Nào Ngờ Chủ Quán Vạch Trần Mọi Âm Mưu!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-11-04T13:00:25Z",
-      "duration_seconds": 5171,
-      "thumbnail_url": "https://i.ytimg.com/vi/R-r0br0-CrI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "73HnjKtPg20",
       "title": "Dayang Pencuci Dipaksa Permaisuri Lepas Baju, Satu Bekas Luka Ungkap Ia Kaisar Wanita Menyamar",
       "channel": "drama5",
@@ -16108,20 +16332,6 @@
       ]
     },
     {
-      "id": "_HRKhIqalhs",
-      "title": "Cha Tỷ Phú Giả Làm Shipper Thử Lòng Con Trai Thất Lạc 20 Năm, Nào Ngờ Nhà Gái Ép Quỳ Ngay Đám Cưới!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-11-04T07:00:13Z",
-      "duration_seconds": 6813,
-      "thumbnail_url": "https://i.ytimg.com/vi/_HRKhIqalhs/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "Mcl-Vgiv4yI",
       "title": "Bị Coi Là Lão Già Hết Thời, Hắn Bỗng Sở Hữu Thiên Phú Tu Luyện Gấp 60 Lần, Một Rìu Định Càn Khôn!",
       "channel": "movies2",
@@ -16332,20 +16542,6 @@
       ]
     },
     {
-      "id": "znnnlrkFf6g",
-      "title": "Em Gái Cướp Hôn Ước Hào Môn, Đẩy Chị Về Quê Lấy Chồng, Nào Ngờ Mẹ Chồng Tặng Vòng Báu 120 Triệu Tệ!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-11-03T23:00:03Z",
-      "duration_seconds": 5177,
-      "thumbnail_url": "https://i.ytimg.com/vi/znnnlrkFf6g/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "xq-ZWzws57U",
       "title": "Bưu Gói Về Quê — Dân Ca Quê Hương Parody về Bán Hàng Online (Official Auto Vocal, 4:00)",
       "channel": "music",
@@ -16441,20 +16637,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "oANKk-jDDVg",
-      "title": "Bác Cả Mở Tiệc 420 Nghìn Tệ Mừng Con Đỗ Đại Học Rồi Ép Cháu Gái Trả, Nào Ngờ Cô Quản Lý Khách Sạn!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-11-03T12:00:09Z",
-      "duration_seconds": 6082,
-      "thumbnail_url": "https://i.ytimg.com/vi/oANKk-jDDVg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -16637,20 +16819,6 @@
       "kind": "regular",
       "categories": [
         "music"
-      ]
-    },
-    {
-      "id": "P7aqy2oZ0EE",
-      "title": "Bạn Gái Tát Anh Để Theo Thiếu Gia Nhà Giàu, Nào Ngờ Mẹ Anh Giả Làm Bảo Mẫu Là Chủ Tịch Nghìn Tỷ!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-11-03T07:00:31Z",
-      "duration_seconds": 9217,
-      "thumbnail_url": "https://i.ytimg.com/vi/P7aqy2oZ0EE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -16850,20 +17018,6 @@
       ]
     },
     {
-      "id": "8iiKBsnedsc",
-      "title": "Chồng Đòi Ly Hôn Để Cưới Nhân Tình, Nào Ngờ Mẹ Ruột Trao 6,68 Triệu Tệ Cho Con Dâu Đang Mang Bầu!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-11-02T23:00:25Z",
-      "duration_seconds": 4719,
-      "thumbnail_url": "https://i.ytimg.com/vi/8iiKBsnedsc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "LT8dJmgCG1I",
       "title": "Sàn Nhớ Em (Remix)",
       "channel": "music",
@@ -16917,20 +17071,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "I0zYXh9LQTs",
-      "title": "Bà Làm 3 Việc Nuôi Bạn Trai Hôn Mê Suốt 3 Năm, Nào Ngờ Ông Tỉnh Dậy Là Chủ Tịch Tập Đoàn Trăm Tỷ!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-11-02T13:00:26Z",
-      "duration_seconds": 8152,
-      "thumbnail_url": "https://i.ytimg.com/vi/I0zYXh9LQTs/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -17222,20 +17362,6 @@
       "duration_seconds": 3210,
       "thumbnail_url": "https://i.ytimg.com/vi/jH6lITom2Ko/maxresdefault.jpg",
       "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "VYOAv6fgOC8",
-      "title": "Bạn Thân Gửi Em Trai Đến Ở Nhờ, Nào Ngờ Chàng Trai Đã Thầm Yêu Cô Suốt 5 Năm, Quyết Tâm Theo Đuổi!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-11-02T05:00:12Z",
-      "duration_seconds": 6382,
-      "thumbnail_url": "https://i.ytimg.com/vi/VYOAv6fgOC8/maxresdefault.jpg",
-      "embeddable": true,
       "kind": "regular",
       "categories": [
         "drama"
@@ -17631,20 +17757,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "6pN6ZXSVI6o",
-      "title": "Chồng Chờ Vợ Bệnh Nặng Qua Đời Để Chiếm Nhà, Nào Ngờ Cô Ly Hôn Rồi Mở Hơn 100 Cửa Hàng Đồ Kho Lớn!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-11-01T11:00:06Z",
-      "duration_seconds": 9367,
-      "thumbnail_url": "https://i.ytimg.com/vi/6pN6ZXSVI6o/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -18602,20 +18714,6 @@
       ]
     },
     {
-      "id": "epgwQN1t-ok",
-      "title": "Mẹ Chồng Đuổi Bố Vợ Sau 19 Năm Chăm Cháu, Nào Ngờ Nhà Đứng Tên Con Dâu Và Cô Bán Nhà Đuổi Nhà Chồng",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-30T11:00:17Z",
-      "duration_seconds": 4594,
-      "thumbnail_url": "https://i.ytimg.com/vi/epgwQN1t-ok/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "Ngzr01mUtoc",
       "title": "Lão Tổ 300 Năm Ngủ Quên, Giấu Cảnh Giới Giả Dạng Đệ Tử Lẻn Vào Tông Môn, Dựng Lại Uy Danh",
       "channel": "movies2",
@@ -18725,20 +18823,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "Cj3yZjNdrcA",
-      "title": "Chị Gái Cướp Người Yêu, Mẹ Ép Cô Gả Thay Để Giữ Sính Lễ, Nào Ngờ Cô Đến Từ Thế Kỷ 21 Và Tự Làm Giàu",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-30T07:00:17Z",
-      "duration_seconds": 14446,
-      "thumbnail_url": "https://i.ytimg.com/vi/Cj3yZjNdrcA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {

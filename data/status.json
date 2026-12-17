@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-16T23:15:25Z",
+  "last_success_at": "2026-12-17T03:33:29Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
     "cartoon": 2165,
-    "drama": 2389,
+    "drama": 2391,
     "music_shorts": 353,
     "music_long": 38,
     "movies": 2165
@@ -25,8 +25,8 @@
     "drama2": 319,
     "drama3": 61,
     "drama4": 336,
-    "drama5": 925,
-    "drama6": 791
+    "drama5": 926,
+    "drama6": 792
   },
   "sources": {
     "music": {
@@ -103,13 +103,13 @@
     },
     "drama5": {
       "handle": "@Gado-GadoClips-o1b",
-      "video_count": 925,
+      "video_count": 926,
       "sync_status": "ok",
       "error": ""
     },
     "drama6": {
       "handle": "@sambalclips",
-      "video_count": 791,
+      "video_count": 792,
       "sync_status": "ok",
       "error": ""
     }

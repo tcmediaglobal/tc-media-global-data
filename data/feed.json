@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T07:14:44Z",
+  "generated_at": "2026-12-18T14:25:57Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,230 @@
     }
   },
   "videos": [
+    {
+      "id": "ZGecyI3jnYI",
+      "title": "อิสระในจังหวะ — 5 เพลง EDM พลังสูงจากไทย",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-18T14:12:29Z",
+      "duration_seconds": 885,
+      "thumbnail_url": "https://i.ytimg.com/vi/ZGecyI3jnYI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "aN4xY8Jv4YY",
+      "title": "3 GIỜ | Ngọc Bình Vấn Đạo - Phàm Nhân Phế Linh Căn Vô Tình Nhặt Được Bình Ngọc Âm Thầm Tu Tiên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-18T12:46:29Z",
+      "duration_seconds": 10738,
+      "thumbnail_url": "https://i.ytimg.com/vi/aN4xY8Jv4YY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "-tK5PsVB4eQ",
+      "title": "CEO Wanita Tabrak Kurir Makanan Miskin dengan Mobil Mewah, Ternyata Minta Menikah sebagai Ganti Rugi",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-18T12:30:08Z",
+      "duration_seconds": 5652,
+      "thumbnail_url": "https://i.ytimg.com/vi/-tK5PsVB4eQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "CKhL-sUnovQ",
+      "title": "Giữa Hội, Tôi Lạc Bước",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-18T12:05:46Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/CKhL-sUnovQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "JHqKy1bMN48",
+      "title": "Giữa Hội, Tôi Lạc Bước — Bài Lo-fi Buồn Parody Gốc | Official Lyrics",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-18T12:05:12Z",
+      "duration_seconds": 240,
+      "thumbnail_url": "https://i.ytimg.com/vi/JHqKy1bMN48/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "bsxbrtfIgUA",
+      "title": "6,5 GIỜ | Mệnh Thiên Thư - Chưởng Môn Nghèo Thu Đệ Tử Phế Vật - Nào Ngờ Toàn Là Thiên Kiêu",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-18T11:36:54Z",
+      "duration_seconds": 22288,
+      "thumbnail_url": "https://i.ytimg.com/vi/bsxbrtfIgUA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "MgscOKWwenE",
+      "title": "Suami Miskin Pergoki Istri Selingkuh Malam Pengantin, Ternyata Dewa Perang Rahasia, Murka & Membalas",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-18T11:30:27Z",
+      "duration_seconds": 5538,
+      "thumbnail_url": "https://i.ytimg.com/vi/MgscOKWwenE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "8h6KGISm1H4",
+      "title": "Gadis Desa Semalam Dengan CEO Lalu Pergi, Ternyata Hamil, Dicari Dan Dinikahi CEO Yang Memanjakannya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-18T11:00:03Z",
+      "duration_seconds": 5939,
+      "thumbnail_url": "https://i.ytimg.com/vi/8h6KGISm1H4/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "20Smv3fRhmU",
+      "title": "PHẦN 6 - TẬP 7 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-18T10:34:23Z",
+      "duration_seconds": 1916,
+      "thumbnail_url": "https://i.ytimg.com/vi/20Smv3fRhmU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "PfCBsDxvNCw",
+      "title": "Kurir Makanan Iseng Perbaiki Sistem Tak Disangka Selamatkan Perusahaan dari Bangkrut, CEO Melamarnya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-18T10:30:21Z",
+      "duration_seconds": 4828,
+      "thumbnail_url": "https://i.ytimg.com/vi/PfCBsDxvNCw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "tMZiswzsWTI",
+      "title": "Pengemis Bermata Dewa Selamatkan Miliarder Tua Sekarat, Dinikahkan Dengan Cucu CEO Demi Balas Budi",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-18T10:00:17Z",
+      "duration_seconds": 5994,
+      "thumbnail_url": "https://i.ytimg.com/vi/tMZiswzsWTI/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "X9T-bYb2AHc",
+      "title": "Chồng tưởng vợ mù nên lén ngoại tình—nào ngờ đúng ngày kỷ niệm cưới, vợ tung đòn đáp trả chấn động!",
+      "channel": "drama4",
+      "channel_title": "Câu Chuyện Tình Yêu",
+      "published_at": "2026-12-18T10:00:02Z",
+      "duration_seconds": 3871,
+      "thumbnail_url": "https://i.ytimg.com/vi/X9T-bYb2AHc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "9ZRNhQsARU0",
+      "title": "3 GIỜ | Hệ Thống Lựa Chọn Thần Cấp - Từ Phế Vật Trở Thành Vô Địch Chư Thiên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-18T09:37:12Z",
+      "duration_seconds": 10930,
+      "thumbnail_url": "https://i.ytimg.com/vi/9ZRNhQsARU0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "fEQ2UDVfNOY",
+      "title": "Pengemis Selamatkan CEO Wanita dari Preman, Ternyata Tabib Sakti Tersembunyi, Ayahnya Pun Selamat",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-18T09:32:00Z",
+      "duration_seconds": 2431,
+      "thumbnail_url": "https://i.ytimg.com/vi/fEQ2UDVfNOY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "khT-2royngU",
+      "title": "PHẦN 2 | Phàm Nhân Vấn Đạo - Đệ Tử Hạ Phẩm Linh Căn Âm Thầm Tu Thành Cấm Thuật Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-18T08:29:15Z",
+      "duration_seconds": 14769,
+      "thumbnail_url": "https://i.ytimg.com/vi/khT-2royngU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "LcngPt2OY9Y",
+      "title": "8 GIỜ THỎA MÃN | Hệ Thống Vô Địch Điểm Danh - Thiếu Chủ Bị Hủy Hôn Nào Ngờ Thành Đại Đế Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-18T07:28:42Z",
+      "duration_seconds": 28727,
+      "thumbnail_url": "https://i.ytimg.com/vi/LcngPt2OY9Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "zpExFjp5WGo",
       "title": "4 GIỜ | Đại Đế Bị Nhập Vai Thành Tân Thủ - Hệ Thống Cường Hóa Vô Hạn Khởi Đầu Từ Thanh Kiếm Gỗ",
@@ -5936,20 +6160,6 @@
       "published_at": "2026-12-05T09:38:19Z",
       "duration_seconds": 2086,
       "thumbnail_url": "https://i.ytimg.com/vi/-Z4jZR6tl3U/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "LnQ1A2IOKPE",
-      "title": "PHẦN 3 | Sinh Tồn Trên Cao Tốc - Hệ Thống Nâng Cấp Vô Hạn - Bất Bại Trong Tận Thế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-05T08:40:16Z",
-      "duration_seconds": 19015,
-      "thumbnail_url": "https://i.ytimg.com/vi/LnQ1A2IOKPE/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -31104,20 +31314,6 @@
       ]
     },
     {
-      "id": "fk-h3fUqgzo",
-      "title": "Phần 4 | 5,5 Giờ | Đặc Nhiệm Vũ Trang Xuyên Tống, Đánh Giặc Lập Đại Chiến Công",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-10-06T07:20:20Z",
-      "duration_seconds": 19457,
-      "thumbnail_url": "https://i.ytimg.com/vi/fk-h3fUqgzo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "WVoR1VqqgG8",
       "title": "Pembunuh Wanita Bertopeng Diremehkan, Ternyata Ahli Kungfu, Sekali Hajar Kalahkan Petarung Terkuat",
       "channel": "drama5",
@@ -47955,20 +48151,6 @@
       ]
     },
     {
-      "id": "bjVM6TJGkQA",
-      "title": "Phần 1-2 | Xuyên Làm Lính Quèn, Hệ Thống Tăng Tu Vi, Từ Phế Vật Ta Thành Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-08-21T08:25:24Z",
-      "duration_seconds": 15971,
-      "thumbnail_url": "https://i.ytimg.com/vi/bjVM6TJGkQA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "MP08VKrsXPM",
       "title": "Tabib Sakti Tidur Siang Melihat Petani Keracunan, Lalu Menyelamatkannya Dengan Jarum Naga Sakti",
       "channel": "drama6",
@@ -49879,20 +50061,6 @@
       "duration_seconds": 3712,
       "thumbnail_url": "https://i.ytimg.com/vi/-JhD5BlQB7Q/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "f3_cGp4hctk",
-      "title": "Ibu Miliarder Pulang, Lihat Putrinya Dihina Mertua, Mengamuk Dan Membuat Mereka Berlutut Minta Ampun",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-08-14T05:00:02Z",
-      "duration_seconds": 4023,
-      "thumbnail_url": "https://i.ytimg.com/vi/f3_cGp4hctk/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -53927,20 +54095,6 @@
       ]
     },
     {
-      "id": "qVuJKr0hKxM",
-      "title": "Pengemis Bermata Dewa Membeli Tumpukan Piring Bekas, Ternyata Harta Karun Triliunan Bikin Miliarder",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-07-26T11:00:30Z",
-      "duration_seconds": 5056,
-      "thumbnail_url": "https://i.ytimg.com/vi/qVuJKr0hKxM/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "UYuma8fziuI",
       "title": "7 Tahun Cintai Suami Berujung Tragis; Terlahir Kembali, Ia Putus Cinta, CEO Mengejarnya Mati-Matian",
       "channel": "drama5",
@@ -54313,20 +54467,6 @@
       "duration_seconds": 6032,
       "thumbnail_url": "https://i.ytimg.com/vi/Bi1SoHKlmHs/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "-5J1zPSnTX8",
-      "title": "Wanita Dipaksa Teken Cerai Dan Dihina Keluarga Suami, Ternyata Putri Hilang Empat Kakak CEO Banget",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-07-24T12:00:32Z",
-      "duration_seconds": 5925,
-      "thumbnail_url": "https://i.ytimg.com/vi/-5J1zPSnTX8/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"

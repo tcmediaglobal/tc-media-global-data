@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T19:17:24Z",
+  "generated_at": "2026-12-18T23:06:26Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,20 @@
     }
   },
   "videos": [
+    {
+      "id": "7xXPluIL9Qk",
+      "title": "A Poor Beggar Frees a Dragon and Makes 150 Million Yuan by Selling Treasures from an Ancient Dynasty",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-18T20:00:15Z",
+      "duration_seconds": 6283,
+      "thumbnail_url": "https://i.ytimg.com/vi/7xXPluIL9Qk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "csr0TuFhwvA",
       "title": "Gadis Buta Paham Bahasa Hewan, Dihina Preman, Bentuk Tim Anjing, Kucing & Tikus untuk Balas Dendam",

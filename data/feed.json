@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T21:03:17Z",
+  "generated_at": "2026-12-18T01:00:13Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,48 @@
     }
   },
   "videos": [
+    {
+      "id": "QiO1vlU_ng4",
+      "title": "朝へ咲く灯 — オリジナル曲",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-18T00:05:21Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/QiO1vlU_ng4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "HbbLf-Tk0GM",
+      "title": "朝へ咲く灯 — 新しい朝へ踏み出すポップバラード / オリジナル楽曲",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-18T00:05:03Z",
+      "duration_seconds": 240,
+      "thumbnail_url": "https://i.ytimg.com/vi/HbbLf-Tk0GM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "dmjQqV9W7V8",
+      "title": "A Poor Farmer Awakens Golden Eyes and Finds a Treasure Worth 1.5 Million Yuan Inside a Cheap Statue",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-18T00:00:13Z",
+      "duration_seconds": 8649,
+      "thumbnail_url": "https://i.ytimg.com/vi/dmjQqV9W7V8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "uQfT7RsGBzM",
       "title": "Phần 15: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
@@ -1044,7 +1086,7 @@
     },
     {
       "id": "B26MFUKOeOU",
-      "title": "Phần 12: Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 12: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:32:55Z",

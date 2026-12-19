@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T08:39:52Z",
+  "generated_at": "2026-12-19T14:41:39Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,160 @@
     }
   },
   "videos": [
+    {
+      "id": "qN6NP1kSjug",
+      "title": "Penebang Kayu Diremehkan sebagai Sampah, Tak Sangka Master Tersembunyi yang Musnahkan Sekte!",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-19T12:30:16Z",
+      "duration_seconds": 5693,
+      "thumbnail_url": "https://i.ytimg.com/vi/qN6NP1kSjug/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "b1TBJyCea1A",
+      "title": "24 GIỜ THỎA MÃN | Cực Trảo Giáng Lâm - Đệ Tử Ngũ Linh Căn Nghịch Thiên Tu Thành Đại Đế Đỉnh Phong",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T11:58:18Z",
+      "duration_seconds": 84581,
+      "thumbnail_url": "https://i.ytimg.com/vi/b1TBJyCea1A/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "cH5X0HY9hgk",
+      "title": "Dewa Perang Pura-pura Numpang Hidup, Uji Istri di Kontrakan Reyot, Ternyata Ia Malah Makin Cinta",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-19T11:30:00Z",
+      "duration_seconds": 4786,
+      "thumbnail_url": "https://i.ytimg.com/vi/cH5X0HY9hgk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "9dUA6pQyL6o",
+      "title": "Pengemis Dianggap Anjing Oleh Istri, Mati Kelaparan, Terlahir Kembali Demi Balas Dendam Berdarah",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-19T11:00:10Z",
+      "duration_seconds": 6237,
+      "thumbnail_url": "https://i.ytimg.com/vi/9dUA6pQyL6o/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "QNnPGNOAG_g",
+      "title": "P5 | 27 GIỜ THỎA MÃN | Xuyên Làm Tạp Dịch Đào Mỏ - Hệ Thống Max Cấp Mọi Chỉ Số Tu Thành Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T10:53:39Z",
+      "duration_seconds": 97802,
+      "thumbnail_url": "https://i.ytimg.com/vi/QNnPGNOAG_g/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "RiYxghCgbcQ",
+      "title": "PHẦN 6 - TẬP 8 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T10:31:56Z",
+      "duration_seconds": 1841,
+      "thumbnail_url": "https://i.ytimg.com/vi/RiYxghCgbcQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5gp3NWH1mrE",
+      "title": "Nội trợ mất tất cả vì chồng phản bội,mười năm sau trở lại ngoạn mục,khiến mọi người nhìn cô khác hẳn",
+      "channel": "drama4",
+      "channel_title": "Câu Chuyện Tình Yêu",
+      "published_at": "2026-12-19T10:00:24Z",
+      "duration_seconds": 3871,
+      "thumbnail_url": "https://i.ytimg.com/vi/5gp3NWH1mrE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "fePvXusf3bk",
+      "title": "Pengemis Dihina Saat Tarik Uang Di Bank, Ternyata Miliarder, Tarik Semua Uang Hingga Bank Bangkrut",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-19T10:00:13Z",
+      "duration_seconds": 5996,
+      "thumbnail_url": "https://i.ytimg.com/vi/fePvXusf3bk/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "D7uCeYIm5gE",
+      "title": "3,5 GIỜ | Thôn Phệ Bát Thiên - Hợp Thành Thiên Đạo - Xuyên Làm Phế Vật Vô Tình Thành Thiên Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T09:58:38Z",
+      "duration_seconds": 11552,
+      "thumbnail_url": "https://i.ytimg.com/vi/D7uCeYIm5gE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "uQQaG2QeTEg",
+      "title": "An Office Worker Enters a Fantasy World and Turns an Ordinary Mushroom into an Unbeatable Fighter",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-19T09:00:34Z",
+      "duration_seconds": 10243,
+      "thumbnail_url": "https://i.ytimg.com/vi/uQQaG2QeTEg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "nT1FHsa0bvM",
+      "title": "3 GIỜ | Bạch Hổ Trấn Thương Khung - Phế Vật Bị Hủy Hôn Kích Hoạt Hệ Thống Tu Thành Bất Tử",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T08:50:27Z",
+      "duration_seconds": 11486,
+      "thumbnail_url": "https://i.ytimg.com/vi/nT1FHsa0bvM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "AoDK2XFgU60",
       "title": "Putri Asli Diusir Keluarga, Dianggap Pembawa Sial, Ternyata Ahli Tao, Begitu Pergi Keluarga Hancur",

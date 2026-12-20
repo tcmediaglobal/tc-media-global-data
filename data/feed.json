@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T16:19:58Z",
+  "generated_at": "2026-12-20T20:18:51Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,20 @@
     }
   },
   "videos": [
+    {
+      "id": "JQNobtxSxc0",
+      "title": "Gadis Desa Turun Gunung Cari Suami, Dihina Pengemis & Batal Nikah, Ternyata CEO Melamar, Mahar 10M",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-20T17:00:02Z",
+      "duration_seconds": 5325,
+      "thumbnail_url": "https://i.ytimg.com/vi/JQNobtxSxc0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "5fRXylbximc",
       "title": "Nona Sombong Pukul Pengemis karena Kotori Mobil, Ternyata Ibu Miliarder Kenali Putrinya dari Matanya",
@@ -287,20 +301,6 @@
       ]
     },
     {
-      "id": "orub9JNxRv4",
-      "title": "A Priceless Antique Egg Hatches a Magical Girl Who Helps Her Mute Father Secure a Billion-Yuan Deal",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-20T08:00:17Z",
-      "duration_seconds": 7983,
-      "thumbnail_url": "https://i.ytimg.com/vi/orub9JNxRv4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "2nC86pkLKA4",
       "title": "PHẦN 3 - TẬP 3 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
       "channel": "movies",
@@ -365,20 +365,6 @@
       "duration_seconds": 6479,
       "thumbnail_url": "https://i.ytimg.com/vi/OBdKS8wyzNM/maxresdefault.jpg",
       "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "P7AoaQANf-k",
-      "title": "A Poor Man Uses His Divine Eyes to Discover Rare Imperial Jade and Sells It for 18 Million Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-20T04:00:28Z",
-      "duration_seconds": 7871,
-      "thumbnail_url": "https://i.ytimg.com/vi/P7AoaQANf-k/maxresdefault.jpg",
-      "embeddable": true,
       "kind": "regular",
       "categories": [
         "drama"
@@ -596,34 +582,6 @@
       ]
     },
     {
-      "id": "duE0OwZnbw4",
-      "title": "A Poor Man Hears Antiques Speak and Finds a Hidden Ancient Scroll Worth 200 Million Yuan at Auction",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-19T23:00:28Z",
-      "duration_seconds": 2183,
-      "thumbnail_url": "https://i.ytimg.com/vi/duE0OwZnbw4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "VOGCfxYGRqY",
-      "title": "A Man Hears Stones Speak and Finds Legendary Jade Worth 50 Billion Yuan Inside a Cracked Old Rock",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-19T20:00:22Z",
-      "duration_seconds": 2433,
-      "thumbnail_url": "https://i.ytimg.com/vi/VOGCfxYGRqY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "uNzupR1zDQA",
       "title": "Phần 12 | BẢN ĐẸP | Tạp Dịch Ngụy Linh Căn, Nhưng Bùa Chú Của Ta Mạnh Gấp 10 Lần",
       "channel": "movies",
@@ -635,20 +593,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "g9qOwWRWg84",
-      "title": "A Poor Man Gains Supernatural Hearing and Turns a 100,000-Yuan Rock into Jade Worth 100 Million",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-19T17:00:16Z",
-      "duration_seconds": 8051,
-      "thumbnail_url": "https://i.ytimg.com/vi/g9qOwWRWg84/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -764,48 +708,6 @@
       ]
     },
     {
-      "id": "D7uCeYIm5gE",
-      "title": "3,5 GIỜ | Thôn Phệ Bát Thiên - Hợp Thành Thiên Đạo - Xuyên Làm Phế Vật Vô Tình Thành Thiên Đạo",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-19T09:58:38Z",
-      "duration_seconds": 11552,
-      "thumbnail_url": "https://i.ytimg.com/vi/D7uCeYIm5gE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "uQQaG2QeTEg",
-      "title": "An Office Worker Enters a Fantasy World and Turns an Ordinary Mushroom into an Unbeatable Fighter",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-19T09:00:34Z",
-      "duration_seconds": 10243,
-      "thumbnail_url": "https://i.ytimg.com/vi/uQQaG2QeTEg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "nT1FHsa0bvM",
-      "title": "3 GIỜ | Bạch Hổ Trấn Thương Khung - Phế Vật Bị Hủy Hôn Kích Hoạt Hệ Thống Tu Thành Bất Tử",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-19T08:50:27Z",
-      "duration_seconds": 11486,
-      "thumbnail_url": "https://i.ytimg.com/vi/nT1FHsa0bvM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "AoDK2XFgU60",
       "title": "Putri Asli Diusir Keluarga, Dianggap Pembawa Sial, Ternyata Ahli Tao, Begitu Pergi Keluarga Hancur",
       "channel": "drama5",
@@ -834,20 +736,6 @@
       ]
     },
     {
-      "id": "N8HYHPIHM7M",
-      "title": "9 GIỜ THỎA MÃN | Quỷ Tiên - Từ Phế Vật Ta Dùng Thọ Nguyên Trảm Thần",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-19T06:30:35Z",
-      "duration_seconds": 32311,
-      "thumbnail_url": "https://i.ytimg.com/vi/N8HYHPIHM7M/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "0TquX2rERv4",
       "title": "Miliarder Pura-Pura Miskin Pulang Jadi Pengemis Bau, Uji Orang Tua Yang Lama Hilang, Begini Akhirnya",
       "channel": "drama6",
@@ -869,20 +757,6 @@
       "published_at": "2026-12-19T05:00:38Z",
       "duration_seconds": 5490,
       "thumbnail_url": "https://i.ytimg.com/vi/L4I96T_NGfY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "Q9mpdJvWw2M",
-      "title": "A Poor Delivery Girl Saves a Dragon,Gains Divine Eyes and Finds Rare Antiques Worth Millions of Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-19T05:00:26Z",
-      "duration_seconds": 6305,
-      "thumbnail_url": "https://i.ytimg.com/vi/Q9mpdJvWw2M/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -1213,34 +1087,6 @@
       ]
     },
     {
-      "id": "vEMw8cstb80",
-      "title": "A Poor Security Guard Uses His Divine Eyes to Find a Rare Luminous Pearl Worth 200 Million Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-19T00:00:11Z",
-      "duration_seconds": 6845,
-      "thumbnail_url": "https://i.ytimg.com/vi/vEMw8cstb80/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "7xXPluIL9Qk",
-      "title": "A Poor Beggar Frees a Dragon and Makes 150 Million Yuan by Selling Treasures from an Ancient Dynasty",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-18T20:00:15Z",
-      "duration_seconds": 6283,
-      "thumbnail_url": "https://i.ytimg.com/vi/7xXPluIL9Qk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "csr0TuFhwvA",
       "title": "Gadis Buta Paham Bahasa Hewan, Dihina Preman, Bentuk Tim Anjing, Kucing & Tikus untuk Balas Dendam",
       "channel": "drama5",
@@ -1248,20 +1094,6 @@
       "published_at": "2026-12-18T17:00:13Z",
       "duration_seconds": 2969,
       "thumbnail_url": "https://i.ytimg.com/vi/csr0TuFhwvA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "RmkhOIFfUj4",
-      "title": "A Poor Mechanic Discovers a 3,000-Year-Old Jade Treasure Worth Billions and Stuns Antique Experts",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-18T16:43:31Z",
-      "duration_seconds": 6443,
-      "thumbnail_url": "https://i.ytimg.com/vi/RmkhOIFfUj4/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -1437,20 +1269,6 @@
       ]
     },
     {
-      "id": "9ZRNhQsARU0",
-      "title": "3 GIỜ | Hệ Thống Lựa Chọn Thần Cấp - Từ Phế Vật Trở Thành Vô Địch Chư Thiên",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-18T09:37:12Z",
-      "duration_seconds": 10930,
-      "thumbnail_url": "https://i.ytimg.com/vi/9ZRNhQsARU0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "fEQ2UDVfNOY",
       "title": "Pengemis Selamatkan CEO Wanita dari Preman, Ternyata Tabib Sakti Tersembunyi, Ayahnya Pun Selamat",
       "channel": "drama5",
@@ -1557,20 +1375,6 @@
       "duration_seconds": 6666,
       "thumbnail_url": "https://i.ytimg.com/vi/lx9DrmPpZGM/maxresdefault.jpg",
       "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "zWBRPvdRMmI",
-      "title": "A Poor Man Inherits a Mysterious Jade Pendant and Gains X-Ray Vision to Find Million-Yuan Treasures",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-18T05:00:04Z",
-      "duration_seconds": 11986,
-      "thumbnail_url": "https://i.ytimg.com/vi/zWBRPvdRMmI/maxresdefault.jpg",
-      "embeddable": true,
       "kind": "regular",
       "categories": [
         "drama"
@@ -1689,20 +1493,6 @@
       ]
     },
     {
-      "id": "w5m07aGV9eA",
-      "title": "7 GIỜ | Cửu Mệnh Thiên Đế - Bị 8 Nữ Đại Đế Phản Bội - Dùng Hệ Thống Vạn Cổ Thiên Kiêu Thành Bất Tử",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-18T01:03:15Z",
-      "duration_seconds": 24534,
-      "thumbnail_url": "https://i.ytimg.com/vi/w5m07aGV9eA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "QiO1vlU_ng4",
       "title": "朝へ咲く灯 — オリジナル曲",
       "channel": "music",
@@ -1728,20 +1518,6 @@
       "kind": "regular",
       "categories": [
         "music"
-      ]
-    },
-    {
-      "id": "dmjQqV9W7V8",
-      "title": "A Poor Farmer Awakens Golden Eyes and Finds a Treasure Worth 1.5 Million Yuan Inside a Cheap Statue",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-18T00:00:13Z",
-      "duration_seconds": 8649,
-      "thumbnail_url": "https://i.ytimg.com/vi/dmjQqV9W7V8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -1780,20 +1556,6 @@
       "published_at": "2026-12-17T17:00:05Z",
       "duration_seconds": 5142,
       "thumbnail_url": "https://i.ytimg.com/vi/L8HWHQpD2L8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "CongjvC2co8",
-      "title": "A Man Awakens Divine Eyes Through an Ancient Bronze Mirror and Discovers Treasures Worth Millions",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-17T17:00:03Z",
-      "duration_seconds": 5728,
-      "thumbnail_url": "https://i.ytimg.com/vi/CongjvC2co8/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -2025,20 +1787,6 @@
       ]
     },
     {
-      "id": "y18Tr2YHfrI",
-      "title": "Her Fiancé Chooses Another Woman, but She Breaks Free from a Mysterious Force and Reclaims Her Life",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-17T10:00:04Z",
-      "duration_seconds": 5555,
-      "thumbnail_url": "https://i.ytimg.com/vi/y18Tr2YHfrI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "2IxlWtYKqNU",
       "title": "4,5 GIỜ | Loạn Thần Đỉnh - Tạp Dịch Phế Linh Căn Cường Hóa Đan Dược Thành Thần Đan Tu Luyện",
       "channel": "movies",
@@ -2131,20 +1879,6 @@
       "duration_seconds": 5990,
       "thumbnail_url": "https://i.ytimg.com/vi/v9xg7HnjOH8/maxresdefault.jpg",
       "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "gfV46vAL4RI",
-      "title": "A Poor Man Uses His Divine Eyes to Claim an Antique Base Worth 8 Million Yuan After His Friend Lies",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-17T05:00:30Z",
-      "duration_seconds": 4430,
-      "thumbnail_url": "https://i.ytimg.com/vi/gfV46vAL4RI/maxresdefault.jpg",
-      "embeddable": true,
       "kind": "regular",
       "categories": [
         "drama"
@@ -2291,48 +2025,6 @@
       ]
     },
     {
-      "id": "ZxcUT59S0FY",
-      "title": "A Poor Apprentice Awakens Divine Eyes and Turns 150 Yuan into 350,000 Yuan with a Rare Ming Antique",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-16T22:00:27Z",
-      "duration_seconds": 5939,
-      "thumbnail_url": "https://i.ytimg.com/vi/ZxcUT59S0FY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "Ca0Sd04Ovkc",
-      "title": "A Poor Security Guard Feeds an Old Man, Gains Divine Eyes and Finds Antiques Worth Millions of Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-16T18:00:08Z",
-      "duration_seconds": 6732,
-      "thumbnail_url": "https://i.ytimg.com/vi/Ca0Sd04Ovkc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "NSIMH8FsQas",
-      "title": "A Poor Man Uses His Divine Eyes to Find Imperial Jade Worth 60 Million Yuan Inside a 200-Yuan Rock",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-16T15:00:25Z",
-      "duration_seconds": 6337,
-      "thumbnail_url": "https://i.ytimg.com/vi/NSIMH8FsQas/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "316qscTrk_A",
       "title": "CEO Dipaksa Ibu Kencan dengan 100 Gadis, Ngaku Mandul, Bocah Bawa Ibunya Datang Memanggilnya Ayah",
       "channel": "drama5",
@@ -2344,20 +2036,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "GVJRdWZv_bY",
-      "title": "4 GIỜ | Thần Hào Tu Tiên - Xuyên Làm Tạp Dịch Tông Môn - Hệ Thống Càng Tiêu Linh Thạch Càng Mạnh",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-16T12:20:35Z",
-      "duration_seconds": 13714,
-      "thumbnail_url": "https://i.ytimg.com/vi/GVJRdWZv_bY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -2837,90 +2515,6 @@
       ]
     },
     {
-      "id": "q-0c6p-H1aU",
-      "title": "Tuyệt Thế Kiếm Thể - Tạp Dịch Không Linh Căn Tối Ngày Quét Rác Nào Ngờ Là Cường Giả Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-16T02:05:20Z",
-      "duration_seconds": 8516,
-      "thumbnail_url": "https://i.ytimg.com/vi/q-0c6p-H1aU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "_BfMA2uapKo",
-      "title": "4,5 GIỜ | Thuần Dương Thần Tôn - Thiếu Gia Phế Vật Thành Đệ Nhất Đan Sư - Từng Bước Thành Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-16T01:01:20Z",
-      "duration_seconds": 16259,
-      "thumbnail_url": "https://i.ytimg.com/vi/_BfMA2uapKo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "LeevpjjB0-I",
-      "title": "A Poor Old Man Uses His Divine Eyes to Discover Hidden Antiques and Sell Gold for 500 Million Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-15T22:00:10Z",
-      "duration_seconds": 7798,
-      "thumbnail_url": "https://i.ytimg.com/vi/LeevpjjB0-I/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "U0MZpqogpts",
-      "title": "A Poor Student Uses His Divine Eyes to Turn 100 Yuan into a Fortune in a Live Antique Treasure Hunt",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-15T20:00:37Z",
-      "duration_seconds": 7469,
-      "thumbnail_url": "https://i.ytimg.com/vi/U0MZpqogpts/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "M4ZGuljuUqA",
-      "title": "A Scrap Collector Uses His X-Ray Vision to Find Rare Antiques and Earns 400 Million Yuan at Auction",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-15T18:00:24Z",
-      "duration_seconds": 4481,
-      "thumbnail_url": "https://i.ytimg.com/vi/M4ZGuljuUqA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "O5FkAOQqPWE",
-      "title": "A Poor Scrap Collector Uses His Divine Eyes to Find a Hidden Jade Treasure Worth 480 Million Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-15T17:00:34Z",
-      "duration_seconds": 6323,
-      "thumbnail_url": "https://i.ytimg.com/vi/O5FkAOQqPWE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "pu3doRjwpRU",
       "title": "Bocah Ajak Ayah ke Hutan, Selamatkan 2 Hewan Terluka, Ternyata Penjaga Harta Karun, Sekeluarga Kaya",
       "channel": "drama5",
@@ -3117,20 +2711,6 @@
       ]
     },
     {
-      "id": "FKKplHAJpNk",
-      "title": "A Poor Man Uses His Divine Eyes to Discover a Rare Ancient Porcelain Ewer Worth 1.8 Million Yuan!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-15T05:00:33Z",
-      "duration_seconds": 10853,
-      "thumbnail_url": "https://i.ytimg.com/vi/FKKplHAJpNk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "rbvxzY0xCPA",
       "title": "Miliarder Wanita Pura-Pura Miskin, Suami Anggap Pembantu Dan Selingkuh, Ia Pergi, Suami Hilang Semua",
       "channel": "drama6",
@@ -3271,34 +2851,6 @@
       ]
     },
     {
-      "id": "gufQg-WlB0Y",
-      "title": "A Man Hears Antiques Speak and Discovers a Solid Gold Imperial Birdcage Inside an 80-Yuan Old Cage",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-14T21:00:35Z",
-      "duration_seconds": 3354,
-      "thumbnail_url": "https://i.ytimg.com/vi/gufQg-WlB0Y/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "E_BtrSfwIH0",
-      "title": "A Poor Man Uses His Divine Eyes to Find an Antique Diamond Ring Worth 12 Million Yuan in Old Junk",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-14T19:00:33Z",
-      "duration_seconds": 3940,
-      "thumbnail_url": "https://i.ytimg.com/vi/E_BtrSfwIH0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "OiHyqDXRW6s",
       "title": "Pengemis Dihina Sedesa, CEO Wanita Hadiahi Kapal Besar, Sistem Berburu Hasil Laut Bikin Kaya",
       "channel": "drama5",
@@ -3306,34 +2858,6 @@
       "published_at": "2026-12-14T17:00:40Z",
       "duration_seconds": 5069,
       "thumbnail_url": "https://i.ytimg.com/vi/OiHyqDXRW6s/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "8L549y4ahb0",
-      "title": "A Jobless Man Awakens Divine Eyes and Turns a Cheap 500-Yuan Rock into Jade Worth 1.2 Million Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-14T16:23:11Z",
-      "duration_seconds": 6874,
-      "thumbnail_url": "https://i.ytimg.com/vi/8L549y4ahb0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "vR8AsX7HTmI",
-      "title": "A Poor Man Awakens Divine Eyes and Discovers a Pair of Antique Cups Worth 5 Million Yuan in Total",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-14T14:00:18Z",
-      "duration_seconds": 10400,
-      "thumbnail_url": "https://i.ytimg.com/vi/vR8AsX7HTmI/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -3376,20 +2900,6 @@
       "published_at": "2026-12-14T12:30:13Z",
       "duration_seconds": 5284,
       "thumbnail_url": "https://i.ytimg.com/vi/CTNZsZ2Joq4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "tPlBOJrXmLc",
-      "title": "A Poor Apprentice Uses His Divine Eyes to Find 3 Million Yuan in Gold Hidden Inside a Cheap Statue",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-14T12:00:27Z",
-      "duration_seconds": 3279,
-      "thumbnail_url": "https://i.ytimg.com/vi/tPlBOJrXmLc/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -3537,20 +3047,6 @@
       ]
     },
     {
-      "id": "LBFesoq05so",
-      "title": "4 GIỜ | Đệ Nhất Đế Sư - Từ Sư Phụ Phế Vật Nhờ Đệ Tử Nhận Quà Bạo Kích Hoàn Trả Vô Hạn",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-14T06:30:10Z",
-      "duration_seconds": 13643,
-      "thumbnail_url": "https://i.ytimg.com/vi/LBFesoq05so/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "R8Xxy1nxBf8",
       "title": "Petani Diajak Orang Kaya Memilih dari 100 Gadis Cantik, Ternyata Pilih Kakak Iparnya yang Hilang",
       "channel": "drama5",
@@ -3614,20 +3110,6 @@
       "published_at": "2026-12-14T04:15:52Z",
       "duration_seconds": 6988,
       "thumbnail_url": "https://i.ytimg.com/vi/cQ7-OkB4-vI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "zjGoJQLTLK8",
-      "title": "A Poor Man Hears Antiques Speak and Finds Jade Worth 360 Million Yuan Inside a Cheap 800-Yuan Rock",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-14T04:00:25Z",
-      "duration_seconds": 2627,
-      "thumbnail_url": "https://i.ytimg.com/vi/zjGoJQLTLK8/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -3705,20 +3187,6 @@
       ]
     },
     {
-      "id": "mOi5FpKzzXo",
-      "title": "7 GIỜ THỎA MÃN | Thánh Tử Ma Tông - Hệ Thống Rút Thẻ Nhận Ngay Công Pháp Cấp Thần",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-14T01:01:40Z",
-      "duration_seconds": 24096,
-      "thumbnail_url": "https://i.ytimg.com/vi/mOi5FpKzzXo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "PJ7xa-kTMi4",
       "title": "Pengemis Melaut Pakai Perahu Rongsok, Dijebak Mantan Istri dan Pacarnya, Panggil Ikan Langka, Kaya!",
       "channel": "drama5",
@@ -3726,34 +3194,6 @@
       "published_at": "2026-12-13T23:00:02Z",
       "duration_seconds": 5381,
       "thumbnail_url": "https://i.ytimg.com/vi/PJ7xa-kTMi4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "SWFdq8ztjTs",
-      "title": "A Man Uses His Divine Eyes to Find a Hidden Painting Worth 100 Million Yuan and Stun Antique Experts",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-13T21:00:17Z",
-      "duration_seconds": 6677,
-      "thumbnail_url": "https://i.ytimg.com/vi/SWFdq8ztjTs/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "1tluaYmSm2c",
-      "title": "A Student Awakens Divine Eyes and Discovers Imperial Jade Worth 200 Million Yuan at a Stone Market",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-13T18:00:30Z",
-      "duration_seconds": 3893,
-      "thumbnail_url": "https://i.ytimg.com/vi/1tluaYmSm2c/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -3772,34 +3212,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "uhtiMAP2PhA",
-      "title": "A Poor Man Hears Antiques Speak and Finds a Gold Dog Worth 28 Million Yuan Inside a Rusty Iron Dog",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-13T16:33:00Z",
-      "duration_seconds": 2554,
-      "thumbnail_url": "https://i.ytimg.com/vi/uhtiMAP2PhA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "wJ4fu_fLydM",
-      "title": "4 GIỜ | Phàm Nhân Không Linh Căn - Hệ Thống Đầu Tư Trường Sinh - Hoàn Trả Tu Vi Công Pháp",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-13T12:30:34Z",
-      "duration_seconds": 13234,
-      "thumbnail_url": "https://i.ytimg.com/vi/wJ4fu_fLydM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -4041,20 +3453,6 @@
       ]
     },
     {
-      "id": "x2BUgUUiOsc",
-      "title": "A Poor Scrap Collector Uses His Divine Eyes to Find a Ming Dynasty Censer Worth 18 Million Yuan!",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-13T04:00:10Z",
-      "duration_seconds": 4083,
-      "thumbnail_url": "https://i.ytimg.com/vi/x2BUgUUiOsc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "Ppoj-rUWfZo",
       "title": "3,5 GIỜ | Khởi Đầu Là Đại Đế - Xây Tông Môn Vô Địch - Sư Tôn Xin Người Đừng Giả Vờ Nữa",
       "channel": "movies",
@@ -4091,62 +3489,6 @@
       "duration_seconds": 6559,
       "thumbnail_url": "https://i.ytimg.com/vi/kiMJwiqikUI/maxresdefault.jpg",
       "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "-iwle5O4jP4",
-      "title": "A Poor Courier Uses His Divine Eyes to Find a Tang Dynasty Buddha and Sells It for 280 Million Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-12T21:00:13Z",
-      "duration_seconds": 2429,
-      "thumbnail_url": "https://i.ytimg.com/vi/-iwle5O4jP4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "zQ5SuuXtcp0",
-      "title": "A Poor Laborer Uses His Divine Eyes to Find a Qing Dynasty Vase and Sells It for 260 Million Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-12T18:35:34Z",
-      "duration_seconds": 4146,
-      "thumbnail_url": "https://i.ytimg.com/vi/zQ5SuuXtcp0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "FDG36ut4V-8",
-      "title": "A Master Antique Appraiser Was Framed by His Boss, but He Exposed Her Fraud at a Live Auction Event",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-12T16:00:35Z",
-      "duration_seconds": 3753,
-      "thumbnail_url": "https://i.ytimg.com/vi/FDG36ut4V-8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "O53JKx34DiE",
-      "title": "A Poor Man Gains X-Ray Vision from an Ancient Jade Pendant and Discovers Treasures Worth Millions",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-12T14:00:04Z",
-      "duration_seconds": 11908,
-      "thumbnail_url": "https://i.ytimg.com/vi/O53JKx34DiE/maxresdefault.jpg",
-      "embeddable": true,
       "kind": "regular",
       "categories": [
         "drama"
@@ -4195,20 +3537,6 @@
       ]
     },
     {
-      "id": "th1pwGebixA",
-      "title": "3 GIỜ | Đệ Tử Không Linh Căn - Hệ Thống Tặng Quà Hoàn Trả 10,000 Lần - Đả Bại Mọi Thiên Kiêu",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-12T12:21:57Z",
-      "duration_seconds": 11258,
-      "thumbnail_url": "https://i.ytimg.com/vi/th1pwGebixA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "iRVUEMsx-5k",
       "title": "Pria Pecundang Tak Sengaja Ambil Pusaka Dewi Perang, Dipaksa Melayani, Ternyata Kaisar Langit",
       "channel": "drama5",
@@ -4223,20 +3551,6 @@
       ]
     },
     {
-      "id": "8USEZ18MlUo",
-      "title": "4,5 GIỜ | Chàng Rể Phế Vật - Triệu Hồi Lão Tổ Đại Đế Trở Thành Thiên Tài Luyện Đan Cùng Kiếm Đạo",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-12T11:23:36Z",
-      "duration_seconds": 15883,
-      "thumbnail_url": "https://i.ytimg.com/vi/8USEZ18MlUo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "cBP04vK6o3c",
       "title": "Pengemis Wanita Naik Arena Bela Kakaknya Yang Dihina, Ternyata Dewi Perang Pemanggil 10 Ribu Pedang",
       "channel": "drama6",
@@ -4248,20 +3562,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "hishpUDsvbs",
-      "title": "3,5 GIỜ | Thiếu Chủ Phế Vật Bị Hủy Hôn - Kích Hoạt Hệ Thống Cấp Thần Từng Bước Thành Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-12T10:35:48Z",
-      "duration_seconds": 12415,
-      "thumbnail_url": "https://i.ytimg.com/vi/hishpUDsvbs/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -4328,20 +3628,6 @@
       "published_at": "2026-12-12T07:40:26Z",
       "duration_seconds": 9464,
       "thumbnail_url": "https://i.ytimg.com/vi/_ONtRt16QpQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "L_22B0ag130",
-      "title": "Tạp Dịch Ngụy Linh Căn - Vô Tình Có Hỗn Độn Thần Tháp Âm Thầm Tu Luyện Thành Đại Đạo",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-12T06:30:27Z",
-      "duration_seconds": 7645,
-      "thumbnail_url": "https://i.ytimg.com/vi/L_22B0ag130/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -4461,20 +3747,6 @@
       ]
     },
     {
-      "id": "MkFaxaQo0jE",
-      "title": "12,5 GIỜ THỎA MÃN | Luyện Thần Đỉnh - Thiếu Gia Mất Hết Tu Vi - Dùng Đỉnh Thần Rộng Đường Tiên Lộ",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-12T02:02:08Z",
-      "duration_seconds": 45313,
-      "thumbnail_url": "https://i.ytimg.com/vi/MkFaxaQo0jE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "go8cJfAOA4o",
       "title": "Kurir Makanan Miskin Diremehkan, Mata Dewa Nilai Barang Antik, Bantu CEO Wanita Untung 100 Miliar",
       "channel": "drama5",
@@ -4496,48 +3768,6 @@
       "published_at": "2026-12-11T23:00:35Z",
       "duration_seconds": 2127,
       "thumbnail_url": "https://i.ytimg.com/vi/8L7eRFdBj3Y/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "Mgd_Z6qLcPE",
-      "title": "A Poor Man Unlocks a Divine Appraisal System and Finds Hidden Treasures Worth Millions at a Market",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-11T20:00:05Z",
-      "duration_seconds": 8497,
-      "thumbnail_url": "https://i.ytimg.com/vi/Mgd_Z6qLcPE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "H76FLv8Vbzc",
-      "title": "A Poor Man Hears Antiques Speak and Finds Imperial Jade Worth 500 Million Yuan Inside a Cheap Rock",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-11T18:00:24Z",
-      "duration_seconds": 3476,
-      "thumbnail_url": "https://i.ytimg.com/vi/H76FLv8Vbzc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "ymxnlpKf2BY",
-      "title": "A Young Man Uses His X-Ray Vision to Discover Hidden Antiques and Rare Jade Worth Millions of Yuan",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-12-11T15:36:15Z",
-      "duration_seconds": 6992,
-      "thumbnail_url": "https://i.ytimg.com/vi/ymxnlpKf2BY/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -4654,20 +3884,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "xnxc5mBdA7Y",
-      "title": "5,5 GIỜ | Đại Sư Huynh Điểm Danh Cả Triệu Năm - Trở Về Đã Thành Đại La Đỉnh Phong Cứu Cả Tông Môn",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-11T10:28:17Z",
-      "duration_seconds": 19753,
-      "thumbnail_url": "https://i.ytimg.com/vi/xnxc5mBdA7Y/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -5357,20 +4573,6 @@
       ]
     },
     {
-      "id": "J80IMx0TQU0",
-      "title": "3 GIỜ | Bán Hết Tài Sản Nạp 4000 Tỷ Vào Game - Ta Trở Thành Bá Chủ Khi Game Xâm Chiếm Đời Thực",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-10T10:30:21Z",
-      "duration_seconds": 10722,
-      "thumbnail_url": "https://i.ytimg.com/vi/J80IMx0TQU0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "Mn-bIhlAjhw",
       "title": "Pengemis 3 Tahun Jadi Menantu Dihina Bak Anjing, Identitas Miliarder Terbongkar, Keluarga Menyesal",
       "channel": "drama6",
@@ -5410,20 +4612,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "SNK5MJpvYfc",
-      "title": "Hít Thở Cũng Thành Đại Đế - Đệ Tử Phế Nhất Tông Môn Vô Tình Kích Hoạt Hệ Thống Hít Thở Thần Cấp",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-10T09:30:58Z",
-      "duration_seconds": 8974,
-      "thumbnail_url": "https://i.ytimg.com/vi/SNK5MJpvYfc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -5595,34 +4783,6 @@
       ]
     },
     {
-      "id": "GboFljxhOEg",
-      "title": "4 GIỜ | Thái Tử Ẩn Mình 18 Năm - Nào Ngờ Lại Có Tu Vi Đỉnh Phong Lục Địa Tiên - Bất Bại Trở Về",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-10T02:04:09Z",
-      "duration_seconds": 13771,
-      "thumbnail_url": "https://i.ytimg.com/vi/GboFljxhOEg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "XAfFnE_50qM",
-      "title": "14 GIỜ THỎA MÃN | Mạt Thế Toàn Dân - Ta Trở Thành Thần Nhờ Thiên Phú Tự Học SSS+",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-10T01:01:37Z",
-      "duration_seconds": 50242,
-      "thumbnail_url": "https://i.ytimg.com/vi/XAfFnE_50qM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "Y9AZlXsY1as",
       "title": "Pria Miskin Bermata Sakti Tembus Laut, Sewa Perahu Tua Mancing, Tolong Gadis Hanyut, Adik Miliarder",
       "channel": "drama5",
@@ -5651,20 +4811,6 @@
       ]
     },
     {
-      "id": "hCJ5vgyoSXQ",
-      "title": "3 GIỜ | Thánh Tử Thánh Ma Giáo - Đừng Trọc Giận Hắn - Hắn Có Thể Tự Bạo Vô Hạn",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-09T12:40:40Z",
-      "duration_seconds": 9634,
-      "thumbnail_url": "https://i.ytimg.com/vi/hCJ5vgyoSXQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "bn6cQojAAPo",
       "title": "Lão Tổ Trên Cả Đại Đế 10 Vạn Năm Trở Về - Hệ Thống Cứ Mỗi Giây Tăng Gấp 10 Lần Tu Vi",
       "channel": "movies",
@@ -5686,20 +4832,6 @@
       "published_at": "2026-12-09T12:00:28Z",
       "duration_seconds": 8075,
       "thumbnail_url": "https://i.ytimg.com/vi/9WVzOysVTnU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "Phjp7y9pr3w",
-      "title": "Đại Sư Huynh Phế Vật - Kích Hoạt Hệ Thống Đại Đế - Ta Triệu Hồi Ngũ Thiên Kiếm Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-09T11:35:50Z",
-      "duration_seconds": 7769,
-      "thumbnail_url": "https://i.ytimg.com/vi/Phjp7y9pr3w/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -5746,20 +4878,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "wED0QJEsmao",
-      "title": "10 GIỜ THỎA MÃN | Bá Chủ Thời Loạn - Xuyên Làm Tốt Thí - Nào Ngờ Là Chiến Thần Tranh Bá Thiên Hạ",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-09T10:56:04Z",
-      "duration_seconds": 36582,
-      "thumbnail_url": "https://i.ytimg.com/vi/wED0QJEsmao/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -6197,20 +5315,6 @@
       ]
     },
     {
-      "id": "5zaXx_6fu-E",
-      "title": "P1-3 | 14,5 GIỜ THỎA MÃN | Ngày Tận Thế - Sống Sót Đến Cùng - Hệ Thống Không Gian Thần Cấp",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-08T09:30:29Z",
-      "duration_seconds": 51945,
-      "thumbnail_url": "https://i.ytimg.com/vi/5zaXx_6fu-E/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "tNdMimpASLM",
       "title": "Vô Thượng Gia Tộc - Lão Tổ Triệu Năm Trở Về Với Tu Vi  Thiên Đế - Dùng Sức Mạnh Phục Hưng Gia Tộc",
       "channel": "movies",
@@ -6365,20 +5469,6 @@
       ]
     },
     {
-      "id": "8Vd_hvmYatk",
-      "title": "7 GIỜ | Thiên Nhãn - Phàm Nhân Vô Tình Sở Hữu Mắt Thần Âm Thầm Tu Thành Đại Đạo",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-08T03:00:38Z",
-      "duration_seconds": 25783,
-      "thumbnail_url": "https://i.ytimg.com/vi/8Vd_hvmYatk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "mfu9_8aHuUs",
       "title": "Miliarder wanita diselamatkan satpam dari preman; ternyata ia dewa perang, lalu diminta menikah",
       "channel": "drama6",
@@ -6460,20 +5550,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "dnL5wxA23C0",
-      "title": "6 GIỜ | Mạt Nhật Giáng Lâm - Tiến Hóa Vô Hạn Thông Qua Ô Cường Hóa Trang Bị Cấp Thần",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-07T12:08:03Z",
-      "duration_seconds": 20311,
-      "thumbnail_url": "https://i.ytimg.com/vi/dnL5wxA23C0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -6617,20 +5693,6 @@
       ]
     },
     {
-      "id": "0vhqxreUcbY",
-      "title": "6 GIỜ | Hỗn Độn Đế Đan - Đệ Tử Phế Vật Nào Ngờ Trở Thành Luyện Dược Sư Số 1 Đại Lục Đan Hỏa",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-07T07:44:13Z",
-      "duration_seconds": 20297,
-      "thumbnail_url": "https://i.ytimg.com/vi/0vhqxreUcbY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "nOBoAfeBXAk",
       "title": "PHẦN 2 - TẬP 10 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
       "channel": "movies",
@@ -6666,20 +5728,6 @@
       "published_at": "2026-12-07T05:00:37Z",
       "duration_seconds": 34218,
       "thumbnail_url": "https://i.ytimg.com/vi/XYXfyhC2UzQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "XZPY-TvsHFQ",
-      "title": "4 GIỜ | Hông Mông Cửu Tháp - Chàng Rể Bị Coi Thường Nào Ngờ Là Đại Đế - Hắn Đã Không Còn Giấu Mình",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-07T04:29:53Z",
-      "duration_seconds": 14157,
-      "thumbnail_url": "https://i.ytimg.com/vi/XZPY-TvsHFQ/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -6782,20 +5830,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "XIYLZhmOoQk",
-      "title": "P1-5 | 10 GIỜ THỎA MÃN | Vạn Pháp Sao Chép - Đệ Tử Tạp Linh Căn Nhập Môn Sao Chép Mọi Kỹ Năng",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-07T02:38:47Z",
-      "duration_seconds": 36934,
-      "thumbnail_url": "https://i.ytimg.com/vi/XIYLZhmOoQk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -9008,20 +8042,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "LVl7Qt8SgRc",
-      "title": "P1-2 | 9 GIỜ THỎA MÃN | Nạp Tiền Tăng Cấp Vô Địch - Thiếu Tông Chủ Phế Vật Chớp Mắt Thành Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-30T00:57:43Z",
-      "duration_seconds": 32429,
-      "thumbnail_url": "https://i.ytimg.com/vi/LVl7Qt8SgRc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -12539,20 +11559,6 @@
       ]
     },
     {
-      "id": "ygI4_oMNX_Q",
-      "title": "3 GIỜ | Tạp Dịch Tông Môn Đăng Nhập Vô Địch - Ta Khiến Các Thiên Tài Tuyệt Thế Phải Khuất Phục",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-19T07:33:47Z",
-      "duration_seconds": 10998,
-      "thumbnail_url": "https://i.ytimg.com/vi/ygI4_oMNX_Q/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "ZjkgXYCTW80",
       "title": "[S4-5] TRÓI ĐỊNH HỆ THỐNG ĐẠI ÁC NHÂN: TA CÀNG LÀM LOẠN, THÌ THIÊN HẠ CÀNG THÍCH",
       "channel": "movies4",
@@ -13834,20 +12840,6 @@
       "published_at": "2026-11-16T02:47:13Z",
       "duration_seconds": 24380,
       "thumbnail_url": "https://i.ytimg.com/vi/6GGmDDQdesE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "nq9KaVGeKDU",
-      "title": "P1-3 | 10 GIỜ THỎA MÃN | Sư Đệ Ngũ Linh Căn - Cả Tông Môn Là Bia Đỡ Đạn - Chỉ Có Sư Đệ Là Nguy Hiểm",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-16T01:54:41Z",
-      "duration_seconds": 36099,
-      "thumbnail_url": "https://i.ytimg.com/vi/nq9KaVGeKDU/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -49410,20 +48402,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "Ok7RcC7eBlQ",
-      "title": "Phần 1-8 | Phàm Nhân 100 Tuổi Tu Tiên, Hồ Lô Thần Biến Phế Phẩm Thành Cực Phẩm Ta Tu Thành Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-08-20T02:13:10Z",
-      "duration_seconds": 24988,
-      "thumbnail_url": "https://i.ytimg.com/vi/Ok7RcC7eBlQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {

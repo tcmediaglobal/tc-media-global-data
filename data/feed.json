@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T05:41:09Z",
+  "generated_at": "2026-12-20T11:12:56Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,146 @@
     }
   },
   "videos": [
+    {
+      "id": "F6RQLLFjBp8",
+      "title": "Pengemis Kehilangan Kultivasi, Dibuang Ke Jurang, Tulang Dewa Kuno Jadikan Murid Dan Ajari Kungfu",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-20T11:00:17Z",
+      "duration_seconds": 5177,
+      "thumbnail_url": "https://i.ytimg.com/vi/F6RQLLFjBp8/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "yYmAtlhJEsQ",
+      "title": "PHẦN 6 - TẬP 9 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T10:41:57Z",
+      "duration_seconds": 1908,
+      "thumbnail_url": "https://i.ytimg.com/vi/yYmAtlhJEsQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "sYdhoAtfmXQ",
+      "title": "7,5 GIỜ THỎA MÃN | Đệ Tử Thập Linh Căn - Vô Tình Kích Hoạt Hệ Thống Ta Vả Mặt Mọi Thiên Kiêu",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T10:04:15Z",
+      "duration_seconds": 26177,
+      "thumbnail_url": "https://i.ytimg.com/vi/sYdhoAtfmXQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "YmVuP8blk7M",
+      "title": "Dewa Perang Diburu Jatuh Ke Jurang, Ditolong Gadis Desa, Buah Ajaib Tanamannya Tingkatkan Kultivasi",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-20T10:00:23Z",
+      "duration_seconds": 7562,
+      "thumbnail_url": "https://i.ytimg.com/vi/YmVuP8blk7M/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Iigb4bgGN3Y",
+      "title": "Gadis Polos Dipaksa Gantikan Kakak Nikahi CEO Cacat Suka Mengamuk, Ternyata 1 Pelukan Bikin Terpikat",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-20T10:00:15Z",
+      "duration_seconds": 4181,
+      "thumbnail_url": "https://i.ytimg.com/vi/Iigb4bgGN3Y/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "eLMuZ0A5PiM",
+      "title": "P1-2 | 8 GIỜ THỎA MÃN | Sư Tôn Thu Đồ - Xây Tiên Tông Đệ Nhất Bắt Đầu Từ Ngôi Miếu Hoang",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T09:04:50Z",
+      "duration_seconds": 28643,
+      "thumbnail_url": "https://i.ytimg.com/vi/eLMuZ0A5PiM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ljd6PqVqfIk",
+      "title": "Pengemis Diremehkan, Ternyata Punya Mata Tembus Pandang Borong Lotre, Kaya Raya dalam Hitungan Menit",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-20T08:15:39Z",
+      "duration_seconds": 3875,
+      "thumbnail_url": "https://i.ytimg.com/vi/ljd6PqVqfIk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "IlBKfqFw1h0",
+      "title": "7,5 GIỜ | Bị Nữ Đế Bỏ Rơi -  Đại Tướng Quân Xây Lên Đế Chế Bất Bại Bên Cạnh Nữ Đế Mới",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T08:13:39Z",
+      "duration_seconds": 26875,
+      "thumbnail_url": "https://i.ytimg.com/vi/IlBKfqFw1h0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "orub9JNxRv4",
+      "title": "A Priceless Antique Egg Hatches a Magical Girl Who Helps Her Mute Father Secure a Billion-Yuan Deal",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-20T08:00:17Z",
+      "duration_seconds": 7983,
+      "thumbnail_url": "https://i.ytimg.com/vi/orub9JNxRv4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "2nC86pkLKA4",
+      "title": "PHẦN 3 - TẬP 3 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T06:30:09Z",
+      "duration_seconds": 7493,
+      "thumbnail_url": "https://i.ytimg.com/vi/2nC86pkLKA4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "AeMbAvYMdGA",
       "title": "Koki Miskin Dihina Saat Kencan Buta CEO Wanita Bayar Dia Jadi Suami Ternyata Dewa Perang Tersembunyi",
@@ -58843,20 +58983,6 @@
       ]
     },
     {
-      "id": "8WpwVPd_Hx8",
-      "title": "Tiện Tay Trồng Dưa Chuột Cũng Thành Tiên Khí: Phế Vật Lãnh Cung Uy Chấn Tam Giới (FULL TẬP 1-80)",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-05-08T23:00:08Z",
-      "duration_seconds": 5783,
-      "thumbnail_url": "https://i.ytimg.com/vi/8WpwVPd_Hx8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "jC-F2tBRm6Q",
       "title": "Tưởng cô gái quê ngây thơ, ai dè 1 ánh mắt đã làm đối phương quỳ van lạy. Gia tộc lại vinh quang!",
       "channel": "drama4",
@@ -59109,20 +59235,6 @@
       ]
     },
     {
-      "id": "gu5978xuHMo",
-      "title": "Hệ Thống Vật Tư Vô Hạn: Cháo Trắng Đổi Giang Sơn (FULL TẬP 1-93) Tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-04-30T04:00:48Z",
-      "duration_seconds": 9408,
-      "thumbnail_url": "https://i.ytimg.com/vi/gu5978xuHMo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "cmUZ6SKWZ5U",
       "title": "Thực tập sinh mới đi làm bị đồng nghiệp làm khó, sếp tổng tài chống lưng , ai ngờ là chồng cưới vội!",
       "channel": "drama",
@@ -59235,20 +59347,6 @@
       ]
     },
     {
-      "id": "9V8KknuVrgY",
-      "title": "TẬP 79-82 | Ta Có Thể Sao Chép Vạn Vật: Tạp Dịch Tu Tiên | Tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-04-27T04:00:19Z",
-      "duration_seconds": 399,
-      "thumbnail_url": "https://i.ytimg.com/vi/9V8KknuVrgY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "KhK-QHmrpN0",
       "title": "Full Version | Ông Trùm Phố Thiên Nhai  | Sora Dub",
       "channel": "drama2",
@@ -59274,20 +59372,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "dVPad18l9mI",
-      "title": "Hệ Thống Mô Phỏng Rút Thưởng | Chưa FULL được chưa | Tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-04-25T10:00:58Z",
-      "duration_seconds": 10784,
-      "thumbnail_url": "https://i.ytimg.com/vi/dVPad18l9mI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -59372,20 +59456,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "6CHdK7aQHrI",
-      "title": "Tỉnh Dậy Thấy Các Con Quỳ Xin Đừng Bán, Ông Bố Tồi Quyết Tâm Khởi Nghiệp Làm Giàu",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-04-24T04:00:05Z",
-      "duration_seconds": 7506,
-      "thumbnail_url": "https://i.ytimg.com/vi/6CHdK7aQHrI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -59498,20 +59568,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "NewMigvcIg0",
-      "title": "TẬP 64-74 | Ta Có Thể Sao Chép Vạn Vật: Tạp Dịch Tu Tiên | Tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-04-19T04:00:21Z",
-      "duration_seconds": 1135,
-      "thumbnail_url": "https://i.ytimg.com/vi/NewMigvcIg0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -60303,20 +60359,6 @@
       ]
     },
     {
-      "id": "MNz0Wd4f7Vk",
-      "title": "Xuyên Không Thành Đứa Trẻ Tàn Tật: Từ Phế Nhân Thành Mưu Thánh Nhỏ Tuổi Nhất Lịch Sử (1-76)",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-03-14T04:00:32Z",
-      "duration_seconds": 9384,
-      "thumbnail_url": "https://i.ytimg.com/vi/MNz0Wd4f7Vk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "r7-bBh5ZCPo",
       "title": "Full Version | Ảo Ảnh Tình Yêu |  Sora Dub",
       "channel": "drama2",
@@ -60410,20 +60452,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "5YOYfbZLkV8",
-      "title": "Đỉnh Cấp Tiên Đế Giả Làm Phàm Nhân 100 Năm, Bị Nữ Đế Bắt Về Ở Rể Và Cái Kết Vả Mặt | Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2026-03-07T04:00:03Z",
-      "duration_seconds": 5714,
-      "thumbnail_url": "https://i.ytimg.com/vi/5YOYfbZLkV8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {

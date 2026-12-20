@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T11:12:56Z",
+  "generated_at": "2026-12-20T16:19:58Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,62 @@
     }
   },
   "videos": [
+    {
+      "id": "5fRXylbximc",
+      "title": "Nona Sombong Pukul Pengemis karena Kotori Mobil, Ternyata Ibu Miliarder Kenali Putrinya dari Matanya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-20T12:30:16Z",
+      "duration_seconds": 3047,
+      "thumbnail_url": "https://i.ytimg.com/vi/5fRXylbximc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "WjiSjaD3dxU",
+      "title": "3 GIỜ | Huyền Ngọc Tiên Đồ - Tạp Dịch Ngũ Linh Căn - Gấp Vạn Lần Tốc Độ Trồng Linh Dược",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T12:22:59Z",
+      "duration_seconds": 10162,
+      "thumbnail_url": "https://i.ytimg.com/vi/WjiSjaD3dxU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "XwNT3YvU6Y8",
+      "title": "8,5 GIỜ THỎA MÃN | Song Giới Hành Giả - Khởi Đầu Làm Tạp Dịch Đào Mỏ Nâng Cấp Kỹ Năng Cường Giả",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T11:39:56Z",
+      "duration_seconds": 29983,
+      "thumbnail_url": "https://i.ytimg.com/vi/XwNT3YvU6Y8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ATsKafmjPfI",
+      "title": "Putri Miliarder Lahap Mi Koki Miskin, Ia Rekrut Koki Jadi Pengasuh, Ternyata Ibu Kandung Mereka",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-20T11:30:02Z",
+      "duration_seconds": 3800,
+      "thumbnail_url": "https://i.ytimg.com/vi/ATsKafmjPfI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "F6RQLLFjBp8",
       "title": "Pengemis Kehilangan Kultivasi, Dibuang Ke Jurang, Tulang Dewa Kuno Jadikan Murid Dan Ajari Kungfu",
@@ -22286,20 +22342,6 @@
       ]
     },
     {
-      "id": "Zga7VEIV_r4",
-      "title": "Mẹ Ngồi Tù Oan 6 Năm Vì Con Dâu, Ngày Trở Về Bị Con Trai Ruột Chối Bỏ, Nào Ngờ Tổng Tài Đến Báo Ân",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-28T02:00:06Z",
-      "duration_seconds": 7981,
-      "thumbnail_url": "https://i.ytimg.com/vi/Zga7VEIV_r4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "fXQqRZ51iAo",
       "title": "Tạp Dịch Tàng Hình Trộm Thiên Cơ Trở Thành Tiên (MÙA 1) Tại hạ Lệ Phi Dũng",
       "channel": "movies7",
@@ -22606,20 +22648,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "4tl2gEUhqvI",
-      "title": "Bị Nhà Gái Đòi 2 Triệu Tệ Tiền Cưới, Chàng Trai Nghèo Bỗng Nghe Được Đồ Cổ Nói Và Đổi Đời Ngoạn Mục",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-27T07:00:03Z",
-      "duration_seconds": 15767,
-      "thumbnail_url": "https://i.ytimg.com/vi/4tl2gEUhqvI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -24782,20 +24810,6 @@
       ]
     },
     {
-      "id": "iZf2WaNEfL0",
-      "title": "Chồng Bỏ Đại Học Đi Làm Nuôi Vợ Học Thạc Sĩ, Nào Ngờ Ngày Tốt Nghiệp Cô Đòi Ly Hôn Vì Chê Anh Nghèo",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-23T01:00:25Z",
-      "duration_seconds": 7256,
-      "thumbnail_url": "https://i.ytimg.com/vi/iZf2WaNEfL0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "Hbv5RgyDmgw",
       "title": "Kiếm Khách Độc Hành: Vô Tình Rơi Vào Cạm Bẫy Kinh Thiên, Một Kiếm Chém Đứt Âm Mưu Cửu Châu!",
       "channel": "movies2",
@@ -25157,20 +25171,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "zh10CkFZo50",
-      "title": "Ông Lão Ăn Mặc Rách Rưới Bị Đuổi Khỏi Showroom Xe Sang, Nào Ngờ Con Trai Là Tổng Tài Tập Đoàn Lớn",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-22T01:00:24Z",
-      "duration_seconds": 7772,
-      "thumbnail_url": "https://i.ytimg.com/vi/zh10CkFZo50/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -26534,20 +26534,6 @@
       ]
     },
     {
-      "id": "THcs1caf4ks",
-      "title": "Bố Trao Cả Chuỗi Nhà Hàng Cho Em Trai, Cô Dẫn Chồng Từ Chức Khiến Gia Đình Lao Đao Vì Mất Bí Quyết",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-19T09:00:10Z",
-      "duration_seconds": 5339,
-      "thumbnail_url": "https://i.ytimg.com/vi/THcs1caf4ks/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "SUo6SXEGe_k",
       "title": "Bạch Cốt Thần Tôn: Xuyên Thành Tế Đàn Bạch Cốt, Ta Được Dân Làng Thờ Thành Thần (MÙA 1)",
       "channel": "movies7",
@@ -26954,20 +26940,6 @@
       ]
     },
     {
-      "id": "1vNchxD5wfI",
-      "title": "Mẹ Chồng Chiếm Nhà Con Dâu, Tháo Giường Cháu Gái Nào Ngờ Cô Đòi Lại Nhà Khiến Cả Họ Bị Kiện Ra Tòa",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-18T08:00:08Z",
-      "duration_seconds": 5900,
-      "thumbnail_url": "https://i.ytimg.com/vi/1vNchxD5wfI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "CwtP9Y6cM44",
       "title": "Pembantu Pura Pura Pusing Agar CEO Gendong Ke Kamar, Ternyata Disewa Istrinya Untuk Jebak Selingkuh",
       "channel": "drama5",
@@ -27122,20 +27094,6 @@
       ]
     },
     {
-      "id": "xWlsB0qupVI",
-      "title": "Chồng Ép Vợ Nhường Phòng Ngủ Cho Tám Người Nhà Chị Gái, Nào Ngờ Cô Bỏ Đi Khiến Cả Nhà Hỗn Loạn",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-18T03:00:00Z",
-      "duration_seconds": 5126,
-      "thumbnail_url": "https://i.ytimg.com/vi/xWlsB0qupVI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "6PdDYimPYSE",
       "title": "[EP 163-174] Siêu Cấp Lưu Manh Tu Tiên, Hệ Thống Vỗ Mông Thần Cấp",
       "channel": "movies5",
@@ -27245,20 +27203,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "QTmaQiH2J-c",
-      "title": "Cô Gái Đến Chăm Chó Cho Tổng Tài Ngồi Xe Lăn,Nào Ngờ Giúp Anh Đứng Dậy Khiến Cả Gia Tộc Phải Sững Sờ",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-17T13:00:02Z",
-      "duration_seconds": 4550,
-      "thumbnail_url": "https://i.ytimg.com/vi/QTmaQiH2J-c/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -27707,20 +27651,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "uxMMRSaD6t8",
-      "title": "Nhà Chồng Bắt Cô Phục Vụ Chị Gái Ở Cữ, Nào Ngờ Cô Nghỉ Phép Ba Tháng Để Họ Tự Chịu Hậu Quả Cay Đắng",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-10-17T01:00:38Z",
-      "duration_seconds": 5397,
-      "thumbnail_url": "https://i.ytimg.com/vi/uxMMRSaD6t8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -34848,20 +34778,6 @@
       ]
     },
     {
-      "id": "o0F7KrUZL-M",
-      "title": "Mẹ Biệt Tích 13 Năm Vì Dự Án Quốc Gia, Ngày Trở Về Mới Biết Các Con Đều Thành Doanh Nhân Thành Đạt",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-09-29T23:00:02Z",
-      "duration_seconds": 8895,
-      "thumbnail_url": "https://i.ytimg.com/vi/o0F7KrUZL-M/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "rRRsfYtSSWs",
       "title": "Càng Say Càng Mạnh, Hắn Từ Kẻ Vô Danh Chỉ Nhờ Uống Rượu Mà Trở Thành Bá Chủ Chư Thiên",
       "channel": "movies2",
@@ -36119,20 +36035,6 @@
       "duration_seconds": 5041,
       "thumbnail_url": "https://i.ytimg.com/vi/FhQapOD-wlg/maxresdefault.jpg",
       "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "pOaXHFPvBp4",
-      "title": "Vợ Mới Đuổi Bà Nội Ra Khỏi Nhà, Cháu Trai Còn Bênh Vợ, Nào Ngờ Biệt Thự Và Gia Sản Đều Là Của Bà",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-09-26T05:00:13Z",
-      "duration_seconds": 7636,
-      "thumbnail_url": "https://i.ytimg.com/vi/pOaXHFPvBp4/maxresdefault.jpg",
-      "embeddable": true,
       "kind": "regular",
       "categories": [
         "drama"
@@ -39605,20 +39507,6 @@
       "duration_seconds": 6178,
       "thumbnail_url": "https://i.ytimg.com/vi/nrWg99tL8JY/maxresdefault.jpg",
       "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "mJ12E0LyFNI",
-      "title": "Ra Mắt Bị Nhà Gái Khinh Nghèo,anh bất ngờ thức tỉnh hệ thống, từ tay trắng khiến Tất Cả Phải Cúi Đầu",
-      "channel": "drama3",
-      "channel_title": "Jake Sully ",
-      "published_at": "2026-09-17T07:00:27Z",
-      "duration_seconds": 4243,
-      "thumbnail_url": "https://i.ytimg.com/vi/mJ12E0LyFNI/maxresdefault.jpg",
-      "embeddable": true,
       "kind": "regular",
       "categories": [
         "drama"

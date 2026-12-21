@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T12:22:37Z",
+  "generated_at": "2026-12-21T21:18:22Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,48 @@
     }
   },
   "videos": [
+    {
+      "id": "VttuL1wbVKg",
+      "title": "Suami Pulang Cari Ikan, Lihat Istri Ditindas Preman, Murka dan Langsung Habisi Semua!",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-21T17:00:09Z",
+      "duration_seconds": 6371,
+      "thumbnail_url": "https://i.ytimg.com/vi/VttuL1wbVKg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "DkgH2GrtmGM",
+      "title": "CEO Diburu Pembunuh, Minta Tolong Pemuda Miskin, Ternyata Dewa Perang Rahasia, Semua Tunduk",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-21T13:20:13Z",
+      "duration_seconds": 5728,
+      "thumbnail_url": "https://i.ytimg.com/vi/DkgH2GrtmGM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "hcm8zpHnWd8",
+      "title": "3,5 GIỜ | Đoạt Đạo Kinh - Phế Vật Ngũ Linh Căn - Đoạt Linh Căn Tu Vi Âm Thầm Thành Đại Đế Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T12:33:16Z",
+      "duration_seconds": 12686,
+      "thumbnail_url": "https://i.ytimg.com/vi/hcm8zpHnWd8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "h-p8nuwtRmc",
       "title": "4 GIỜ | Tạp Dịch Tông Môn - Hệ Thống Lấy Đồ Thần Cấp - Gặp Cường Giả Là Lấy Trọn Mọi Bảo Vật",
@@ -3397,20 +3439,6 @@
       ]
     },
     {
-      "id": "Z1XqIOXdu3E",
-      "title": "4 GIỜ | Tạp Dịch Vấn Đỉnh Tiên Đế - Tạp Dịch Không Đo Được Linh Căn Nhưng Lại Tu Thành Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-14T08:33:42Z",
-      "duration_seconds": 14294,
-      "thumbnail_url": "https://i.ytimg.com/vi/Z1XqIOXdu3E/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "PoHbQLT9slA",
       "title": "12 GIỜ THỎA MÃN | Cửu Dương Thần Lô - Đệ Tử Phế Vật Nhờ Cơ Duyên Thành Đại Đế Luyện Khí Sư",
       "channel": "movies",
@@ -3534,20 +3562,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "iS1Zr7qwGRo",
-      "title": "13,5 GIỜ THỎA MÃN | Nhàn Vương Tam Hoàng Tử - Không Còn Giấu Mình Là Chiến Thần Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-14T02:57:52Z",
-      "duration_seconds": 47663,
-      "thumbnail_url": "https://i.ytimg.com/vi/iS1Zr7qwGRo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -3978,20 +3992,6 @@
       "published_at": "2026-12-12T09:40:00Z",
       "duration_seconds": 9081,
       "thumbnail_url": "https://i.ytimg.com/vi/2T9Z1VPRtek/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "JHJ7qnRv7S4",
-      "title": "18 GIỜ THỎA MÃN | Phàm Nhân Vấn Đạo - Đệ Tử Hạ Phẩm Linh Căn Âm Thầm Tu Thành Cấm Thuật Đại Đạo",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-12T08:39:16Z",
-      "duration_seconds": 64764,
-      "thumbnail_url": "https://i.ytimg.com/vi/JHJ7qnRv7S4/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -11881,20 +11881,6 @@
       ]
     },
     {
-      "id": "A3XkjHAVvcE",
-      "title": "PHẦN 7 - TẬP 3 | BẢN ĐẸP FULL HD | Hóa Thành Thần Thụ - 1 Chiếc Lá Cũng Khiến Đại Đế Khiếp Sợ",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-19T08:32:20Z",
-      "duration_seconds": 14646,
-      "thumbnail_url": "https://i.ytimg.com/vi/A3XkjHAVvcE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "ZjkgXYCTW80",
       "title": "[S4-5] TRÓI ĐỊNH HỆ THỐNG ĐẠI ÁC NHÂN: TA CÀNG LÀM LOẠN, THÌ THIÊN HẠ CÀNG THÍCH",
       "channel": "movies4",
@@ -12004,20 +11990,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "OmDBHZzuotE",
-      "title": "P1-7 BẢN ĐẸP | 53 Giờ Thỏa Mãn | Hóa Thành Thần Thụ - 1 Chiếc Lá Của Ta Cũng Khiến Đại Đế Khiếp Sợ",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-19T03:56:52Z",
-      "duration_seconds": 191274,
-      "thumbnail_url": "https://i.ytimg.com/vi/OmDBHZzuotE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -14142,20 +14114,6 @@
       "published_at": "2026-11-13T10:36:49Z",
       "duration_seconds": 45056,
       "thumbnail_url": "https://i.ytimg.com/vi/QmDq14iYz9A/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "QSDG9m4t6hM",
-      "title": "PHẦN 7 - TẬP 2 | BẢN ĐẸP FULL HD | Hóa Thành Thần Thụ - 1 Chiếc Lá Cũng Khiến Đại Đế Khiếp Sợ",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-13T10:22:59Z",
-      "duration_seconds": 17865,
-      "thumbnail_url": "https://i.ytimg.com/vi/QSDG9m4t6hM/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [

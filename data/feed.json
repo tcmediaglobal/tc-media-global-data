@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T23:52:40Z",
+  "generated_at": "2026-12-21T04:29:05Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,202 @@
     }
   },
   "videos": [
+    {
+      "id": "8LPPabwV5zE",
+      "title": "Siswa Miskin Dihina Nona Kaya, Sobek Surat Tunangan, Ternyata Sistem Berinya Kekuatan Dewa Perang",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-21T04:15:33Z",
+      "duration_seconds": 6006,
+      "thumbnail_url": "https://i.ytimg.com/vi/8LPPabwV5zE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "kjeKXGtgU8Y",
+      "title": "Dewa Perang Menyamar Jadi Pengemis Turun Gunung Cari Istri, Hajar Preman Yang Melorotkan Celana CEO",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-21T04:00:02Z",
+      "duration_seconds": 5924,
+      "thumbnail_url": "https://i.ytimg.com/vi/kjeKXGtgU8Y/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "_17HADW90ic",
+      "title": "5,5 GIỜ | Bát Thần Hóa Tu Vi - Tạp Dịch Tông Môn Biến Mọi Thứ Thành Tu Vi Tu Luyện",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T03:40:19Z",
+      "duration_seconds": 18939,
+      "thumbnail_url": "https://i.ytimg.com/vi/_17HADW90ic/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "nntOTIyYRGw",
+      "title": "Pengemis Diusir Kerabat ke Gunung, Ternyata Temukan Gua Suci, Dewa Naga Beri Harta Pengubah Nasib",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-21T03:05:16Z",
+      "duration_seconds": 4187,
+      "thumbnail_url": "https://i.ytimg.com/vi/nntOTIyYRGw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "q6ypU7k3m1c",
+      "title": "Ibu Tua Sakit Parah Nyaris Tewas, Pengemis Nekat Panjat Tebing Cari Obat, Tak Disangka Ubah Nasib",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-21T03:00:02Z",
+      "duration_seconds": 2667,
+      "thumbnail_url": "https://i.ytimg.com/vi/q6ypU7k3m1c/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "b3fA1ZEvO_A",
+      "title": "PHẦN 7 | 20 GIỜ THỎA MÃN | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T02:41:00Z",
+      "duration_seconds": 70567,
+      "thumbnail_url": "https://i.ytimg.com/vi/b3fA1ZEvO_A/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "eS_ROYHlWo8",
+      "title": "Phần 4 | Sau Khi Hòa Ly, Ta Dẫn Con Gái Quét Ngang Ma Vực - Hoàn Trả 1 Triệu Lần Tu Vi",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T01:58:33Z",
+      "duration_seconds": 10161,
+      "thumbnail_url": "https://i.ytimg.com/vi/eS_ROYHlWo8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "IfImAYF0i48",
+      "title": "PHẦN 4 | BẢN ĐẸP | Lão Tổ 10 Vạn Cấp Trở Về - Chỉ Đại Đế Mới Xứng Đáng Làm Gác Cổng",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T01:00:27Z",
+      "duration_seconds": 9353,
+      "thumbnail_url": "https://i.ytimg.com/vi/IfImAYF0i48/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "a7ML9O6xG6o",
+      "title": "รัก เริ่มใหม่ #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:19:23Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/a7ML9O6xG6o/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "HJh76zU8v54",
+      "title": "ยืน ตรงนี้ #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:19:14Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/HJh76zU8v54/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "lW6ar6fAopk",
+      "title": "ทะยาน ขึ้นมา #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:19:01Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/lW6ar6fAopk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "xZN240GRAOE",
+      "title": "กลางคืน โลดเต้น #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:18:30Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/xZN240GRAOE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "yoCnC4zOKIA",
+      "title": "คืน เฉิดฉาย #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:16:20Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/yoCnC4zOKIA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "Ekma_DaKePo",
+      "title": "แสงคืนใหม่ — อัลบั้ม EDM ไทย 5 แทร็ค (Original)",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:16:10Z",
+      "duration_seconds": 891,
+      "thumbnail_url": "https://i.ytimg.com/vi/Ekma_DaKePo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
     {
       "id": "JQNobtxSxc0",
       "title": "Gadis Desa Turun Gunung Cari Suami, Dihina Pengemis & Batal Nikah, Ternyata CEO Melamar, Mahar 10M",

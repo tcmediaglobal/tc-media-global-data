@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T04:29:05Z",
+  "generated_at": "2026-12-21T12:22:37Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,188 @@
     }
   },
   "videos": [
+    {
+      "id": "h-p8nuwtRmc",
+      "title": "4 GIỜ | Tạp Dịch Tông Môn - Hệ Thống Lấy Đồ Thần Cấp - Gặp Cường Giả Là Lấy Trọn Mọi Bảo Vật",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T11:36:00Z",
+      "duration_seconds": 13194,
+      "thumbnail_url": "https://i.ytimg.com/vi/h-p8nuwtRmc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "z_WsGFF1tog",
+      "title": "Pria Miskin Kencan Dihina Buta, Ternyata Punya Mata Tembus Pandang, Tahu Barang Wanita Itu Palsu",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-21T11:15:39Z",
+      "duration_seconds": 6613,
+      "thumbnail_url": "https://i.ytimg.com/vi/z_WsGFF1tog/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "oAZC8wEsJ2o",
+      "title": "Pengemis Habiskan Uang Beli Kolam Ikan Terbengkalai, Diejek, Dewa Naga Di Dasar Kolam Ubah Nasibnya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-21T11:00:10Z",
+      "duration_seconds": 6308,
+      "thumbnail_url": "https://i.ytimg.com/vi/oAZC8wEsJ2o/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "u3921oPkFYQ",
+      "title": "PHẦN 6 - TẬP 10 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T10:38:44Z",
+      "duration_seconds": 2051,
+      "thumbnail_url": "https://i.ytimg.com/vi/u3921oPkFYQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "aserRCtnrYs",
+      "title": "Pria Miskin Sekarat Dilalap Api, 1 Gadis Menolong, Ternyata Miliarder Pura Miskin Mau Menikahinya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-21T10:18:26Z",
+      "duration_seconds": 3637,
+      "thumbnail_url": "https://i.ytimg.com/vi/aserRCtnrYs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "w3LNbHRiXq0",
+      "title": "Mười năm yêu thương chỉ đổi lấy tủi nhục, phản bội! Người vợ lập tức bỏ chồng, khiến cả hai trả giá.",
+      "channel": "drama4",
+      "channel_title": "Câu Chuyện Tình Yêu",
+      "published_at": "2026-12-21T10:00:28Z",
+      "duration_seconds": 9960,
+      "thumbnail_url": "https://i.ytimg.com/vi/w3LNbHRiXq0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "KV0OIilF5v0",
+      "title": "Pengemis Habiskan Uang Beli Guci Tua, Dihina Semua Orang, Ternyata Guci Penuh Emas Mengubah Nasibnya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-21T10:00:15Z",
+      "duration_seconds": 6930,
+      "thumbnail_url": "https://i.ytimg.com/vi/KV0OIilF5v0/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "_b4OtflBUQQ",
+      "title": "17,5 GIỜ THỎA MÃN | Tháp Thần Vấn Đạo - Đệ Tử Phế Linh Căn Vô Tình Có Thần Tháp Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T09:35:49Z",
+      "duration_seconds": 62036,
+      "thumbnail_url": "https://i.ytimg.com/vi/_b4OtflBUQQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Zbqlx0OVigU",
+      "title": "6 GIỜ | Cửu Hoàng Tử Phế Vật - Nào Ngờ Văn Võ Song Toàn Vô Địch Từ Lâu Chỉ Nhờ Quay Thưởng",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T08:35:35Z",
+      "duration_seconds": 20657,
+      "thumbnail_url": "https://i.ytimg.com/vi/Zbqlx0OVigU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "iIjqsBB9prw",
+      "title": "3 GIỜ | 1 Quyền 1,5 Triệu Tấn - Nuốt Linh Thạch Tăng Sức Mạnh Vô Hạn - Hóa Thần Kỳ Người Có Chịu Nổi",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T07:30:09Z",
+      "duration_seconds": 10918,
+      "thumbnail_url": "https://i.ytimg.com/vi/iIjqsBB9prw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Z1Jva2cVHPQ",
+      "title": "3,5 GIỜ | Tạo Hóa Tiên Lô - Đại Sư Huynh Bị Phế Làm Tạp Dịch - Dùng Tiên Lô Bước Lên Tiên Đồ",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T06:30:19Z",
+      "duration_seconds": 13121,
+      "thumbnail_url": "https://i.ytimg.com/vi/Z1Jva2cVHPQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "4ClCVroutxc",
+      "title": "Gadis Buta Diganggu Preman di Pasar, Suami Hilang 3 Tahun Ternyata Jadi Dewa Perang, Hajar Semua",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-21T06:08:31Z",
+      "duration_seconds": 3772,
+      "thumbnail_url": "https://i.ytimg.com/vi/4ClCVroutxc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "6aWlN3cZvz8",
+      "title": "Wanita Mabuk Salah Kamar, Semalam Obati Pria Keracunan, Ternyata Miliarder Mau Nikahi Dia Balas Budi",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-21T05:00:29Z",
+      "duration_seconds": 6380,
+      "thumbnail_url": "https://i.ytimg.com/vi/6aWlN3cZvz8/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "8LPPabwV5zE",
       "title": "Siswa Miskin Dihina Nona Kaya, Sobek Surat Tunangan, Ternyata Sistem Berinya Kekuatan Dewa Perang",
@@ -5161,20 +5343,6 @@
       ]
     },
     {
-      "id": "oSJwoZmDmxE",
-      "title": "3,5 GIỜ | Vạn Tượng Bảo Khố - Tạp Dịch Tàng Kinh Các Phế Linh Căn Nghịch Thiên Tu Thành Bất Bại",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-09T06:30:24Z",
-      "duration_seconds": 13063,
-      "thumbnail_url": "https://i.ytimg.com/vi/oSJwoZmDmxE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "naWwREClrj4",
       "title": "Dewa Perang Pensiun Lamar Satpam Dihina, Selamatkan CEO Wanita dari Pembunuh, Diminta Jadi Bodyguard",
       "channel": "drama5",
@@ -5659,20 +5827,6 @@
       "duration_seconds": 3835,
       "thumbnail_url": "https://i.ytimg.com/vi/glPA08o8sOc/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "mfu9_8aHuUs",
-      "title": "Miliarder wanita diselamatkan satpam dari preman; ternyata ia dewa perang, lalu diminta menikah",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-08T03:00:16Z",
-      "duration_seconds": 5201,
-      "thumbnail_url": "https://i.ytimg.com/vi/mfu9_8aHuUs/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -7916,20 +8070,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "CAGaGaUif4Y",
-      "title": "Thần Vạc Tụ Linh - Tạp Dịch Bị Ném Xuống Mỏ Độc - Nhận Cơ Duyên Nghịch Thiên Tu Thành Bất Tử",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-30T12:15:49Z",
-      "duration_seconds": 8766,
-      "thumbnail_url": "https://i.ytimg.com/vi/CAGaGaUif4Y/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -14387,20 +14527,6 @@
       ]
     },
     {
-      "id": "fCEo7HLs_io",
-      "title": "Phần 6 | TỔNG 40 GIỜ XEM | Đặc Nhiệm Vũ Trang Xuyên Tống, Đánh Giặc Lập Đại Chiến Công",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-12T08:51:27Z",
-      "duration_seconds": 27812,
-      "thumbnail_url": "https://i.ytimg.com/vi/fCEo7HLs_io/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "aEf57-DhaC0",
       "title": "Full Version l Đêm Tân Hôn Bị Phản Bội, Tôi Quay Sang Gả Cho Đốc Quân Quyền Thế l Sora Dub",
       "channel": "drama2",
@@ -18000,20 +18126,6 @@
       ]
     },
     {
-      "id": "7zpXkDDsoDE",
-      "title": "P1-3 | 7 GIỜ THỎA MÃN | Tạp Dịch Ngũ Linh Căn Nhập Môn - Dùng Lư Thần Nhân Bản Vả Mặt Thiên Kiêu",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-04T01:32:25Z",
-      "duration_seconds": 24843,
-      "thumbnail_url": "https://i.ytimg.com/vi/7zpXkDDsoDE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "YWXQXlICiwA",
       "title": "Full Version l Hệ Thống Ghép Nhầm Chồng, Ai Ngờ Tổng Tài Yêu Tôi Đến Phát Điên l Sora Dub",
       "channel": "drama2",
@@ -18725,20 +18837,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "FSunHXCcul4",
-      "title": "Ngũ Hoàng Tử Mạnh Nhất Bị Lưu Đày - Dùng Trí Tuệ Thiên Tài Lật Đổ Cả Thế Giới",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-02T10:12:04Z",
-      "duration_seconds": 8518,
-      "thumbnail_url": "https://i.ytimg.com/vi/FSunHXCcul4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -26604,20 +26702,6 @@
       ]
     },
     {
-      "id": "f6qHWG9CLIw",
-      "title": "P1-2 | 13 Giờ Thỏa Mãn | Xuyên Không Làm Tốt Thí, Hệ Thống Giúp Ta Tăng 10 Cấp Trong Nháy Mắt",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-10-17T08:12:46Z",
-      "duration_seconds": 45595,
-      "thumbnail_url": "https://i.ytimg.com/vi/f6qHWG9CLIw/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "z-ae2q9DLeM",
       "title": "Cả Nhà Chờ Ta Xuống Mồ, Ta Lại Thành Lão Tổ Tông Môn (FULL TẬP 1-160) Tại hạ Lệ Phi Dũng",
       "channel": "movies7",
@@ -26937,20 +27021,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "Zu5MvqK6K40",
-      "title": "Phần 1-3 | 9,5 Giờ Thỏa Mãn | Đệ Tử Phế Vật, Hệ Thống Sơn Môn Thần Cấp, Thu Đồ Thưởng Quà Đại Đế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-10-16T12:30:29Z",
-      "duration_seconds": 33829,
-      "thumbnail_url": "https://i.ytimg.com/vi/Zu5MvqK6K40/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -31007,20 +31077,6 @@
       ]
     },
     {
-      "id": "9IqxsDSdGak",
-      "title": "CEO Wanita Buka Peti Mati Kuno, Bangunkan Raja Naga Tidur 1000 Tahun, Ternyata Leluhur Keluarganya",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-10-07T05:00:02Z",
-      "duration_seconds": 5179,
-      "thumbnail_url": "https://i.ytimg.com/vi/9IqxsDSdGak/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "D6nQdv9D9Mc",
       "title": "Gadis Jenius Sekali Bertindak Bikin CEO Kursi Roda Berdiri, Lalu Pecahkan Soal 3 Hari Dalam 1 Menit",
       "channel": "drama5",
@@ -31071,20 +31127,6 @@
       "duration_seconds": 3633,
       "thumbnail_url": "https://i.ytimg.com/vi/G6YmmWGF0AM/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "v8sAzwxyzGs",
-      "title": "Ketua Tua Sekarat Hendak Dikubur, Tak Disangka Sopir Ternyata Dokter Sakti Dan Menyelamatkannya",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-10-07T03:00:18Z",
-      "duration_seconds": 5636,
-      "thumbnail_url": "https://i.ytimg.com/vi/v8sAzwxyzGs/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -31344,20 +31386,6 @@
       ]
     },
     {
-      "id": "TGsPeogIUv4",
-      "title": "Dewi Perang Turun Gunung, Melihat CEO Diburu Preman, Langsung Bertindak Menyelamatkan Nyawanya",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-10-06T10:00:10Z",
-      "duration_seconds": 4736,
-      "thumbnail_url": "https://i.ytimg.com/vi/TGsPeogIUv4/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "_yoSDBABDuk",
       "title": "Phần 10  - Tập 12 | Tạp Dịch Ngụy Linh Căn, Nhưng Bùa Chú Của Ta Mạnh Gấp 10 Lần",
       "channel": "movies",
@@ -31450,20 +31478,6 @@
       "duration_seconds": 5031,
       "thumbnail_url": "https://i.ytimg.com/vi/ErEsqPJpjsM/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "KtbVwCNdRiw",
-      "title": "CEO Wanita Menyamar Miskin Pergoki Suami Selingkuh, Diam-Diam Balas Dendam Hingga Dia Jadi Pengemis",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-10-06T03:00:06Z",
-      "duration_seconds": 5448,
-      "thumbnail_url": "https://i.ytimg.com/vi/KtbVwCNdRiw/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -39499,20 +39513,6 @@
       ]
     },
     {
-      "id": "Oh9_KEKFaTE",
-      "title": "Pengemis Pulang Dari Pasar, Istri Dan Adiknya Ditagih Preman Ia Mengamuk Dan Menghabisi Mereka Semua",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-09-15T10:00:03Z",
-      "duration_seconds": 6383,
-      "thumbnail_url": "https://i.ytimg.com/vi/Oh9_KEKFaTE/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "0wlVYYcuVWw",
       "title": "Full Version 1 | Xuyên Thành Vợ Bầu Ác Độc, Nào Ngờ Hoắc Tổng Lại Phát Điên Vì Tôi | Sora Dub",
       "channel": "drama2",
@@ -39555,20 +39555,6 @@
       ]
     },
     {
-      "id": "EwPYkQESulk",
-      "title": "Pengemis Beri 1 Koin Pada Pengemis Tua Kelaparan, Ternyata Leluhur Membalas Dengan Harta Triliunan",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-09-15T05:00:08Z",
-      "duration_seconds": 6594,
-      "thumbnail_url": "https://i.ytimg.com/vi/EwPYkQESulk/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "JlQwDKbecwQ",
       "title": "Lahirkan Anak CEO Lalu Menghilang, 5 Tahun Kemudian Ia Bawa Maskapai Ke Sekolah Untuk Melamar",
       "channel": "drama5",
@@ -39594,20 +39580,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "2BxFUAHX64k",
-      "title": "Dewa Perang Pensiun Jual Daging, Orang Tuanya Diancam Preman, Ia Mengamuk Bawa Golok Hajar Semua",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-09-15T04:00:03Z",
-      "duration_seconds": 5978,
-      "thumbnail_url": "https://i.ytimg.com/vi/2BxFUAHX64k/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -40281,20 +40253,6 @@
       ]
     },
     {
-      "id": "xwgAExCmMkA",
-      "title": "Pengemis Ajak Istri Beli HP Dihina Pegawai, Ternyata Punya Sistem Dan Langsung Membeli Seluruh Toko",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-09-13T11:00:37Z",
-      "duration_seconds": 5903,
-      "thumbnail_url": "https://i.ytimg.com/vi/xwgAExCmMkA/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "YOWW5xAGMZ8",
       "title": "Phần 1-2 | Lão Tổ 10 Vạn Cấp Trở Về, Chỉ Đại Đế Mới Xứng Đáng Làm Gác Cổng",
       "channel": "movies",
@@ -40401,20 +40359,6 @@
       "duration_seconds": 5522,
       "thumbnail_url": "https://i.ytimg.com/vi/YAfoN2Pry20/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "X1Z8WkJ194c",
-      "title": "Dewa Perang Pulang Ke Desa, Adiknya Tewas Dipukuli Preman, Ia Mengamuk Dan Membalas Dendam",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-09-13T04:00:25Z",
-      "duration_seconds": 5144,
-      "thumbnail_url": "https://i.ytimg.com/vi/X1Z8WkJ194c/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -63523,48 +63467,6 @@
       ]
     },
     {
-      "id": "8McmPpphU-M",
-      "title": "Cả Thôn Chỉ Mỗi Ta Là Phế Linh Căn, Vậy Mà Chỉ Cần Thở Cũng Có Thể Tu Tiên | Tập 20-26 | Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-10-02T08:00:20Z",
-      "duration_seconds": 1177,
-      "thumbnail_url": "https://i.ytimg.com/vi/8McmPpphU-M/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "SQPOI7KI74s",
-      "title": "Hệ Thống Tái Lập Cơ Đồ Đại Hán | Tập 21-30 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-10-02T04:00:26Z",
-      "duration_seconds": 971,
-      "thumbnail_url": "https://i.ytimg.com/vi/SQPOI7KI74s/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "xGIIqbRbaG4",
-      "title": "Xuyên Không Vào Tên Thợ Mộc Quèn, Ta Lấy Gỗ Nhập Đạo | Tập 21 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-10-01T13:03:40Z",
-      "duration_seconds": 417,
-      "thumbnail_url": "https://i.ytimg.com/vi/xGIIqbRbaG4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "OUk4O3eP7xw",
       "title": "Tổng tài mắc bệnh hiểm nghèo, máu trong trắng cô gái quê cứu sống anh! Anh liền cưới cô làm vợ!",
       "channel": "drama4",
@@ -63579,62 +63481,6 @@
       ]
     },
     {
-      "id": "A7usokGNJK8",
-      "title": "Tiểu Sư Đệ Tư Chất Bình Bình | Tập 1-9 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-10-01T10:00:17Z",
-      "duration_seconds": 2432,
-      "thumbnail_url": "https://i.ytimg.com/vi/A7usokGNJK8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "shWzTd5Rvd0",
-      "title": "Cả Thôn Chỉ Mỗi Ta Là Phế Linh Căn, Vậy Mà Chỉ Cần Thở Cũng Có Thể Tu Tiên | Tập 11-19 | Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-10-01T08:01:08Z",
-      "duration_seconds": 1420,
-      "thumbnail_url": "https://i.ytimg.com/vi/shWzTd5Rvd0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "7RVw6w-ku2M",
-      "title": "Hệ Thống Tái Lập Cơ Đồ Đại Hán | Tập 11-20 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-10-01T04:00:08Z",
-      "duration_seconds": 976,
-      "thumbnail_url": "https://i.ytimg.com/vi/7RVw6w-ku2M/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "-D-WkSFWrUs",
-      "title": "Cả Thôn Chỉ Mỗi Ta Là Phế Linh Căn, Vậy Mà Chỉ Cần Thở Cũng Có Thể Tu Tiên | Tập 1-10 | Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-30T10:00:01Z",
-      "duration_seconds": 2914,
-      "thumbnail_url": "https://i.ytimg.com/vi/-D-WkSFWrUs/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "_-8fuBXBV7c",
       "title": "(Full Dài) 1-100 │ Làm Anh Của 4 Ông Trùm │ Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -63642,34 +63488,6 @@
       "published_at": "2025-09-30T04:00:51Z",
       "duration_seconds": 34995,
       "thumbnail_url": "https://i.ytimg.com/vi/_-8fuBXBV7c/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "CKoLuQ8004Y",
-      "title": "Hệ Thống Tái Lập Cơ Đồ Đại Hán | Tập 2-10 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-30T04:00:14Z",
-      "duration_seconds": 878,
-      "thumbnail_url": "https://i.ytimg.com/vi/CKoLuQ8004Y/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "SJYG_O1lP0c",
-      "title": "Hệ Thống Tái Lập Cơ Đồ Đại Hán | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-29T12:00:50Z",
-      "duration_seconds": 943,
-      "thumbnail_url": "https://i.ytimg.com/vi/SJYG_O1lP0c/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -63691,104 +63509,6 @@
       ]
     },
     {
-      "id": "1xICoyf0YJk",
-      "title": "Full Phần 1 (TẬP 1-63) Mới Xuyên Không Đã Bị Đày Ra Biên Ải, Ta Có Thể Sao Chép Thiên Phú",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-29T10:00:04Z",
-      "duration_seconds": 14793,
-      "thumbnail_url": "https://i.ytimg.com/vi/1xICoyf0YJk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "L2XKpC_X2Yg",
-      "title": "Huyết Khế Liên Tộc | Tập 34-41 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-29T04:00:21Z",
-      "duration_seconds": 1880,
-      "thumbnail_url": "https://i.ytimg.com/vi/L2XKpC_X2Yg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "08oYA9iotHg",
-      "title": "Xuyên Không Vào Tên Thợ Mộc Quèn, Ta Lấy Gỗ Nhập Đạo | Tập 20 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-28T13:31:52Z",
-      "duration_seconds": 395,
-      "thumbnail_url": "https://i.ytimg.com/vi/08oYA9iotHg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "d-3S3lswj8g",
-      "title": "Mới Xuyên Không Đã Bị Đày Ra Biên Ải, Ta Có Thể Sao Chép Thiên Phú | Tập 55-58 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-28T10:00:57Z",
-      "duration_seconds": 926,
-      "thumbnail_url": "https://i.ytimg.com/vi/d-3S3lswj8g/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "jcSDOjgG-Ac",
-      "title": "Huyết Khế Liên Tộc | Tập 25-33 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-28T08:00:52Z",
-      "duration_seconds": 2117,
-      "thumbnail_url": "https://i.ytimg.com/vi/jcSDOjgG-Ac/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "N1Br63W4KlI",
-      "title": "Từ Nô Lệ Trở Thành Y Sư | FULL END | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-28T04:00:23Z",
-      "duration_seconds": 3448,
-      "thumbnail_url": "https://i.ytimg.com/vi/N1Br63W4KlI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "z-1t2ujGJII",
-      "title": "Huyết Khế Liên Tộc | Tập 15-24 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-27T13:01:50Z",
-      "duration_seconds": 2440,
-      "thumbnail_url": "https://i.ytimg.com/vi/z-1t2ujGJII/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "sEpw9eMubcI",
       "title": "Cô gái cứu tổng tài rồi sinh cho anh một đứa con, không ngờ em gái lại mạo danh đi gặp tổng tài",
       "channel": "drama4",
@@ -63800,48 +63520,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "412KImdytMg",
-      "title": "Mới Xuyên Không Đã Bị Đày Ra Biên Ải, Ta Có Thể Sao Chép Thiên Phú | Tập 51-54 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-27T10:00:05Z",
-      "duration_seconds": 920,
-      "thumbnail_url": "https://i.ytimg.com/vi/412KImdytMg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "Ptilq4mdxKk",
-      "title": "Tiến Sĩ Hóa Học Xuyên Không Về Thời Phong Kiến | Tập 26-31 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-27T04:00:35Z",
-      "duration_seconds": 1267,
-      "thumbnail_url": "https://i.ytimg.com/vi/Ptilq4mdxKk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "thuzwPTrgXg",
-      "title": "Huyết Khế Liên Tộc | Tập 6-14 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-26T13:02:04Z",
-      "duration_seconds": 2555,
-      "thumbnail_url": "https://i.ytimg.com/vi/thuzwPTrgXg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -63859,104 +63537,6 @@
       ]
     },
     {
-      "id": "M1zudPF45c4",
-      "title": "Mới Xuyên Không Đã Bị Đày Ra Biên Ải, Ta Có Thể Sao Chép Thiên Phú | Tập 47-50 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-26T10:00:51Z",
-      "duration_seconds": 937,
-      "thumbnail_url": "https://i.ytimg.com/vi/M1zudPF45c4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "HhO--uB7PIw",
-      "title": "Tiến Sĩ Hóa Học Xuyên Không Về Thời Phong Kiến | Tập 21-25 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-26T04:00:34Z",
-      "duration_seconds": 1164,
-      "thumbnail_url": "https://i.ytimg.com/vi/HhO--uB7PIw/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "HamIP50yEds",
-      "title": "Mới Xuyên Không Đã Bị Đày Ra Biên Ải, Ta Có Thể Sao Chép Thiên Phú | Tập 43-46 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-25T10:00:36Z",
-      "duration_seconds": 933,
-      "thumbnail_url": "https://i.ytimg.com/vi/HamIP50yEds/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "pdjrHe9auo4",
-      "title": "Xuyên Không Hồng Hoang Ta Dẫn Cả Vu Tộc Bế Quan | Full End | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-25T07:01:00Z",
-      "duration_seconds": 9401,
-      "thumbnail_url": "https://i.ytimg.com/vi/pdjrHe9auo4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "8ldBpwolDp8",
-      "title": "Tiến Sĩ Hóa Học Xuyên Không Về Thời Phong Kiến | Tập 16-20 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-25T04:00:11Z",
-      "duration_seconds": 1029,
-      "thumbnail_url": "https://i.ytimg.com/vi/8ldBpwolDp8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "gZGF1M9dn1U",
-      "title": "Xuyên Không Vào Tên Thợ Mộc Quèn, Ta Lấy Gỗ Nhập Đạo | Tập 19 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-24T15:38:50Z",
-      "duration_seconds": 431,
-      "thumbnail_url": "https://i.ytimg.com/vi/gZGF1M9dn1U/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "yvQxW3J2JbU",
-      "title": "Mới Xuyên Không Đã Bị Đày Ra Biên Ải, Ta Có Thể Sao Chép Thiên Phú | Tập 41-42 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-24T10:01:47Z",
-      "duration_seconds": 465,
-      "thumbnail_url": "https://i.ytimg.com/vi/yvQxW3J2JbU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "ZmkvVvlraRo",
       "title": "Cô gái vô tình cứu tổng tài say rượu, không ngờ anh nghiện cô, cưng như công chúa!",
       "channel": "drama4",
@@ -63971,76 +63551,6 @@
       ]
     },
     {
-      "id": "7YDn3SYkPow",
-      "title": "Tiến Sĩ Hóa Học Xuyên Không Về Thời Phong Kiến | Tập 11-15 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-24T04:00:09Z",
-      "duration_seconds": 1126,
-      "thumbnail_url": "https://i.ytimg.com/vi/7YDn3SYkPow/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "f6rLkaAnhbE",
-      "title": "Mới Xuyên Không Đã Bị Đày Ra Biên Ải, Ta Có Thể Sao Chép Thiên Phú | Tập 31-40 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-23T13:01:20Z",
-      "duration_seconds": 2243,
-      "thumbnail_url": "https://i.ytimg.com/vi/f6rLkaAnhbE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "f3bPqyVcwRo",
-      "title": "Mới Xuyên Không Đã Bị Đày Ra Biên Ải, Ta Có Thể Sao Chép Thiên Phú | Tập 21-30 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-23T10:01:12Z",
-      "duration_seconds": 2414,
-      "thumbnail_url": "https://i.ytimg.com/vi/f3bPqyVcwRo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "GBTFYfKVjpA",
-      "title": "Tiến Sĩ Hóa Học Xuyên Không Về Thời Phong Kiến | Tập 6-10 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-23T04:00:29Z",
-      "duration_seconds": 1289,
-      "thumbnail_url": "https://i.ytimg.com/vi/GBTFYfKVjpA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "jSAr45KauvE",
-      "title": "Bị Đày Ra Biên Cương, Ta Có Thể Sao Chép Thiên Phú | Tập 11-20 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-22T14:40:47Z",
-      "duration_seconds": 2474,
-      "thumbnail_url": "https://i.ytimg.com/vi/jSAr45KauvE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "snx-ylb0SJ4",
       "title": "Cô Con Gái Bá Đạo Trở Về │ Tập 1-2  │ Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -64048,20 +63558,6 @@
       "published_at": "2025-09-22T10:51:34Z",
       "duration_seconds": 827,
       "thumbnail_url": "https://i.ytimg.com/vi/snx-ylb0SJ4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "Q9uJfv92wOI",
-      "title": "Mới Xuyên Không Đã Bị Đày Ra Biên Ải, Ta Có Thể Sao Chép Thiên Phú | Tập 1-10 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-22T10:00:53Z",
-      "duration_seconds": 2318,
-      "thumbnail_url": "https://i.ytimg.com/vi/Q9uJfv92wOI/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -64083,90 +63579,6 @@
       ]
     },
     {
-      "id": "x3LH54aqwQ0",
-      "title": "Tiến Sĩ Hóa Học Xuyên Không Về Thời Phong Kiến | Tập 1-5 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-22T04:01:10Z",
-      "duration_seconds": 1586,
-      "thumbnail_url": "https://i.ytimg.com/vi/x3LH54aqwQ0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "NZjPcBmMy6I",
-      "title": "Xuyên Không Dị Giới Ta Có Hệ Thống Hoàn Trả | Tập 27, 28,29,30,31,32 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-21T07:30:50Z",
-      "duration_seconds": 1388,
-      "thumbnail_url": "https://i.ytimg.com/vi/NZjPcBmMy6I/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "fHKe-FB5iT4",
-      "title": "Hệ Thống Thất Đức, Kiếm Tu Chứng Đạo | Tập 1-10 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-21T04:00:59Z",
-      "duration_seconds": 3367,
-      "thumbnail_url": "https://i.ytimg.com/vi/fHKe-FB5iT4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "bmCDfovcIZo",
-      "title": "Xuyên Không Dị Giới Ta Có Hệ Thống Hoàn Trả | Tập 21,22,23,24,25,26 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-20T23:06:00Z",
-      "duration_seconds": 1602,
-      "thumbnail_url": "https://i.ytimg.com/vi/bmCDfovcIZo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "n47d3zY6QMk",
-      "title": "Xuyên Không Dị Giới Ta Có Hệ Thống Hoàn Trả | Tập 11-20 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-20T13:20:40Z",
-      "duration_seconds": 2542,
-      "thumbnail_url": "https://i.ytimg.com/vi/n47d3zY6QMk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "72rkLQr5cT8",
-      "title": "Phần 2 (FULL END) Xuyên Không Dị Giới, Ta Trở Thành Một Con Rùa | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-20T11:00:13Z",
-      "duration_seconds": 9552,
-      "thumbnail_url": "https://i.ytimg.com/vi/72rkLQr5cT8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "yNKNIc7LurQ",
       "title": "Cô gái che giấu thân phận để thử lòng ba mẹ, kết quả bị khinh thường  liền quay sang lấy CEO tỷ phú!",
       "channel": "drama4",
@@ -64178,62 +63590,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "dVGfYBtcOzI",
-      "title": "Hệ Thống Điểm Hóa Chúng Sinh - Tập 13 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-20T08:14:21Z",
-      "duration_seconds": 264,
-      "thumbnail_url": "https://i.ytimg.com/vi/dVGfYBtcOzI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "pj4hLLSeV5s",
-      "title": "Xuyên Không Dị Giới Ta Có Hệ Thống Hoàn Trả | Tập 1-10 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-20T04:01:05Z",
-      "duration_seconds": 2517,
-      "thumbnail_url": "https://i.ytimg.com/vi/pj4hLLSeV5s/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "xcP0vJcVc_I",
-      "title": "Xuyên Không Vào Tên Thợ Mộc Quèn, Ta Lấy Gỗ Nhập Đạo | Tập 18 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-19T13:51:32Z",
-      "duration_seconds": 416,
-      "thumbnail_url": "https://i.ytimg.com/vi/xcP0vJcVc_I/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "Tr7R6loclGM",
-      "title": "FULL Phần 1 (Tập1-120) Xuyên Không Dị Giới, Ta Trở Thành Một Con Rùa | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-19T11:01:02Z",
-      "duration_seconds": 26521,
-      "thumbnail_url": "https://i.ytimg.com/vi/Tr7R6loclGM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -64277,48 +63633,6 @@
       ]
     },
     {
-      "id": "U1D2mLI4qXo",
-      "title": "Tập 42: TA LÀ KIẾP NẠN THỨ 82 TÂY DU KÝ | taihalephidung",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-18T15:52:43Z",
-      "duration_seconds": 328,
-      "thumbnail_url": "https://i.ytimg.com/vi/U1D2mLI4qXo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "3lfZBv6Yo9Q",
-      "title": "Xuyên Vào Tên Thợ Mộc Quèn, Ta Lấy Gỗ Nhập Đạo | Tập 1-17 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-18T11:00:08Z",
-      "duration_seconds": 6925,
-      "thumbnail_url": "https://i.ytimg.com/vi/3lfZBv6Yo9Q/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "1l0f6MknkNQ",
-      "title": "Hệ Thống Điểm Hóa Chúng Sinh - Tập 1-12 | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-17T11:00:04Z",
-      "duration_seconds": 3505,
-      "thumbnail_url": "https://i.ytimg.com/vi/1l0f6MknkNQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "EKAALxTq59Q",
       "title": "Cô gái nhặt được tên ăn xin ở quán bar, ai ngờ anh là chủ tịch nghìn tỷ nguyện cưới cô đền ơn",
       "channel": "drama4",
@@ -64333,34 +63647,6 @@
       ]
     },
     {
-      "id": "lljnhQ_CnEM",
-      "title": "Phần 2 (Tập 1-4) Xuyên Qua Tà Linh Thế Giới, Ta Lấy Nhục Thân Trảm Yêu Tà | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-16T11:01:31Z",
-      "duration_seconds": 1384,
-      "thumbnail_url": "https://i.ytimg.com/vi/lljnhQ_CnEM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "UfXwBfgsBIY",
-      "title": "Full Phần 1(Tập 1-16) XUYÊN QUA TÀ LINH THẾ GIỚI, TA DÙNG NHỤC THÂN CHÉM YÊU TÀ | tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-15T11:00:51Z",
-      "duration_seconds": 5201,
-      "thumbnail_url": "https://i.ytimg.com/vi/UfXwBfgsBIY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "rdZ8v9m80_o",
       "title": "Cô gái đáng thương vô tình cứu được chàng trai lạ, Ai Ngờ Một Bước Trở Thành Vợ Tổng Tài Nghìn Tỷ",
       "channel": "drama4",
@@ -64371,20 +63657,6 @@
       "embeddable": true,
       "kind": "short",
       "categories": []
-    },
-    {
-      "id": "xkiqD53OTRE",
-      "title": "(Tập 1-41) TA LÀ KIẾP NẠN THỨ 82 TÂY DU KÝ | taihalephidung",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-14T04:01:15Z",
-      "duration_seconds": 11795,
-      "thumbnail_url": "https://i.ytimg.com/vi/xkiqD53OTRE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
     },
     {
       "id": "X8-4-Pz6LhI",
@@ -64411,34 +63683,6 @@
       "embeddable": true,
       "kind": "short",
       "categories": []
-    },
-    {
-      "id": "Mf9AAQHENXY",
-      "title": "Nữ Đạo Sĩ Xuống Núi - FULL END - tại hạ Lệ Phi Dũng",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-13T04:00:32Z",
-      "duration_seconds": 67588,
-      "thumbnail_url": "https://i.ytimg.com/vi/Mf9AAQHENXY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "x-tI1O5L2u8",
-      "title": "Tập 41: Ta Là Kiếp Nạn Thứ 82 Tây Du | tai ha Le Phi Dung",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-09-12T13:40:49Z",
-      "duration_seconds": 350,
-      "thumbnail_url": "https://i.ytimg.com/vi/x-tI1O5L2u8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
     },
     {
       "id": "3wsDdjhkClk",

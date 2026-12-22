@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T21:18:22Z",
+  "generated_at": "2026-12-22T02:52:31Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,133 @@
     }
   },
   "videos": [
+    {
+      "id": "pWQf8FItguE",
+      "title": "11 GIỜ THỎA MÃN | Võ Đế Quy Lai - Thiếu Chủ Bị Hủy Hôn Nào Ngờ Là Đại Đế Vô Địch Thiên Tài Tu Tiên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T02:01:50Z",
+      "duration_seconds": 38439,
+      "thumbnail_url": "https://i.ytimg.com/vi/pWQf8FItguE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "1Ei0m_7RiGU",
+      "title": "3,5 GIỜ | Hồng Mông Thần Tháp - Phế Phẩm Huyết Mạch Thôn Phệ Chư Thiên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T01:00:03Z",
+      "duration_seconds": 12846,
+      "thumbnail_url": "https://i.ytimg.com/vi/1Ei0m_7RiGU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Cqf1xBXQ6kE",
+      "title": "New Dawn Drop #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-22T00:35:56Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/Cqf1xBXQ6kE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "KA4LHXsTLZY",
+      "title": "Heartbeat Highway #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-22T00:35:35Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/KA4LHXsTLZY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "eKH-cOfjDeM",
+      "title": "Raise the Roof #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-22T00:35:25Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/eKH-cOfjDeM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "8FaKO-6uIuc",
+      "title": "Own the Night #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-22T00:35:20Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/8FaKO-6uIuc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "qizdUSzBM1M",
+      "title": "City Afterglow #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-22T00:33:09Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/qizdUSzBM1M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "1ID0usIFx4Y",
+      "title": "Open Sky #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-22T00:32:51Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/1ID0usIFx4Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "wOT1EV8Dmx8",
+      "title": "Neon Ascent — Original High-Energy EDM Album (6 Tracks)",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-22T00:32:44Z",
+      "duration_seconds": 1066,
+      "thumbnail_url": "https://i.ytimg.com/vi/wOT1EV8Dmx8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music",
+        "edm"
+      ]
+    },
     {
       "id": "VttuL1wbVKg",
       "title": "Suami Pulang Cari Ikan, Lihat Istri Ditindas Preman, Murka dan Langsung Habisi Semua!",
@@ -3744,20 +3871,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "6y3yknRILNA",
-      "title": "Phần 41 | BẢN ĐẸP | Tro Tàn Cửu Châu - Chiến Thần Thương Lộ",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-13T08:30:07Z",
-      "duration_seconds": 8961,
-      "thumbnail_url": "https://i.ytimg.com/vi/6y3yknRILNA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {

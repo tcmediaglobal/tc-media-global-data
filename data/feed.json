@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T02:52:31Z",
+  "generated_at": "2026-12-22T09:54:08Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,244 @@
     }
   },
   "videos": [
+    {
+      "id": "x-vCMxpdHhE",
+      "title": "5 GIỜ | Võ Đạo Vô Song - Hệ Thống Thần Cấp Tu Luyện - Từ Phế Vật Thành Bất Khả Chiến Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T09:38:17Z",
+      "duration_seconds": 17300,
+      "thumbnail_url": "https://i.ytimg.com/vi/x-vCMxpdHhE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "nAgA2onKgtA",
+      "title": "6 GIỜ | Phàm Nhân Ngũ Linh Căn - 1 Linh Thạch Đổi 1 Năm Tu vi - Ta Âm Thầm Bước Lên Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T08:37:18Z",
+      "duration_seconds": 21484,
+      "thumbnail_url": "https://i.ytimg.com/vi/nAgA2onKgtA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ptM9msBCFlg",
+      "title": "Pengemis Dapat Rumah Reyot & Tanah Tandus, Ternyata Aktifkan Sistem Paham Bahasa Hewan, Jadi Kaya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-22T08:35:01Z",
+      "duration_seconds": 4035,
+      "thumbnail_url": "https://i.ytimg.com/vi/ptM9msBCFlg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "S_ArH_63ISs",
+      "title": "Dewa Perang Dengar Istri Dan Anak Diancam Preman, Pulang Naik Anjing Dewa, Hajar Semua Balas Dendam",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-22T08:00:17Z",
+      "duration_seconds": 5990,
+      "thumbnail_url": "https://i.ytimg.com/vi/S_ArH_63ISs/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "TxuyxqnCLzg",
+      "title": "PHẦN 6 | Thái Tử Nằm Ngang Điểm Danh 5 Năm - Ai Cũng Nghĩ Phế Vật Nào Ngờ Đã Vô Địch Từ Rất Lâu",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T07:35:24Z",
+      "duration_seconds": 9414,
+      "thumbnail_url": "https://i.ytimg.com/vi/TxuyxqnCLzg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Ciss16Ngysg",
+      "title": "P1-2 | 5,5 GIỜ | Lão Tổ Trên Cả Đại Đế 10 Vạn Năm Trở Về - Cứ Mỗi Giây Tăng Gấp 10 Lần Tu Vi",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T06:30:36Z",
+      "duration_seconds": 18861,
+      "thumbnail_url": "https://i.ytimg.com/vi/Ciss16Ngysg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "K1UeoSEl_nM",
+      "title": "Kurir Wanita Biayai Pacar 3 Tahun, Dikhianati, Ternyata Putri Miliarder, Balas Dendam dengan Tenang",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-22T06:01:36Z",
+      "duration_seconds": 5951,
+      "thumbnail_url": "https://i.ytimg.com/vi/K1UeoSEl_nM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "YpLx4i8OBp4",
+      "title": "4 Miliarder Pulang Cari Putri Hilang 15 Tahun, Suaminya Usir Dia Jadi Pengemis, Begini Akhirnya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-22T06:00:22Z",
+      "duration_seconds": 6077,
+      "thumbnail_url": "https://i.ytimg.com/vi/YpLx4i8OBp4/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "DmIrZWWBqu8",
+      "title": "Pengemis Obati Miliarder Wanita Sakit Tak Tersembuhkan, Tabib Dewa Menyamar, Dilamar Demi Balas Budi",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-22T05:00:02Z",
+      "duration_seconds": 6203,
+      "thumbnail_url": "https://i.ytimg.com/vi/DmIrZWWBqu8/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "hVs1zrH7gvQ",
+      "title": "3 GIỜ | Thiếu Chủ Phế Vật - Hệ Thống Tiến Hóa Vạn Cổ Tiên Đô - Tu Tiên Từ Thành Trì Đổ Nát",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T04:02:43Z",
+      "duration_seconds": 10199,
+      "thumbnail_url": "https://i.ytimg.com/vi/hVs1zrH7gvQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "mdx83eXIKww",
+      "title": "Istri Bawa Selingkuhan, Hina Paksa Suami Miskin Cerai, Ternyata Mata Sakti Buru Antik Jadi Miliarder",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-22T04:00:14Z",
+      "duration_seconds": 4728,
+      "thumbnail_url": "https://i.ytimg.com/vi/mdx83eXIKww/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "8wViVJ_f49M",
+      "title": "Dewa Perang Komando Menyamar Jadi Pengawal CEO Wanita, Diancam Preman, Bongkar Identitas Hajar Semua",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-22T04:00:01Z",
+      "duration_seconds": 6711,
+      "thumbnail_url": "https://i.ytimg.com/vi/8wViVJ_f49M/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "bVD2cBsNj0E",
+      "title": "4,5 GIỜ | Phế Vật Thức Tỉnh Cấp F - Nào Ngờ Lại Là SSS+ Dị Hóa Vô Hạn - Tiến Hóa Thành Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T03:35:08Z",
+      "duration_seconds": 15042,
+      "thumbnail_url": "https://i.ytimg.com/vi/bVD2cBsNj0E/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "HoXCdgbq8R4",
+      "title": "Cô gái quê thức trắng đêm cứu CEO bị trúng thuốc, nào ngờ anh muốn cưới cô để trả ơn!",
+      "channel": "drama",
+      "channel_title": "Nắng Ngọt Drama",
+      "published_at": "2026-12-22T03:30:14Z",
+      "duration_seconds": 6817,
+      "thumbnail_url": "https://i.ytimg.com/vi/HoXCdgbq8R4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "3DmcOC6pusw",
+      "title": "4,5 GIỜ | Đội Xe Tận Thế - Hệ Thống Dung Hợp Thần Thoại - Từ Xe 3 Gác Đến Chiến Xa Cùng Thần Khí",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T03:07:07Z",
+      "duration_seconds": 16401,
+      "thumbnail_url": "https://i.ytimg.com/vi/3DmcOC6pusw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "-dUyQFl1fpA",
+      "title": "CEO Mengira Dirinya Mandul, Ternyata Usai 1 Malam Bersama Pembantu Miskin, Gadis Itu Hamil Kembar 3",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-22T03:00:06Z",
+      "duration_seconds": 5432,
+      "thumbnail_url": "https://i.ytimg.com/vi/-dUyQFl1fpA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "3uQ1ajbITVE",
+      "title": "Dewa Perang Turun Pesawat, Dikepung Pasukan Bersenjata Yang Mau Membunuhnya, Hajar Semua Sendiri",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-22T03:00:05Z",
+      "duration_seconds": 5441,
+      "thumbnail_url": "https://i.ytimg.com/vi/3uQ1ajbITVE/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "pWQf8FItguE",
       "title": "11 GIỜ THỎA MÃN | Võ Đế Quy Lai - Thiếu Chủ Bị Hủy Hôn Nào Ngờ Là Đại Đế Vô Địch Thiên Tài Tu Tiên",
@@ -4515,20 +4753,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "jpE5HtiZd5o",
-      "title": "Miliarder Tua Diancam Preman, Ditolong Pengemis Dewa Perang, Putri CEO Dinikahkan Demi Balas Budi",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-11T04:00:29Z",
-      "duration_seconds": 5733,
-      "thumbnail_url": "https://i.ytimg.com/vi/jpE5HtiZd5o/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -10241,20 +10465,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "h4CJnvqKNHI",
-      "title": "4 Kakak Miliarder Pura-Pura Miskin Cari Adik Hilang, Ternyata Sang Adik Tetap Menyayangi Mereka",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-24T04:00:34Z",
-      "duration_seconds": 6049,
-      "thumbnail_url": "https://i.ytimg.com/vi/h4CJnvqKNHI/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {

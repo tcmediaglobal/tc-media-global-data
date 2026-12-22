@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-22T17:25:59Z",
+  "last_success_at": "2026-12-22T22:28:37Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "video_counts": {
     "music": 237,
     "edm": 41,
     "shorts": 385,
-    "cartoon": 1977,
+    "cartoon": 1978,
     "drama": 2392,
     "music_shorts": 385,
     "music_long": 41,
-    "movies": 1977
+    "movies": 1978
   },
   "source_counts": {
     "music": 622,
-    "movies": 311,
+    "movies": 312,
     "movies2": 173,
     "movies3": 42,
     "movies4": 57,
@@ -37,7 +37,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 311,
+      "video_count": 312,
       "sync_status": "ok",
       "error": ""
     },
@@ -63,7 +63,7 @@
       "handle": "@linhsanvietsub.official",
       "video_count": 159,
       "sync_status": "error",
-      "error": "YouTube API playlistItems returned HTTP 404: playlistNotFound"
+      "error": "Could not resolve YouTube handle: @linhsanvietsub.official"
     },
     "movies6": {
       "handle": "@daudau.vietsub",

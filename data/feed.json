@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T09:44:08Z",
+  "generated_at": "2026-12-23T16:53:36Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,104 @@
     }
   },
   "videos": [
+    {
+      "id": "BHr27eWwJ9k",
+      "title": "3 GIỜ | Mỗi Năm Tăng 1 Cảnh Giới - Tam Hoàng Tử Phế Vật Âm Thầm Thành Đại Đế Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-23T12:26:12Z",
+      "duration_seconds": 10831,
+      "thumbnail_url": "https://i.ytimg.com/vi/BHr27eWwJ9k/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "tXfji2iLgfg",
+      "title": "Satpam Pakai Uang Obat Ibu demi Pacar, Dibuang, Ternyata Terlahir Jadi Miliarder, Pacar Menyesal",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-23T11:30:27Z",
+      "duration_seconds": 5120,
+      "thumbnail_url": "https://i.ytimg.com/vi/tXfji2iLgfg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "xyVnJYEwAz8",
+      "title": "P1-2 | 9 GIỜ THỎA MÃN | Khởi Đầu Đế Vương - Lục Hoàng Tử Phế Vật Âm Thầm Tu Thành Bất Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-23T11:25:49Z",
+      "duration_seconds": 31819,
+      "thumbnail_url": "https://i.ytimg.com/vi/xyVnJYEwAz8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "sGSjoQvUrDo",
+      "title": "Tabib Dewa Pulang Cari Istri, Tolong Miliarder Tua Sekarat Di Bandara, Dinikahkan Dengan Putri CEO",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-23T11:00:38Z",
+      "duration_seconds": 6243,
+      "thumbnail_url": "https://i.ytimg.com/vi/sGSjoQvUrDo/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "vttUgMoM4yI",
+      "title": "PHẦN 6 - TẬP 12 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-23T10:31:42Z",
+      "duration_seconds": 2018,
+      "thumbnail_url": "https://i.ytimg.com/vi/vttUgMoM4yI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "zAXro2Sm5CY",
+      "title": "Mẹ chồng thấy con trai bắt nạt con dâu,không chịu nổi nữa, liền hợp sức với con dâu đuổi họ khỏi nhà",
+      "channel": "drama4",
+      "channel_title": "Câu Chuyện Tình Yêu",
+      "published_at": "2026-12-23T10:00:25Z",
+      "duration_seconds": 8059,
+      "thumbnail_url": "https://i.ytimg.com/vi/zAXro2Sm5CY/sddefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "OO1PyfmX4ME",
+      "title": "Pengemis Selamatkan Miliarder Dan Putrinya Diburu Preman, Ternyata Dewa Perang Dijodohkan Dengan CEO",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-23T10:00:23Z",
+      "duration_seconds": 6159,
+      "thumbnail_url": "https://i.ytimg.com/vi/OO1PyfmX4ME/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "6rrFAtTgC_s",
       "title": "P1-2 | 6,5 GIỜ | Khởi Đầu Đã Bất Tử - Phàm Nhân Không Linh Căn Kích Hoạt Hệ Thống Tu Thành Bất Bại",
@@ -4848,20 +4946,6 @@
       "duration_seconds": 5760,
       "thumbnail_url": "https://i.ytimg.com/vi/Yf9vCzmU9MQ/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "UKAYHH3uoiE",
-      "title": "Satpam Miskin Nekat Selamatkan CEO Wanita, Dia Rela Semalaman Bersamanya Demi Menawar Racun",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-12T03:00:03Z",
-      "duration_seconds": 5066,
-      "thumbnail_url": "https://i.ytimg.com/vi/UKAYHH3uoiE/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -47904,18 +47988,6 @@
       "categories": [
         "drama"
       ]
-    },
-    {
-      "id": "FbdDpWOYjPk",
-      "title": "Dewa Perang Pulang Dari Pasar Melihat Kakak Ipar Dibully Preman, Langsung Menghabisi Mereka Semua",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-08-23T06:00:03Z",
-      "duration_seconds": 109,
-      "thumbnail_url": "https://i.ytimg.com/vi/FbdDpWOYjPk/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "short",
-      "categories": []
     },
     {
       "id": "DekgsDrtinE",

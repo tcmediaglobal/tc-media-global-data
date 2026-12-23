@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T16:53:36Z",
+  "generated_at": "2026-12-23T21:50:48Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -27820,20 +27820,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "QWbiUoHwWLw",
-      "title": "Full Version l Trúc Mã Lạnh Lùng Với Cả Thế Giới, Lại Cúi Đầu Chiều Chuộng Mình Tôi l Sora Dub",
-      "channel": "drama2",
-      "channel_title": "Sora Dub",
-      "published_at": "2026-10-16T08:52:15Z",
-      "duration_seconds": 2581,
-      "thumbnail_url": "https://i.ytimg.com/vi/QWbiUoHwWLw/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {

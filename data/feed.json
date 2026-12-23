@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T02:56:41Z",
+  "generated_at": "2026-12-23T09:44:08Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,244 @@
     }
   },
   "videos": [
+    {
+      "id": "6rrFAtTgC_s",
+      "title": "P1-2 | 6,5 GIỜ | Khởi Đầu Đã Bất Tử - Phàm Nhân Không Linh Căn Kích Hoạt Hệ Thống Tu Thành Bất Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-23T09:35:20Z",
+      "duration_seconds": 22945,
+      "thumbnail_url": "https://i.ytimg.com/vi/6rrFAtTgC_s/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "vQDk1p0d8k4",
+      "title": "Pengemis Diserang Monster, Ternyata Aktifkan Sistem Dewa, Kultivasi 100x Lebih Cepat, Kalahkan Semua",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-23T09:31:06Z",
+      "duration_seconds": 5253,
+      "thumbnail_url": "https://i.ytimg.com/vi/vQDk1p0d8k4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "OXMrLlB8ju0",
+      "title": "3 GIỜ | Bách Tuế Tạp Dịch - Sắp Cạn Thọ Nguyên Kích Hoạt Hệ Thống Tăng Gấp 80 Lần Tốc Độ Tu Luyện",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-23T08:35:12Z",
+      "duration_seconds": 10879,
+      "thumbnail_url": "https://i.ytimg.com/vi/OXMrLlB8ju0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "zOKaCnos2hk",
+      "title": "3 Anak Pintar Pulang Bersama Ibu Cari Ayah, Diam-diam Cabut Rambut Miliarder, Tes DNA Ternyata Ayah",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-23T08:31:36Z",
+      "duration_seconds": 5298,
+      "thumbnail_url": "https://i.ytimg.com/vi/zOKaCnos2hk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "hgCfM7flXlo",
+      "title": "Kurir Miskin Bersujud Di Gunung 3 Hari 3 Malam Minta Bantuan Tetua, Dapat Sistem Pengubah Nasib",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-23T08:00:32Z",
+      "duration_seconds": 7212,
+      "thumbnail_url": "https://i.ytimg.com/vi/hgCfM7flXlo/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "_pR0-FtSoiw",
+      "title": "6 GIỜ | Xuyên Thời Không - Từ Kẻ Phế Vật Ta Thành Hoàng Đế Xây Lên Đế Chế Hùng Mạnh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-23T07:33:36Z",
+      "duration_seconds": 21627,
+      "thumbnail_url": "https://i.ytimg.com/vi/_pR0-FtSoiw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "1BD7JEcDhKk",
+      "title": "CEO Berkursi Roda Nyaris Ditabrak Truk, Dewa Perang Penyelamatnya Ternyata Calon Suaminya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-23T07:10:04Z",
+      "duration_seconds": 4674,
+      "thumbnail_url": "https://i.ytimg.com/vi/1BD7JEcDhKk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "JWY6TGoZEW0",
+      "title": "P1-4 | 31 GIỜ THỎA MÃN | Tạp Dịch Ngũ Linh Căn - Thần Bí Châu Âm Thầm Tu Luyện Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-23T06:30:28Z",
+      "duration_seconds": 110620,
+      "thumbnail_url": "https://i.ytimg.com/vi/JWY6TGoZEW0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "hFGt1qhvP1U",
+      "title": "CEO Wanita Dobrak Pintu Saat Nikah, Suami Ketahuan Seranjang Dengan Adik Angkatnya, Begini Akhirnya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-23T06:00:24Z",
+      "duration_seconds": 5327,
+      "thumbnail_url": "https://i.ytimg.com/vi/hFGt1qhvP1U/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "fyFPIeDrg3A",
+      "title": "Istri Jual Ikan Nafkahi Suami 30 Thn, Diusir demi Selingkuhan, Ternyata Terlahir Lagi & Balas Dendam",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-23T05:05:24Z",
+      "duration_seconds": 5046,
+      "thumbnail_url": "https://i.ytimg.com/vi/fyFPIeDrg3A/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "GjvjBcoOFZ4",
+      "title": "Pria Miskin Gali Tanah Buat WC, Tak Disangka Temukan Koin Rongsok, Dijual Miliaran, Nasib Berubah",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-23T05:00:12Z",
+      "duration_seconds": 6772,
+      "thumbnail_url": "https://i.ytimg.com/vi/GjvjBcoOFZ4/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "4suf_lMJYjM",
+      "title": "3 GIỜ | Thiếu Chủ Tộc Suy Tàn - Hệ Thống Ký Danh Mạnh Nhất - Ta Triệu Hồi Cường Giả Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-23T04:16:15Z",
+      "duration_seconds": 10104,
+      "thumbnail_url": "https://i.ytimg.com/vi/4suf_lMJYjM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "XrlBuun015U",
+      "title": "Dewa Perang Turun Gunung Cari Istri, Selamatkan CEO Wanita Dihina Preman, Dia Melamar Balas Budi",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-23T04:00:35Z",
+      "duration_seconds": 2663,
+      "thumbnail_url": "https://i.ytimg.com/vi/XrlBuun015U/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "e66id8bYfYM",
+      "title": "Miliarder Wanita Pulang Pura Miskin Uji Keluarga, Ternyata Jadi Staf Rendah & Dihina Anak Angkat",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-23T04:00:06Z",
+      "duration_seconds": 3666,
+      "thumbnail_url": "https://i.ytimg.com/vi/e66id8bYfYM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "O-nvlFV5fWw",
+      "title": "8 GIỜ THỎA MÃN | Thiếu Chủ Tứ Linh Căn Chỉ Muốn An Nhàn - Hệ Thống Điểm Danh Chí Tôn Bắt Ta Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-23T03:28:45Z",
+      "duration_seconds": 28044,
+      "thumbnail_url": "https://i.ytimg.com/vi/O-nvlFV5fWw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "oU-74ZIpEcM",
+      "title": "Penjual Nasi Murah Dihina Mantan Istri, Ternyata Sistem Dewa Masak, 1 Menu Selamatkan Miliarder",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-23T03:00:30Z",
+      "duration_seconds": 3818,
+      "thumbnail_url": "https://i.ytimg.com/vi/oU-74ZIpEcM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "FmlB0ZNmka8",
+      "title": "Pengemis Pinggir Jalan Pertaruhkan Nyawa Selamatkan CEO Wanita Dari Preman, Ternyata Dia Mau Nikah",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-23T03:00:18Z",
+      "duration_seconds": 8186,
+      "thumbnail_url": "https://i.ytimg.com/vi/FmlB0ZNmka8/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "pTDMWBuCKCU",
       "title": "Xuyên Làm Lão Tổ Sắp Cạn Thọ Nguyên - Hệ Thống Chí Tôn Vô Địch - Ta Tăng Tu Vi Theo Cấp Số Mũ",
@@ -2194,20 +2432,6 @@
       ]
     },
     {
-      "id": "bsxbrtfIgUA",
-      "title": "6,5 GIỜ | Mệnh Thiên Thư - Chưởng Môn Nghèo Thu Đệ Tử Phế Vật - Nào Ngờ Toàn Là Thiên Kiêu",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-18T11:36:54Z",
-      "duration_seconds": 22288,
-      "thumbnail_url": "https://i.ytimg.com/vi/bsxbrtfIgUA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "MgscOKWwenE",
       "title": "Suami Miskin Pergoki Istri Selingkuh Malam Pengantin, Ternyata Dewa Perang Rahasia, Murka & Membalas",
       "channel": "drama5",
@@ -2327,20 +2551,6 @@
       "published_at": "2026-12-18T07:28:42Z",
       "duration_seconds": 28727,
       "thumbnail_url": "https://i.ytimg.com/vi/LcngPt2OY9Y/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "zpExFjp5WGo",
-      "title": "4 GIỜ | Đại Đế Bị Nhập Vai Thành Tân Thủ - Hệ Thống Cường Hóa Vô Hạn Khởi Đầu Từ Thanh Kiếm Gỗ",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-18T06:30:08Z",
-      "duration_seconds": 13322,
-      "thumbnail_url": "https://i.ytimg.com/vi/zpExFjp5WGo/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -3524,20 +3734,6 @@
       ]
     },
     {
-      "id": "FkC4eifReOw",
-      "title": "Raja Naga Menyamar Jual Ikan Di Pasar, Preman Rusak Lapak Minta Uang, Ia Murka Hajar Mereka Semua",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-16T03:00:06Z",
-      "duration_seconds": 7261,
-      "thumbnail_url": "https://i.ytimg.com/vi/FkC4eifReOw/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "pu3doRjwpRU",
       "title": "Bocah Ajak Ayah ke Hutan, Selamatkan 2 Hewan Terluka, Ternyata Penjaga Harta Karun, Sekeluarga Kaya",
       "channel": "drama5",
@@ -3664,20 +3860,6 @@
       ]
     },
     {
-      "id": "W8xZJbkuuXE",
-      "title": "3 GIỜ | Linh Dược Tiên Đồ - Tạp Dịch Ngũ Linh Căn Trở Thành Thiên Tài Luyện Đan",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-15T09:23:56Z",
-      "duration_seconds": 9891,
-      "thumbnail_url": "https://i.ytimg.com/vi/W8xZJbkuuXE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "uEoBYcmL6-I",
       "title": "Phần 1-3 | 11,5 GIỜ | Nữ Đế Trọng Sinh Bái Sư Tôn Phế Vật, Ai Ngờ Hắn Là Cường Giả Vô Địch Vạn Giới!",
       "channel": "movies",
@@ -3699,20 +3881,6 @@
       "published_at": "2026-12-15T07:33:15Z",
       "duration_seconds": 18577,
       "thumbnail_url": "https://i.ytimg.com/vi/Kk-X2gtBu6o/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "kaVL0sgWAYQ",
-      "title": "5 GIỜ | Xuyên Làm Thiếu Gia Phế Vật - Hệ Thống Kích Hoạt Thần Lực - Dùng Sức Mạnh Định Càn Khôn",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-15T06:30:35Z",
-      "duration_seconds": 17623,
-      "thumbnail_url": "https://i.ytimg.com/vi/kaVL0sgWAYQ/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -4571,20 +4739,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "2T9Z1VPRtek",
-      "title": "PHẦN 4 | Thiếu Gia Nhà Võ Tướng Phá Gia Chi Tử - Dùng Tài Năng Thay Đổi Vận Mệnh Quốc Gia",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-12T09:40:00Z",
-      "duration_seconds": 9081,
-      "thumbnail_url": "https://i.ytimg.com/vi/2T9Z1VPRtek/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -6220,20 +6374,6 @@
       "duration_seconds": 5555,
       "thumbnail_url": "https://i.ytimg.com/vi/AVyYkAY1eW4/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "waPgrv_6Tcs",
-      "title": "Dewi perang turun gunung, menyelamatkan CEO di kursi roda—tak disangka ia ingin menikahinya",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-08T10:00:40Z",
-      "duration_seconds": 6825,
-      "thumbnail_url": "https://i.ytimg.com/vi/waPgrv_6Tcs/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -7976,20 +8116,6 @@
       ]
     },
     {
-      "id": "6MO4TZIl_ow",
-      "title": "Mantan Dewa Perang Jualan Cakwe di Pinggir Jalan, Sekali Pukul Geng Pemalak Tumbang",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-03T04:00:28Z",
-      "duration_seconds": 5536,
-      "thumbnail_url": "https://i.ytimg.com/vi/6MO4TZIl_ow/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "TOlAM-E-Iic",
       "title": "Ngự Quỷ Sinh Tồn Đánh Đổi Tuổi Thọ Để Bảo Toàn Mạng Sống Ở Thế Giới Linh Dị | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -8771,20 +8897,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "VGAgETbmL4E",
-      "title": "Phần 7 | Từ Ngư Dân Phế Vật, Ta Kích Hoạt Hệ Thống Võ Thần Suy Diễn Bí Kíp Võ Thuật Thành Cao Thủ",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-30T09:28:34Z",
-      "duration_seconds": 12812,
-      "thumbnail_url": "https://i.ytimg.com/vi/VGAgETbmL4E/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -10563,20 +10675,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "XpL_TIf5Eho",
-      "title": "Pengemis Turun Gunung Cari Istri, Selamatkan Miliarder Sekarat, Dihadiahi Putri CEO Sebagai Istri",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-24T11:00:08Z",
-      "duration_seconds": 5506,
-      "thumbnail_url": "https://i.ytimg.com/vi/XpL_TIf5Eho/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -15592,20 +15690,6 @@
       ]
     },
     {
-      "id": "obqZH8VjoFk",
-      "title": "9 GIỜ THỎA MÃN | Lục Hoàng Tử Ẩn Mình 10 Năm - Hắn Không Còn Giấu Diếm Tài Năng Và Sức Mạnh",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-11T02:02:48Z",
-      "duration_seconds": 32497,
-      "thumbnail_url": "https://i.ytimg.com/vi/obqZH8VjoFk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "qOFI6UngJ54",
       "title": "Full Version 1 l Biết Mình Là Nữ Phụ Độc Ác, Tôi Quyết Cứu Vị Tổng Tài Đoản Mệnh l Sora Dub",
       "channel": "drama2",
@@ -15788,20 +15872,6 @@
       ]
     },
     {
-      "id": "h-skl57PUkI",
-      "title": "4 GIỜ | Hồ Lô Luyện Phế Đan - Tạp Dịch Bát Linh Căn Âm Thầm Tu Thành Đại Năng Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-10T07:32:55Z",
-      "duration_seconds": 13459,
-      "thumbnail_url": "https://i.ytimg.com/vi/h-skl57PUkI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "Mnyx6Qz4cOI",
       "title": "13 GIỜ THỎA MÃN | Xuyên Làm Thái Tử Phế Truất - Bộ Lộ Tài Năng Khiến Kinh Thành Trấn Động",
       "channel": "movies",
@@ -15911,20 +15981,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "X6a2Mh4_DRs",
-      "title": "Dewa Perang Pensiun Murka Saat Putrinya Dihina Sekelompok Preman, Ia Kembali Dan Menghabisi Mereka",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-10T03:00:08Z",
-      "duration_seconds": 5232,
-      "thumbnail_url": "https://i.ytimg.com/vi/X6a2Mh4_DRs/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -17168,20 +17224,6 @@
       "duration_seconds": 6791,
       "thumbnail_url": "https://i.ytimg.com/vi/R7XcngqaerY/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "_oRK5mpaQdI",
-      "title": "Dewa Perang Turun Gunung, Melihat CEO Wanita Dicegat Dan Diancam Preman, Langsung Menyelamatkannya",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-07T03:00:25Z",
-      "duration_seconds": 6279,
-      "thumbnail_url": "https://i.ytimg.com/vi/_oRK5mpaQdI/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -23406,20 +23448,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "9ryz6V1GeOM",
-      "title": "Phần 1-3 | 32 Giờ Thỏa Mãn | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo (RẤT ĐÁNG XEM)",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-10-25T08:49:18Z",
-      "duration_seconds": 115343,
-      "thumbnail_url": "https://i.ytimg.com/vi/9ryz6V1GeOM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -33727,20 +33755,6 @@
       ]
     },
     {
-      "id": "d-REL3E6ns8",
-      "title": "Phần 7 | Phế Vật Ngũ Hành Tạp Linh Căn, Ta Có Thần Thụ Luyện Phế Dược Thành Bảo Đan",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-10-02T04:34:23Z",
-      "duration_seconds": 15064,
-      "thumbnail_url": "https://i.ytimg.com/vi/d-REL3E6ns8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "bbocFgS6sgs",
       "title": "Mỗi Lần Thu Một Đồ Đệ, Ta Lại Tăng Một Vạn Tầng Luyện Khí (FULL TẬP 1-229)",
       "channel": "movies7",
@@ -38450,20 +38464,6 @@
       ]
     },
     {
-      "id": "-iSAoOGAuYE",
-      "title": "Phần 1-4 | 7 Giờ Thỏa Mãn | Tạp Dịch Ngũ Linh Căn, Ta Có Bình Thần Kỳ Biến Phế Đan Thành Bảo Đan",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-09-19T01:12:51Z",
-      "duration_seconds": 25430,
-      "thumbnail_url": "https://i.ytimg.com/vi/-iSAoOGAuYE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "4362GRlbGiM",
       "title": "Warm Grain Reverie — Lo-fi Dream (Original AI Music)",
       "channel": "music",
@@ -38923,20 +38923,6 @@
       "kind": "short",
       "categories": [
         "shorts"
-      ]
-    },
-    {
-      "id": "V9eByfC2sZU",
-      "title": "Phần 1-5 | 10,5 GIỜ | Chàng Rể Bị Coi Thường Khi Vợ Lên Ngôi Nữ Đế, Nào Ngờ Ta Đã Bất Bại Từ Lâu",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-09-18T02:04:50Z",
-      "duration_seconds": 37839,
-      "thumbnail_url": "https://i.ytimg.com/vi/V9eByfC2sZU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {

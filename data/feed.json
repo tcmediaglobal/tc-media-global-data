@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T09:25:54Z",
+  "generated_at": "2026-12-24T16:51:48Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,146 @@
     }
   },
   "videos": [
+    {
+      "id": "iSwPpDuLOTU",
+      "title": "Sopir Taksi Diejek Mau Selamatkan Miliarder Wafat 7 Hari,Ternyata Buka Gerbang Alam Baka,Panggil Roh",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-24T13:00:36Z",
+      "duration_seconds": 5483,
+      "thumbnail_url": "https://i.ytimg.com/vi/iSwPpDuLOTU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "sRV3uLJITc0",
+      "title": "Petani Petik Lingzhi di Gunung,Dirampok Nyaris Tewas,Ternyata Punya Kuasa Dewa Cari Harta Ubah Nasib",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-24T12:00:16Z",
+      "duration_seconds": 6627,
+      "thumbnail_url": "https://i.ytimg.com/vi/sRV3uLJITc0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "TLxeU1JLgTE",
+      "title": "6,5 GIỜ | Dược Sư Phế Linh Căn - Hệ Thống Bách Bội Hoàn Trả - Một Bước Tu Thành Đại Đế Bất Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-24T11:30:26Z",
+      "duration_seconds": 22292,
+      "thumbnail_url": "https://i.ytimg.com/vi/TLxeU1JLgTE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "-f8kEAXQ3Es",
+      "title": "Bos Mafia Wanita Dijebak Ayah Dipenjara 10 Tahun, Kembali Ke Dunia Mafia Balas Dendam Rebut Anaknya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-24T11:00:19Z",
+      "duration_seconds": 5942,
+      "thumbnail_url": "https://i.ytimg.com/vi/-f8kEAXQ3Es/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "LADrWIidbV0",
+      "title": "Harimau Putih Kecil Selamatkan Gadis yang Diburu Siluman, Ternyata Dewa Agung Penguasa 9 Wilayah",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-24T11:00:16Z",
+      "duration_seconds": 5615,
+      "thumbnail_url": "https://i.ytimg.com/vi/LADrWIidbV0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "rt9c0zIou6I",
+      "title": "PHẦN 6 - TẬP 13 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-24T10:27:51Z",
+      "duration_seconds": 2036,
+      "thumbnail_url": "https://i.ytimg.com/vi/rt9c0zIou6I/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "UnlaZLxSaog",
+      "title": "CEO Mandul Kira Gadis Miskin Bawa 2 Anak untuk Menipunya, Ternyata Anak Sendiri! Langsung Dinikahi!",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-24T10:15:09Z",
+      "duration_seconds": 5309,
+      "thumbnail_url": "https://i.ytimg.com/vi/UnlaZLxSaog/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "oM6G3bhiexU",
+      "title": "Dewa Perang Pensiun Pulang Kampung, Selamatkan CEO Wanita Dikejar Preman, Dilamar Demi Balas Budi",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-24T10:00:07Z",
+      "duration_seconds": 7705,
+      "thumbnail_url": "https://i.ytimg.com/vi/oM6G3bhiexU/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "-ojhxYSMu7s",
+      "title": "Istri Pulang dari Pasar, Suami Peluk Gundik di Kasur,Diusir, Ternyata Aktifkan Sistem Ikan Jadi Kaya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-24T09:40:16Z",
+      "duration_seconds": 5121,
+      "thumbnail_url": "https://i.ytimg.com/vi/-ojhxYSMu7s/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Oxn09cxR31o",
+      "title": "8,5 GIỜ | Thanh Đế Thiên Kinh - Đệ Tử Phế Linh Căn Âm Thầm Bước Trở Lại Con Đường Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-24T09:33:22Z",
+      "duration_seconds": 29465,
+      "thumbnail_url": "https://i.ytimg.com/vi/Oxn09cxR31o/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "V4mbNvXwPG4",
       "title": "7,5 GIỜ | Tề Thiên - Nhất Kiếm Trảm Thiên Ma - Thiếu Chủ Tộc Suy Tàn Kích Hoạt Truyền Thừa Tiên Đế",
@@ -9443,20 +9583,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "xPEw0yLsCdY",
-      "title": "Dewa Perang Menyamar Jadi Pengemis Ke Pasar, Lihat Dewi Perang Diburu Monster, Hajar Semua Demi Dia",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-29T05:00:18Z",
-      "duration_seconds": 5013,
-      "thumbnail_url": "https://i.ytimg.com/vi/xPEw0yLsCdY/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {

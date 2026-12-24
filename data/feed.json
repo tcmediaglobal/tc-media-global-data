@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T02:17:06Z",
+  "generated_at": "2026-12-24T09:25:54Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,174 @@
     }
   },
   "videos": [
+    {
+      "id": "V4mbNvXwPG4",
+      "title": "7,5 GIỜ | Tề Thiên - Nhất Kiếm Trảm Thiên Ma - Thiếu Chủ Tộc Suy Tàn Kích Hoạt Truyền Thừa Tiên Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-24T08:30:34Z",
+      "duration_seconds": 27288,
+      "thumbnail_url": "https://i.ytimg.com/vi/V4mbNvXwPG4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "d1Iy6XRCl1k",
+      "title": "Dewi Perang Turun Gunung Cari Suami, Selamatkan Pria Buruan, Ternyata CEO Yang Ingin Menikahinya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-24T08:00:32Z",
+      "duration_seconds": 5199,
+      "thumbnail_url": "https://i.ytimg.com/vi/d1Iy6XRCl1k/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "5lkOcDRD0wk",
+      "title": "15,5 GIỜ THỎA MÃN | Huyết Mạch Thần Cấp - Đệ Tử Hợp Hoan Tông Kích Hoạt Huyết Mạch Thành Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-24T07:30:15Z",
+      "duration_seconds": 55682,
+      "thumbnail_url": "https://i.ytimg.com/vi/5lkOcDRD0wk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "O0hsS8ZBCL0",
+      "title": "3,5 GIỜ | Vạn Tiên Thần Đế - Hành Trình Của Tạp Dịch Không Linh Căn Đến Đứng Đầu Tiên Giới",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-24T06:30:25Z",
+      "duration_seconds": 12436,
+      "thumbnail_url": "https://i.ytimg.com/vi/O0hsS8ZBCL0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5OxA8QeNnJU",
+      "title": "Keluarga Miliarder Manjakan Anak Angkat Hingga Putra Kandung Tewas, Dia Terlahir Lagi Balas Dendam",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-24T06:00:29Z",
+      "duration_seconds": 5452,
+      "thumbnail_url": "https://i.ytimg.com/vi/5OxA8QeNnJU/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "3kVsCjJr6jk",
+      "title": "Pengemis Bermata Dewa Beli Batu 10 Sen Di Pasar, Dihina, Ternyata Harta Miliaran Dolar Ubah Nasib",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-24T05:00:39Z",
+      "duration_seconds": 4682,
+      "thumbnail_url": "https://i.ytimg.com/vi/3kVsCjJr6jk/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "GybOCGXLvyo",
+      "title": "Nelayan 3 Thn Cari Uang Nikah, Upah Ditilep Diusir,Ternyata Trik Tangkap Kepiting Raksasa Ubah Nasib",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-24T04:40:11Z",
+      "duration_seconds": 3618,
+      "thumbnail_url": "https://i.ytimg.com/vi/GybOCGXLvyo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "nhQlMXlQgZ4",
+      "title": "Dewa Perang Turun Gunung Cari Istri, Sembuhkan CEO Wanita Dari Penyakit Tak Tersembuhkan, Dilamar",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-24T04:00:31Z",
+      "duration_seconds": 4819,
+      "thumbnail_url": "https://i.ytimg.com/vi/nhQlMXlQgZ4/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "zn8yWL-dEzo",
+      "title": "10 GIỜ THỎA MÃN | Đệ Tử Không Linh Căn Nhưng Trấn Áp Cả Thiên Đạo - Hỏi Đường Cũng Thành Tiên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-24T03:59:17Z",
+      "duration_seconds": 35590,
+      "thumbnail_url": "https://i.ytimg.com/vi/zn8yWL-dEzo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "1j8_J5cHdM4",
+      "title": "Mẹ Tổng Tài giả làm lao công, bị nhân viên sỉ nhục—đến khi CEO xuất hiện gọi “Mẹ!”!",
+      "channel": "drama",
+      "channel_title": "Nắng Ngọt Drama",
+      "published_at": "2026-12-24T03:30:12Z",
+      "duration_seconds": 6991,
+      "thumbnail_url": "https://i.ytimg.com/vi/1j8_J5cHdM4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "o-WSuR1uLLw",
+      "title": "Dewa Perang Pura-Pura Bodoh Ajak Istri Makan, Dicegat Dan Diancam Preman, Murka Hajar Mereka Semua",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-24T03:00:05Z",
+      "duration_seconds": 5820,
+      "thumbnail_url": "https://i.ytimg.com/vi/o-WSuR1uLLw/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Y-92w3aOai8",
+      "title": "8 GIỜ THỎA MÃN | Tam Thế Tử Giả Điên Điểm Danh 18 Năm - Không Giấu Mình Nhất Kiếm Trảm 9 Trời",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-24T02:58:05Z",
+      "duration_seconds": 27745,
+      "thumbnail_url": "https://i.ytimg.com/vi/Y-92w3aOai8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "K4rUtrJNAJ8",
       "title": "P1-3 | 22 GIỜ THỎA MÃN | Tạp Dịch Tứ Linh Căn - Khô Lâu Tiên Hồ - Tinh Luyện Đan Dược Tu Đại Đạo",
@@ -2726,20 +2894,6 @@
       ]
     },
     {
-      "id": "lx9DrmPpZGM",
-      "title": "Pengemis Dihajar Suruhan Mantan Istri, Nyaris Tewas, Dapat Mata Dewa Jadi Miliarder, CEO Antre Nikah",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-18T05:00:05Z",
-      "duration_seconds": 6666,
-      "thumbnail_url": "https://i.ytimg.com/vi/lx9DrmPpZGM/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "8x8jtV75Ivw",
       "title": "PHẦN 3 - TẬP 2 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
       "channel": "movies",
@@ -3227,20 +3381,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "v9xg7HnjOH8",
-      "title": "Transmigrasi Jadi Pengemis Tua, 2 Menantu Tercantik Di Desa Dihina Preman, Dia Langsung Balas Dendam",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-17T06:00:00Z",
-      "duration_seconds": 5990,
-      "thumbnail_url": "https://i.ytimg.com/vi/v9xg7HnjOH8/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -4420,20 +4560,6 @@
       ]
     },
     {
-      "id": "0vhGyPs-Odk",
-      "title": "Pengemis Transmigrasi Jadi Suami 5 Istri Iblis, Lelah Tiap Malam, Akhirnya Dapat Sistem Dewa Perang",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-14T04:00:11Z",
-      "duration_seconds": 6079,
-      "thumbnail_url": "https://i.ytimg.com/vi/0vhGyPs-Odk/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "6S7k14MIz_0",
       "title": "Tertukar 18 Tahun, Nona Dihina dan Diusir ke Desa, Ternyata Pewaris Keluarga Miliarder Terkaya",
       "channel": "drama5",
@@ -4918,20 +5044,6 @@
       "duration_seconds": 4409,
       "thumbnail_url": "https://i.ytimg.com/vi/0_1bNa6NmwI/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "mYwSIdV_oxg",
-      "title": "Pengemis Turun Gunung Cari Istri, Tak Sengaja Lihat 2 CEO Wanita Mandi, Mereka Minta Tanggung Jawab",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-12T04:00:06Z",
-      "duration_seconds": 6031,
-      "thumbnail_url": "https://i.ytimg.com/vi/mYwSIdV_oxg/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -6573,20 +6685,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "CBbf-sLYTso",
-      "title": "CEO Dipaksa Menikahi Gadis Desa yang Tak Menarik Baginya, Ternyata Ia Membuatnya Jatuh Hati",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-12-08T05:00:08Z",
-      "duration_seconds": 4667,
-      "thumbnail_url": "https://i.ytimg.com/vi/CBbf-sLYTso/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -9544,20 +9642,6 @@
       ]
     },
     {
-      "id": "geksIGWyBMs",
-      "title": "Pria Bereinkarnasi Jadi Tikus, Salah Masuk Kamar Mandi Saat CEO Wanita Ganti Baju, Ini Akhirnya",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-28T11:00:15Z",
-      "duration_seconds": 4763,
-      "thumbnail_url": "https://i.ytimg.com/vi/geksIGWyBMs/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "S3uxx568u_o",
       "title": "Cô gái quê về nhà giàu bị khinh như ăn mày, nào ngờ thân phận thật khiến cả nhà phải khiếp sợ!",
       "channel": "drama4",
@@ -9692,20 +9776,6 @@
       "duration_seconds": 3970,
       "thumbnail_url": "https://i.ytimg.com/vi/QFbBJuHrjm0/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "wrAUnQrJ1To",
-      "title": "Pengemis Intip Permaisuri Mandi Di Sungai, Ternyata Dewa Perang Tersembunyi, Dia Minta Dinikahi",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-28T04:00:35Z",
-      "duration_seconds": 5594,
-      "thumbnail_url": "https://i.ytimg.com/vi/wrAUnQrJ1To/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -10314,20 +10384,6 @@
       ]
     },
     {
-      "id": "XH6o9D79aos",
-      "title": "Gadis Berkemah Di Hutan Selamatkan Pria Yang Dikejar, Ternyata Miliarder Ingin Menikahinya",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-26T04:00:02Z",
-      "duration_seconds": 4501,
-      "thumbnail_url": "https://i.ytimg.com/vi/XH6o9D79aos/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "iBmu0Rdwxls",
       "title": "Toàn Dân Sinh Tồn Trên Đảo Hoang Thu Phục Người Cá Phá Đảo Mộ Ngư Nhân Vương Cấp A | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -10546,20 +10602,6 @@
       "duration_seconds": 5555,
       "thumbnail_url": "https://i.ytimg.com/vi/SwR6e-LKCJo/maxresdefault.jpg",
       "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "O_F2zURX4zY",
-      "title": "Ayah Tua Diperbudak Anak Durhaka, Dipaksa Makan Dengan Anjing, Ungkap Identitas Miliarder Dan Balas",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-25T05:00:10Z",
-      "duration_seconds": 5259,
-      "thumbnail_url": "https://i.ytimg.com/vi/O_F2zURX4zY/maxresdefault.jpg",
-      "embeddable": false,
       "kind": "regular",
       "categories": [
         "drama"
@@ -12960,20 +13002,6 @@
       ]
     },
     {
-      "id": "orS2OYSsaxo",
-      "title": "CEO Diracun, Gadis Desa Rela Serahkan Keperawanan Demi Menolongnya, Ia Punya Anak Dengan Dewi Perang",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-18T10:00:30Z",
-      "duration_seconds": 6284,
-      "thumbnail_url": "https://i.ytimg.com/vi/orS2OYSsaxo/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "kul-5R8ZtwY",
       "title": "Trọng Sinh Ngày Tận Thế: Lái Máy Cày Cà Khịa Cả Server Cao Tốc | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -13044,20 +13072,6 @@
       ]
     },
     {
-      "id": "BE2dmHoYqMs",
-      "title": "Wanita Dibunuh Suami Dan Pelakor Karena Bisa Muntahkan Beras Tanpa Batas, Bangkit Untuk Balas Dendam",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-18T05:00:32Z",
-      "duration_seconds": 6880,
-      "thumbnail_url": "https://i.ytimg.com/vi/BE2dmHoYqMs/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "Dm1nJ1hqU7I",
       "title": "Full |  Sinh Tồn Đường Cao Tốc Thức Tỉnh Thuộc Tính Hợp Thành Xe Cấp Thần Một Mình Càn Quét Phó Bản",
       "channel": "movies6",
@@ -13097,20 +13111,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "5ovHgAGCM74",
-      "title": "Dewa Perang Pulang Menemui Istri Yang Dipaksa Nikahi Preman, Ia Murka Dan Hajar Seluruh Geng Sendiri",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-18T04:00:34Z",
-      "duration_seconds": 5716,
-      "thumbnail_url": "https://i.ytimg.com/vi/5ovHgAGCM74/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -14525,20 +14525,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "fvL4h8xRSC8",
-      "title": "Pria Dihina Bak Anjing Penjaga, Ternyata Dewa Perang Pulang Diam-Diam Untuk Balas Dendam Pada Mertua",
-      "channel": "drama6",
-      "channel_title": "Sambal Clips",
-      "published_at": "2026-11-14T10:00:11Z",
-      "duration_seconds": 5390,
-      "thumbnail_url": "https://i.ytimg.com/vi/fvL4h8xRSC8/maxresdefault.jpg",
-      "embeddable": false,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {

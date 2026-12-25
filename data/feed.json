@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T21:51:43Z",
+  "generated_at": "2026-12-25T02:12:51Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,34 @@
     }
   },
   "videos": [
+    {
+      "id": "YY1dH7MNnpA",
+      "title": "4 GIỜ | Tạp Dịch Ngũ Linh Căn - Tu Tiên Quá Khó, Ta Mạnh Lên Gấp Trăm Lần Trong Hỗn Độn Thần Lô",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-25T02:10:49Z",
+      "duration_seconds": 13482,
+      "thumbnail_url": "https://i.ytimg.com/vi/YY1dH7MNnpA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "E1GWKSu0OHc",
+      "title": "P1-2 | 5,5 GIỜ | Hệ Thống Tu Vi Vô Địch - Thiếu Chủ Phế Vật Đưa Cả Gia Tộc Thành Bất Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-25T01:07:36Z",
+      "duration_seconds": 18877,
+      "thumbnail_url": "https://i.ytimg.com/vi/E1GWKSu0OHc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "iSwPpDuLOTU",
       "title": "Sopir Taksi Diejek Mau Selamatkan Miliarder Wafat 7 Hari,Ternyata Buka Gerbang Alam Baka,Panggil Roh",

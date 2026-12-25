@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-25T16:52:06Z",
+  "last_success_at": "2026-12-25T21:50:48Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "video_counts": {
     "music": 238,
@@ -50,8 +50,8 @@
     "movies3": {
       "handle": "@nao-phang",
       "video_count": 1,
-      "sync_status": "ok",
-      "error": ""
+      "sync_status": "error",
+      "error": "Could not resolve YouTube handle: @nao-phang"
     },
     "movies4": {
       "handle": "@LyVietSub",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T15:55:03Z",
+  "generated_at": "2026-12-26T19:57:47Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -2030,20 +2030,6 @@
       "published_at": "2026-12-22T02:01:50Z",
       "duration_seconds": 38439,
       "thumbnail_url": "https://i.ytimg.com/vi/pWQf8FItguE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "1Ei0m_7RiGU",
-      "title": "3,5 GIỜ | Hồng Mông Thần Tháp - Phế Phẩm Huyết Mạch Thôn Phệ Chư Thiên",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-22T01:00:03Z",
-      "duration_seconds": 12846,
-      "thumbnail_url": "https://i.ytimg.com/vi/1Ei0m_7RiGU/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [

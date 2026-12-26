@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T09:06:30Z",
+  "generated_at": "2026-12-26T15:55:03Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,174 @@
     }
   },
   "videos": [
+    {
+      "id": "A3WubH7PCHs",
+      "title": "6 GIỜ | Thiên Tầng Bảo Tháp - Thiếu Chủ Phế Vật Phong Ấn 8 Năm - Âm Thầm Tu Thành Đại Đế Cảnh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T13:01:29Z",
+      "duration_seconds": 20864,
+      "thumbnail_url": "https://i.ytimg.com/vi/A3WubH7PCHs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "MWKxg-Jy0lc",
+      "title": "Pria Lintas Waktu Jadi Menantu Kaisar, Selamatkan Kaisar dan Ciptakan Meriam, Bangkitkan Negeri",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-26T13:00:33Z",
+      "duration_seconds": 3687,
+      "thumbnail_url": "https://i.ytimg.com/vi/MWKxg-Jy0lc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Y-xME7DFIpg",
+      "title": "Pria Bermata Dewa Diejek Beli Perahu Lapuk Melaut dan Tangkap Sekawanan Ikan Langka Hidupnya Berubah",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-26T12:30:25Z",
+      "duration_seconds": 3925,
+      "thumbnail_url": "https://i.ytimg.com/vi/Y-xME7DFIpg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "nkygUhFep_4",
+      "title": "6,5 GIỜ | 1 Linh Thạch Xây Tông Môn Vô Địch - Tông Chủ Phế Vật Kích Hoạt Giảm Giá 100 Triệu Lần",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T12:23:37Z",
+      "duration_seconds": 23145,
+      "thumbnail_url": "https://i.ytimg.com/vi/nkygUhFep_4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5NzaObysg-c",
+      "title": "PHẦN 6 | BẢN ĐẸP | Sinh Tồn Tận Thế Trên Cao Tốc - Hệ Thống Nâng Cấp Vũ Trang Thần Cấp",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T11:59:27Z",
+      "duration_seconds": 12978,
+      "thumbnail_url": "https://i.ytimg.com/vi/5NzaObysg-c/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "xZ1w0BGoQas",
+      "title": "Kurir Biayai Kuliah Pacar Malah Dikhianati,Mata Dewa Bangkit,Temukan Barang Antik di Pasar,Jadi Kaya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-26T11:30:27Z",
+      "duration_seconds": 3943,
+      "thumbnail_url": "https://i.ytimg.com/vi/xZ1w0BGoQas/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Q951D6ue_iE",
+      "title": "Pria Diusir Keluarga Ke Rumah Terbengkalai, Menemukan Harta Miliaran Dolar Yang Mengubah Hidup",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-26T11:00:20Z",
+      "duration_seconds": 6317,
+      "thumbnail_url": "https://i.ytimg.com/vi/Q951D6ue_iE/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "aQWlA6Y3hok",
+      "title": "7,5 GIỜ THỎA MÃN | Ngủ Say Vạn Năm - Tỉnh Dậy Đã Trở Thành Vô Thượng Đại Tôn",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T10:56:32Z",
+      "duration_seconds": 26847,
+      "thumbnail_url": "https://i.ytimg.com/vi/aQWlA6Y3hok/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "W1ulmyBsLbs",
+      "title": "PHẦN 6 - TẬP 15 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T10:30:51Z",
+      "duration_seconds": 1951,
+      "thumbnail_url": "https://i.ytimg.com/vi/W1ulmyBsLbs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "rCjCDz2FSuc",
+      "title": "Pria Dikhianati Istri Dan Didorong Ke Laut, Diberi Kekuatan Raja Naga, Kembali Untuk Balas Dendam",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-26T10:00:13Z",
+      "duration_seconds": 7347,
+      "thumbnail_url": "https://i.ytimg.com/vi/rCjCDz2FSuc/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "vfstygMDDY4",
+      "title": "Cô gái bị áp bức được sống lại;mục tiêu duy nhất lần này là trả thù,giành lại cuộc đời thuộc về mình",
+      "channel": "drama4",
+      "channel_title": "Câu Chuyện Tình Yêu",
+      "published_at": "2026-12-26T10:00:11Z",
+      "duration_seconds": 7583,
+      "thumbnail_url": "https://i.ytimg.com/vi/vfstygMDDY4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "uSE6S5BfX0M",
+      "title": "13 GIỜ THỎA MÃN | Chàng Rể Phế Vật Tu Luyện Vô Địch. Đêm Tân Hôn - Vợ Ta Là Thánh Nữ Ma Giáo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T09:30:08Z",
+      "duration_seconds": 47850,
+      "thumbnail_url": "https://i.ytimg.com/vi/uSE6S5BfX0M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "891eQ_KuxE0",
       "title": "P1-2 | 8 GIỜ | Tụ Bảo Tiên Lô - Tạp Dịch Tứ Linh Căn Vô Tình Nhặt Được Cơ Duyệt Âm Thầm Tu Đại Đạo",

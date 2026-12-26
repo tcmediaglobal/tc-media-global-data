@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T21:50:48Z",
+  "generated_at": "2026-12-26T02:04:35Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,48 @@
     }
   },
   "videos": [
+    {
+      "id": "Ezr0C_h5wYg",
+      "title": "Suami Bercinta dengan Selingkuhan Depan Istri Koma, Tak Tahu Istri Lama Sadar dan Diam Balas Dendam",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-26T02:00:04Z",
+      "duration_seconds": 3768,
+      "thumbnail_url": "https://i.ytimg.com/vi/Ezr0C_h5wYg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "3dTmtcGyibY",
+      "title": "7,5 GIỜ | Xuyên Làm Tạp Dịch Giới Tu Tiên - Hỗn Độn Thần Thể - Từ Phế Vật Nữ Đế Giúp Ta Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T01:16:27Z",
+      "duration_seconds": 26109,
+      "thumbnail_url": "https://i.ytimg.com/vi/3dTmtcGyibY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5ueVCqVLUcY",
+      "title": "Nenek Tertimpa Musibah, Hanya Siswi Baik Hati yang Menolong,Tak Disangka Dipilih Jadi Istri Cucu CEO",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-26T00:00:04Z",
+      "duration_seconds": 5259,
+      "thumbnail_url": "https://i.ytimg.com/vi/5ueVCqVLUcY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "9cKUSIfFfCc",
       "title": "Gadis Gantikan Adik Nikahi CEO Lumpuh, Dihina Mertua, Ternyata Dewi Perang, Sekeluarga Ketakutan",
@@ -3874,20 +3916,6 @@
       ]
     },
     {
-      "id": "pw1meYHqkwg",
-      "title": "11 GIỜ THỎA MÃN | Chuyến Tàu Tận Thế - Ta Có Khả Năng Dung Hợp Vạn Vật Vượt Qua Thử Thách Tận Thế",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-17T04:32:32Z",
-      "duration_seconds": 39871,
-      "thumbnail_url": "https://i.ytimg.com/vi/pw1meYHqkwg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "3NKpvndLI3g",
       "title": "CEO Mabuk Hamili Gadis Dan Salah Kenali Penolong, 5 Tahun Baru Tahu Ia Susah Besarkan Anak Sendiri",
       "channel": "drama5",
@@ -5201,20 +5229,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "WId7uv1vpHQ",
-      "title": "Tạp Dịch Ngũ Linh Căn - Đan Điền Của Ta Có Thể Thần Hóa Vạn Vật Mở Ra Con Đường Tu Đại Đạo",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-12T12:51:32Z",
-      "duration_seconds": 9281,
-      "thumbnail_url": "https://i.ytimg.com/vi/WId7uv1vpHQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {

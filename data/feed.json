@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T02:04:35Z",
+  "generated_at": "2026-12-26T09:06:30Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,174 @@
     }
   },
   "videos": [
+    {
+      "id": "891eQ_KuxE0",
+      "title": "P1-2 | 8 GIỜ | Tụ Bảo Tiên Lô - Tạp Dịch Tứ Linh Căn Vô Tình Nhặt Được Cơ Duyệt Âm Thầm Tu Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T08:30:31Z",
+      "duration_seconds": 28520,
+      "thumbnail_url": "https://i.ytimg.com/vi/891eQ_KuxE0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "UrjO5mMcBpg",
+      "title": "17 GIỜ THỎA MÃN | Khế Ước Đạo Chủng - Đệ Tử Phế Vật Bị Trục Xuất - Quay Về Thành Tuyệt Thế Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T07:30:32Z",
+      "duration_seconds": 60312,
+      "thumbnail_url": "https://i.ytimg.com/vi/UrjO5mMcBpg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "MIr9au8PGQ4",
+      "title": "5,5 GIỜ | Thôn Phệ Thành Thần - Tạp Dịch Phế Linh Căn Vô Tình Nhặt Được Cơ Duyên Tu Thành Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T06:30:05Z",
+      "duration_seconds": 19344,
+      "thumbnail_url": "https://i.ytimg.com/vi/MIr9au8PGQ4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "zIIYPMmOcHk",
+      "title": "Gadis Turun Gunung Hentikan Truk Kontainer Demi Selamatkan CEO Difabel, Tak Disangka Dia Melamarnya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-26T05:00:22Z",
+      "duration_seconds": 5853,
+      "thumbnail_url": "https://i.ytimg.com/vi/zIIYPMmOcHk/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "33B1eKHojIk",
+      "title": "8 GIỜ THỎA MÃN | Nhất Quyền Trấn Áp Muôn Cõi - Vừa Xuyên Về Hồng Hoang Đã Thành Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T04:01:29Z",
+      "duration_seconds": 29224,
+      "thumbnail_url": "https://i.ytimg.com/vi/33B1eKHojIk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "NKiLPlFFFsg",
+      "title": "Dipecat CEO Wanita karena Tidur Saat Kerja, Pria Bermata Dewa Bikin Seisi Toko Barang Antik Menyesal",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-26T04:00:20Z",
+      "duration_seconds": 3775,
+      "thumbnail_url": "https://i.ytimg.com/vi/NKiLPlFFFsg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "MSZuMdWa_hs",
+      "title": "Pengemis Miskin Memulung Untuk Bertahan Hidup, Temukan Cincin Dewa Naga, Buka Sistem Pengubah Nasib",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-26T04:00:04Z",
+      "duration_seconds": 6658,
+      "thumbnail_url": "https://i.ytimg.com/vi/MSZuMdWa_hs/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "HdIrCAeJPjk",
+      "title": "Cô gái quê vô tình cứu người đàn ông lạ trúng xuân dược, nào ngờ cô lại trở thành Phu Nhân Hào Môn !",
+      "channel": "drama",
+      "channel_title": "Nắng Ngọt Drama",
+      "published_at": "2026-12-26T03:30:01Z",
+      "duration_seconds": 8030,
+      "thumbnail_url": "https://i.ytimg.com/vi/HdIrCAeJPjk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "gGXAxzoy09E",
+      "title": "27 GIỜ THỎA MÃN | Bất Diệt Cổ Thánh - Bị Cướp Mất Trọng Đồng - Gặp Cơ Duyên Nghịch Thiên Cải Mệnh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T03:09:09Z",
+      "duration_seconds": 96454,
+      "thumbnail_url": "https://i.ytimg.com/vi/gGXAxzoy09E/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "DiRDDOKdGlQ",
+      "title": "Pengemis Berlatih Silat, Selamatkan Miliarder Tua Dari Preman, Dibalas Dengan Putrinya Yang CEO",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-26T03:00:07Z",
+      "duration_seconds": 4685,
+      "thumbnail_url": "https://i.ytimg.com/vi/DiRDDOKdGlQ/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "yBRXC5d0Ahg",
+      "title": "2 Saudari Yatim Disewa Nyonya Kaya Jadi Menantu, Tak Disangka 2 Tuan Muda Tunduk pada Mereka",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-26T03:00:01Z",
+      "duration_seconds": 3742,
+      "thumbnail_url": "https://i.ytimg.com/vi/yBRXC5d0Ahg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "IdT2SGdSpls",
+      "title": "19 GIỜ THỎA MÃN | Vạn Hỏa Lô - Tạp Dịch Ngũ Linh Căn Âm Thầm Dùng Phế Đan Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-26T02:12:02Z",
+      "duration_seconds": 68111,
+      "thumbnail_url": "https://i.ytimg.com/vi/IdT2SGdSpls/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "Ezr0C_h5wYg",
       "title": "Suami Bercinta dengan Selingkuhan Depan Istri Koma, Tak Tahu Istri Lama Sadar dan Diam Balas Dendam",

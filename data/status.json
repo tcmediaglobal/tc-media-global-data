@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-27T02:52:27Z",
+  "last_success_at": "2026-12-27T09:53:52Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "video_counts": {
     "music": 238,
     "edm": 41,
     "shorts": 390,
-    "cartoon": 1919,
-    "drama": 2426,
+    "cartoon": 1926,
+    "drama": 2432,
     "music_shorts": 390,
     "music_long": 41,
-    "movies": 1919
+    "movies": 1926
   },
   "source_counts": {
     "music": 628,
-    "movies": 344,
+    "movies": 351,
     "movies2": 173,
     "movies3": 1,
     "movies4": 57,
@@ -22,11 +22,11 @@
     "movies6": 811,
     "movies7": 378,
     "drama": 147,
-    "drama2": 318,
+    "drama2": 317,
     "drama3": 12,
     "drama4": 342,
-    "drama5": 996,
-    "drama6": 794
+    "drama5": 1000,
+    "drama6": 797
   },
   "sources": {
     "music": {
@@ -37,7 +37,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 344,
+      "video_count": 351,
       "sync_status": "ok",
       "error": ""
     },
@@ -85,7 +85,7 @@
     },
     "drama2": {
       "handle": "@SoraDub28",
-      "video_count": 318,
+      "video_count": 317,
       "sync_status": "ok",
       "error": ""
     },
@@ -103,13 +103,13 @@
     },
     "drama5": {
       "handle": "@Gado-GadoClips-o1b",
-      "video_count": 996,
+      "video_count": 1000,
       "sync_status": "ok",
       "error": ""
     },
     "drama6": {
       "handle": "@sambalclips",
-      "video_count": 794,
+      "video_count": 797,
       "sync_status": "ok",
       "error": ""
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T02:52:27Z",
+  "generated_at": "2026-12-27T09:53:52Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,202 @@
     }
   },
   "videos": [
+    {
+      "id": "uqBhBqhmCrg",
+      "title": "8,5 GIỜ THỎA MÃN | Kiếm Khí Vạn Đạo - Thiếu Chủ Phế Vật Bị Hủy Hôn Kích Hoạt Truyền Thừa Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T09:32:45Z",
+      "duration_seconds": 30629,
+      "thumbnail_url": "https://i.ytimg.com/vi/uqBhBqhmCrg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "dbtWDpIUJq0",
+      "title": "Nelayan Selamatkan CEO Wanita Jatuh ke Laut, Tolak Imbalan, Ternyata Bawa Seluruh Harta Menikahinya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-27T09:30:18Z",
+      "duration_seconds": 5552,
+      "thumbnail_url": "https://i.ytimg.com/vi/dbtWDpIUJq0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "uZ3tPbL3X8U",
+      "title": "6 GIỜ | Đệ Tử Phế Vật Bị Nữ Đế Bắt Làm Lô Đỉnh - Hoàng Huyền Đỉnh - Âm Thầm Bước Lên Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T08:34:34Z",
+      "duration_seconds": 21481,
+      "thumbnail_url": "https://i.ytimg.com/vi/uZ3tPbL3X8U/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Lj9xLZSPGWU",
+      "title": "15,5 GIỜ THỎA MÃN | Không Giả Vờ Nữa - Ta Chính Là Lão Tổ Sau Vạn Năm Trở Về",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T07:30:29Z",
+      "duration_seconds": 56174,
+      "thumbnail_url": "https://i.ytimg.com/vi/Lj9xLZSPGWU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "JMZO2CFmWZo",
+      "title": "4,5 GIỜ | Tạp Dịch 100 Tuổi Vô Tình Cứu Nữ Tông Chủ - Kích Hoạt Hồng Mông Tạo Hóa Đỉnh Nghịch Thiên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T06:30:38Z",
+      "duration_seconds": 15754,
+      "thumbnail_url": "https://i.ytimg.com/vi/JMZO2CFmWZo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Le76cIFKs78",
+      "title": "Wukong Digoda 100 Penari Cantik, Ternyata Sengaja Batal Cari Sutra, Sistem Antikalah, Basmi Siluman",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-27T06:08:20Z",
+      "duration_seconds": 4684,
+      "thumbnail_url": "https://i.ytimg.com/vi/Le76cIFKs78/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "8Xmop2KlS_4",
+      "title": "CEO Wanita Bertemu Gadis Pengemis, Syok Kenali Putri Kandung Yang Hilang 20 Tahun Dari Matanya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-27T05:00:15Z",
+      "duration_seconds": 3074,
+      "thumbnail_url": "https://i.ytimg.com/vi/8Xmop2KlS_4/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "89_ztu7PzXA",
+      "title": "Gadis Cilik Turun Gunung, Hoki Ibu CEO Dicuri, Ternyata Peri Sakti yang Mengubah Nasib Ibunya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-27T04:25:03Z",
+      "duration_seconds": 4221,
+      "thumbnail_url": "https://i.ytimg.com/vi/89_ztu7PzXA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "KXP6cyDMV88",
+      "title": "Dewa Perang Menyamar Jadi Prajurit Biasa, Dicegat Militer Di Bandara Ungkap Identitas Semua Berlutut",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-27T04:00:06Z",
+      "duration_seconds": 5175,
+      "thumbnail_url": "https://i.ytimg.com/vi/KXP6cyDMV88/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "NQF_Rv4ReEU",
+      "title": "11 GIỜ THỎA MÃN | Chư Thiên Đệ Nhất Thần Tông - Đệ Tử Phế Vật Triệu Hồi Đại Đế Xây Tông Môn Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T03:59:54Z",
+      "duration_seconds": 39055,
+      "thumbnail_url": "https://i.ytimg.com/vi/NQF_Rv4ReEU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "j6OtbEPqnmk",
+      "title": "Phần 12 | Hồng Mông Không Gian Luyện Hóa Vạn Vật, Đệ Tử Linh Căn Phàm Phẩm Trở Thành Cường Giả",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T03:35:55Z",
+      "duration_seconds": 9655,
+      "thumbnail_url": "https://i.ytimg.com/vi/j6OtbEPqnmk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "zBiZp0MLLA4",
+      "title": "Ibu Jual Pangsit Besarkan Putri, Disangkal & Dipaksa Lepas Baju di Jalan, Ternyata Bos Besar Rahasia",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-27T03:18:21Z",
+      "duration_seconds": 4392,
+      "thumbnail_url": "https://i.ytimg.com/vi/zBiZp0MLLA4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "XsBciwRP2rc",
+      "title": "Pria Bawa Para Pengemis Tua Turun Gunung, Dihina Orang Kaya, Ternyata Dia Raja Naga Yang Menyamar",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-27T03:00:19Z",
+      "duration_seconds": 4820,
+      "thumbnail_url": "https://i.ytimg.com/vi/XsBciwRP2rc/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "hfmhfu4qcI0",
+      "title": "PHẦN 1-2 | 7,5 GIỜ | 1 Xu Đổi 100 Năm Tu Vi - Từ Ông Lão 100 Tuổi Cũng Tu Thành Đại Đế Bất Tử",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T02:55:12Z",
+      "duration_seconds": 26861,
+      "thumbnail_url": "https://i.ytimg.com/vi/hfmhfu4qcI0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "xNJwPai7I0U",
       "title": "20 GIỜ THỎA MÃN | Đệ Tử Phế Vật - Hỗn Động Không Gian - Trồng Linh Dược Luyện Đan Để Thành Thần",
@@ -28310,20 +28506,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "PkZ_QgHNLU8",
-      "title": "Full Version 1 | Bị Đưa Vào Biệt Thự Cấm, Tôi Trở Thành Ngoại Lệ Duy Nhất Của Anh | Sora Dub",
-      "channel": "drama2",
-      "channel_title": "Sora Dub",
-      "published_at": "2026-10-16T00:00:06Z",
-      "duration_seconds": 7625,
-      "thumbnail_url": "https://i.ytimg.com/vi/PkZ_QgHNLU8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {

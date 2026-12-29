@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T19:50:40Z",
+  "generated_at": "2026-12-29T02:48:20Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,48 @@
     }
   },
   "videos": [
+    {
+      "id": "YutgvZiqmH4",
+      "title": "Gadis Cerdas Cari Orang Tua Ke Kota, Malah Masuk Sarang Pencuri Anjing, Bantu Polisi Tangkap Pelaku",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-29T02:00:09Z",
+      "duration_seconds": 1850,
+      "thumbnail_url": "https://i.ytimg.com/vi/YutgvZiqmH4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "TMmFYB_luVA",
+      "title": "P1-5 | 14 GIỜ THỎA MÃN | Thiếu Chủ Phế Vật Nào Ngờ Đã Vô Địch - Một Búng Tay Xóa Sổ Tiên Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-29T01:55:35Z",
+      "duration_seconds": 49569,
+      "thumbnail_url": "https://i.ytimg.com/vi/TMmFYB_luVA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "A7C_TBmd3f0",
+      "title": "3 GIỜ | Cổ Kiếm Nhận Chủ - Thiếu Chủ Từ Kẻ Phế Vật Đúc Lại Kinh Mạch Cấp Thiên Thành Bất Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-29T00:59:51Z",
+      "duration_seconds": 10948,
+      "thumbnail_url": "https://i.ytimg.com/vi/A7C_TBmd3f0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "FVU8nODTvIo",
       "title": "5,5 GIỜ | 1 Xu Đổi 1 Năm Tu Vi - Ông Lão Sắp Cạn Thọ Nguyên Âm Thầm Trở Thành Tiên Đế Bất Tử",
@@ -2948,20 +2990,6 @@
       ]
     },
     {
-      "id": "b3fA1ZEvO_A",
-      "title": "PHẦN 7 | 20 GIỜ THỎA MÃN | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-21T02:41:00Z",
-      "duration_seconds": 70567,
-      "thumbnail_url": "https://i.ytimg.com/vi/b3fA1ZEvO_A/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "eS_ROYHlWo8",
       "title": "Phần 4 | Sau Khi Hòa Ly, Ta Dẫn Con Gái Quét Ngang Ma Vực - Hoàn Trả 1 Triệu Lần Tu Vi",
       "channel": "movies",
@@ -3225,20 +3253,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "IlBKfqFw1h0",
-      "title": "7,5 GIỜ | Bị Nữ Đế Bỏ Rơi -  Đại Tướng Quân Xây Lên Đế Chế Bất Bại Bên Cạnh Nữ Đế Mới",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-20T08:13:39Z",
-      "duration_seconds": 26875,
-      "thumbnail_url": "https://i.ytimg.com/vi/IlBKfqFw1h0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {

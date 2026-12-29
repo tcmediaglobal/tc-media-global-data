@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T02:48:20Z",
+  "generated_at": "2026-12-29T10:31:46Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,188 @@
     }
   },
   "videos": [
+    {
+      "id": "l32txplzLeY",
+      "title": "PHẦN 6 - TẬP 18 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-29T10:30:07Z",
+      "duration_seconds": 1250,
+      "thumbnail_url": "https://i.ytimg.com/vi/l32txplzLeY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ZkPiNbxCNt0",
+      "title": "Gadis Penjual Ikan Selamatkan Nenek Henti Jantung, Diangkat Jadi Anak Dan Warisi 100 Miliar",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-29T10:30:07Z",
+      "duration_seconds": 5236,
+      "thumbnail_url": "https://i.ytimg.com/vi/ZkPiNbxCNt0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "u-1AR9TCreg",
+      "title": "Pria Dipecat, Tak Sengaja Aktifkan Sistem Cashback 100 Kali Lipat, Jadi Miliarder Dalam Semalam",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-29T10:00:25Z",
+      "duration_seconds": 3107,
+      "thumbnail_url": "https://i.ytimg.com/vi/u-1AR9TCreg/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Nm_2nUDnWzk",
+      "title": "Pria Punya Sistem Pangan Di Gurun Dan Menjamin Kelangsungan Hidup Para Teknisi Wanita",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-29T09:30:01Z",
+      "duration_seconds": 5812,
+      "thumbnail_url": "https://i.ytimg.com/vi/Nm_2nUDnWzk/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "gAaiX9-ZF70",
+      "title": "P1-2 | 5,5 GIỜ | Tề Thiên Lão Tổ - Lão Tổ Nào Ngờ Vô Địch - Hệ Thống Càng Ghét Càng Mạnh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-29T09:25:45Z",
+      "duration_seconds": 18720,
+      "thumbnail_url": "https://i.ytimg.com/vi/gAaiX9-ZF70/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "dbKcjF_NeeY",
+      "title": "16 GIỜ THỎA MÃN | Táng Thiên Vấn Đạo - Đệ Tử Phế Linh Căn Tu Luyện 100 Triệu Năm Thành Bất Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-29T08:26:05Z",
+      "duration_seconds": 58179,
+      "thumbnail_url": "https://i.ytimg.com/vi/dbKcjF_NeeY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "_bvL62WM93E",
+      "title": "P1-2 | 28 GIỜ THỎA MÃN | Nhất Kiếm Phá Thiên - Thiếu Chủ Trở Về Bị Coi Thường - Nào Ngờ Đã Bất Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-29T07:26:56Z",
+      "duration_seconds": 98880,
+      "thumbnail_url": "https://i.ytimg.com/vi/_bvL62WM93E/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Ccwee5L2-ak",
+      "title": "PHẦN 12-TẬP 3 | Tạp Dịch Ngụy Linh Căn, Nhưng Bùa Chú Của Ta Mạnh Gấp 10 Lần",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-29T06:30:27Z",
+      "duration_seconds": 3157,
+      "thumbnail_url": "https://i.ytimg.com/vi/Ccwee5L2-ak/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "iQvXT_e0EUI",
+      "title": "Raja Naga Turun Gunung, Jatuh Ke Ruang Ganti 2 Nona Kaya, Tak Disangka Mereka Ingin Menikahinya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-29T05:00:16Z",
+      "duration_seconds": 8686,
+      "thumbnail_url": "https://i.ytimg.com/vi/iQvXT_e0EUI/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "T21daFf1QPo",
+      "title": "9 GIỜ THỎA MÃN | Cháu Gái, Đừng Đào Nữa! Lão Tổ Vẫn Còn Sống! Thôn Thiên Hắc Lô Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-29T04:01:49Z",
+      "duration_seconds": 30455,
+      "thumbnail_url": "https://i.ytimg.com/vi/T21daFf1QPo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "2tAZtMdYSnY",
+      "title": "CEO Wanita Bawa Koper Emas Minta Anak Dari Kuli Angkut, Ternyata Pria Itu Seorang Miliarder Rahasia",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-29T04:00:34Z",
+      "duration_seconds": 3346,
+      "thumbnail_url": "https://i.ytimg.com/vi/2tAZtMdYSnY/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "E24G7gdCiQI",
+      "title": "P1-6 | 19 GIỜ THỎA MÃN | Thiếu Gia Không Tu Vi - Kích Hoạt Hệ Thống Một Bước Thành Đại Đế Cảnh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-29T03:00:18Z",
+      "duration_seconds": 67377,
+      "thumbnail_url": "https://i.ytimg.com/vi/E24G7gdCiQI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "2JBq3Yhae5U",
+      "title": "Pria Desa Melamar Dengan 2 Ayam Hutan, Dituduh Mencuri, Ternyata Punya Sistem Pemanggil Semua Hewan",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-29T03:00:07Z",
+      "duration_seconds": 3539,
+      "thumbnail_url": "https://i.ytimg.com/vi/2JBq3Yhae5U/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "YutgvZiqmH4",
       "title": "Gadis Cerdas Cari Orang Tua Ke Kota, Malah Masuk Sarang Pencuri Anjing, Bantu Polisi Tangkap Pelaku",
@@ -336,20 +518,6 @@
       "published_at": "2026-12-28T07:39:33Z",
       "duration_seconds": 30763,
       "thumbnail_url": "https://i.ytimg.com/vi/x0vPOt-sc_w/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "FjN98qX2TSE",
-      "title": "7,5 GIỜ THỎA MÃN | Tam Hoàng Tử Phế Vật Nào Ngờ Vô Địch Từ Lâu - Hệ Thống Thọ Nguyên Thương Thành",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-28T06:30:23Z",
-      "duration_seconds": 26675,
-      "thumbnail_url": "https://i.ytimg.com/vi/FjN98qX2TSE/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -4224,20 +4392,6 @@
       ]
     },
     {
-      "id": "LcngPt2OY9Y",
-      "title": "8 GIỜ THỎA MÃN | Hệ Thống Vô Địch Điểm Danh - Thiếu Chủ Bị Hủy Hôn Nào Ngờ Thành Đại Đế Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-18T07:28:42Z",
-      "duration_seconds": 28727,
-      "thumbnail_url": "https://i.ytimg.com/vi/LcngPt2OY9Y/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "fAMWhFHGBmo",
       "title": "Miliarder Wanita Pura-Pura Miskin Jadi IRT, Suami Selingkuh Paksa Cerai, Diam-Diam Buat Dia Bangkrut",
       "channel": "drama6",
@@ -5117,20 +5271,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "1KTIn8lPjpw",
-      "title": "6 GIỜ | Phong Chủ Phế Vật Nhận Nữ Đại Đế Làm Đệ Tử - Hệ Thống Thu Đồ Nằm Im Cũng Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-16T03:20:30Z",
-      "duration_seconds": 20297,
-      "thumbnail_url": "https://i.ytimg.com/vi/1KTIn8lPjpw/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -7021,20 +7161,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "FEv3e_G-iuA",
-      "title": "4 GIỜ | Phế Vật Nào Ngờ Thức Tỉnh Được Nghề Nghiệp Cấp SSS - Một Chiêu Diệt Sát 3 Vị Thần",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-09T08:41:27Z",
-      "duration_seconds": 13324,
-      "thumbnail_url": "https://i.ytimg.com/vi/FEv3e_G-iuA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {

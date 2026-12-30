@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:11:49Z",
+  "generated_at": "2026-12-30T20:27:14Z",
   "videos": [
     {
       "id": "Lmdhf2LXPTY",
@@ -51,20 +51,6 @@
       "published_at": "2026-12-30T10:53:54Z",
       "duration_seconds": 18222,
       "thumbnail_url": "https://i.ytimg.com/vi/er9ngFnKnRo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "T3vLKwUJnsM",
-      "title": "PHẦN 2 | Tam Thế Tử Giả Điên Điểm Danh 18 Năm - Không Giấu Mình Nhất Kiếm Trảm 9 Trời",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-30T10:22:32Z",
-      "duration_seconds": 10613,
-      "thumbnail_url": "https://i.ytimg.com/vi/T3vLKwUJnsM/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -688,20 +674,6 @@
       ]
     },
     {
-      "id": "5NzaObysg-c",
-      "title": "PHẦN 6 | BẢN ĐẸP | Sinh Tồn Tận Thế Trên Cao Tốc - Hệ Thống Nâng Cấp Vũ Trang Thần Cấp",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-26T11:59:27Z",
-      "duration_seconds": 12978,
-      "thumbnail_url": "https://i.ytimg.com/vi/5NzaObysg-c/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "aQWlA6Y3hok",
       "title": "7,5 GIỜ THỎA MÃN | Ngủ Say Vạn Năm - Tỉnh Dậy Đã Trở Thành Vô Thượng Đại Tôn",
       "channel": "movies",
@@ -1045,20 +1017,6 @@
       "published_at": "2026-12-24T03:59:17Z",
       "duration_seconds": 35590,
       "thumbnail_url": "https://i.ytimg.com/vi/zn8yWL-dEzo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "Y-92w3aOai8",
-      "title": "8 GIỜ THỎA MÃN | Tam Thế Tử Giả Điên Điểm Danh 18 Năm - Không Giấu Mình Nhất Kiếm Trảm 9 Trời",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-24T02:58:05Z",
-      "duration_seconds": 27745,
-      "thumbnail_url": "https://i.ytimg.com/vi/Y-92w3aOai8/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [

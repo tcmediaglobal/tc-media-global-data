@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T14:49:54Z",
+  "generated_at": "2027-01-02T19:53:52Z",
   "last_full_refresh_at": "2026-11-30T23:43:04Z",
   "channels": {
     "music": {
@@ -118,6 +118,20 @@
     }
   },
   "videos": [
+    {
+      "id": "2Zffno-KUG0",
+      "title": "Pemuda Desa Dicegat Dan Diancam Preman Tak Disangka Nyawanya Diselamatkan Siluman Rubah Seribu Tahun",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2027-01-02T15:00:30Z",
+      "duration_seconds": 4296,
+      "thumbnail_url": "https://i.ytimg.com/vi/2Zffno-KUG0/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "YhYPql6W2-E",
       "title": "Dewa Perang Eks Pasukan Khusus Cari Istri, Diremehkan Mertua, Mereka Menyesal Usai Tahu Jati Dirinya",
